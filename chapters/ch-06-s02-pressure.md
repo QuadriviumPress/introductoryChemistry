@@ -6,6 +6,8 @@ title: "6.2 Pressure"
 
 # 6.2 Pressure
 
+[Key Takeaways](#review-06-s02-takeaway) · [Exercises](#review-06-s02)
+
 ```{note} Learning Objectives
 
 1. Define *pressure*.
@@ -102,12 +104,16 @@ Atmospheric pressure is low in the eye of a hurricane. In a 1979 hurricane in th
 652 torr
 ```
 
+(review-06-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Pressure is a force exerted over an area.
 - Pressure has several common units that can be converted.
 ```
 
+(review-06-s02)=
 ## Exercises
 
 ```{exercise}

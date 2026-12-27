@@ -6,6 +6,8 @@ title: "16.1 Hydrocarbons"
 
 # 16.1 Hydrocarbons
 
+[Key Takeaways](#review-16-s01-takeaway) · [Exercises](#review-16-s01)
+
 ```{note} Learning Objectives
 
 1. Identify alkanes, alkenes, alkynes, and aromatic compounds.
@@ -202,6 +204,9 @@ $$
 \text{2C}_{8}\text{H}_{18}\text{ + 25O}_{2}\text{ }\rightarrow{}\text{ 16CO}_{2}\text{ + 18H}_{2}\text{O + \textasciitilde{}5060 kJ}
 $$
 
+(review-16-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The simplest organic compounds are hydrocarbons and are composed of carbon and hydrogen.
@@ -209,6 +214,7 @@ $$
 - The combustion of hydrocarbons is a primary source of energy for our society.
 ```
 
+(review-16-s01)=
 ## Exercises
 
 ```{exercise}

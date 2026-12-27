@@ -6,6 +6,8 @@ title: "6.3 Gas Laws"
 
 # 6.3 Gas Laws
 
+[Key Takeaways](#review-06-s03-takeaway) · [Exercises](#review-06-s03)
+
 ```{note} Learning Objectives
 
 1. Learn what is meant by the term *gas laws*.
@@ -312,6 +314,9 @@ If *V*<sub>1</sub> = 623 mL, *T*<sub>1</sub> = 255°C, and *V*<sub>2</sub> = 277
 235 K, or −38°C
 ```
 
+(review-06-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The behavior of gases can be modeled with gas laws.
@@ -320,6 +325,7 @@ If *V*<sub>1</sub> = 623 mL, *T*<sub>1</sub> = 255°C, and *V*<sub>2</sub> = 277
 - In gas laws, temperatures must always be expressed in kelvins.
 ```
 
+(review-06-s03)=
 ## Exercises
 
 ```{exercise}

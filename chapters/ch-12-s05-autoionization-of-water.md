@@ -6,6 +6,8 @@ title: "12.5 Autoionization of Water"
 
 # 12.5 Autoionization of Water
 
+[Key Takeaway](#review-12-s05-takeaway) · [Exercises](#review-12-s05)
+
 ```{note} Learning Objectives
 
 1. Describe the autoionization of water.
@@ -178,11 +180,15 @@ A 0.0222 M solution of pyridine (C<sub>5</sub>H<sub>5</sub>N) is 0.44% ionized i
 [OH<sup>−</sup>] = 9.77 × 10<sup>−5</sup> M; [H<sup>+</sup>] = 1.02 × 10<sup>−10</sup> M
 ```
 
+(review-12-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - In any aqueous solution, the product of [H<sup>+</sup>] and [OH<sup>−</sup>] equals 1.0 × 10<sup>−14</sup>.
 ```
 
+(review-12-s05)=
 ## Exercises
 
 ```{exercise}

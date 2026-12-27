@@ -6,6 +6,8 @@ title: "12.6 The pH Scale"
 
 # 12.6 The pH Scale
 
+[Key Takeaways](#review-12-s06-takeaway) · [Exercises](#review-12-s06)
+
 ```{note} Learning Objectives
 
 1. Define *pH*.
@@ -218,6 +220,9 @@ The pOH of a solution is 12.04. What are pH, [H<sup>+</sup>], and [OH<sup>−</s
 pH = 1.96; [H<sup>+</sup>] = 1.1 × 10<sup>−2</sup> M; [OH<sup>−</sup>] = 9.1 × 10<sup>−13</sup> M
 ```
 
+(review-12-s06-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - pH is a logarithmic function of [H<sup>+</sup>].
@@ -225,6 +230,7 @@ pH = 1.96; [H<sup>+</sup>] = 1.1 × 10<sup>−2</sup> M; [OH<sup>−</sup>] = 9.
 - pOH is related to pH and can be easily calculated from pH.
 ```
 
+(review-12-s06)=
 ## Exercises
 
 ```{exercise}

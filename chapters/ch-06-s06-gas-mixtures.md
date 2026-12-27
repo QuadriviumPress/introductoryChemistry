@@ -6,6 +6,8 @@ title: "6.6 Gas Mixtures"
 
 # 6.6 Gas Mixtures
 
+[Key Takeaways](#review-06-s06-takeaway) · [Exercises](#review-06-s06)
+
 ```{note} Learning Objective
 
 1. Learn Dalton’s law of partial pressures.
@@ -276,6 +278,9 @@ When this process occurs in a closed container, the CO<sub>2</sub> produced diss
 Credits: [Diet Coke Mentos — Michael Murphy](https://commons.wikimedia.org/wiki/File:Diet_Coke_Mentos.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Images resized for the web.
 ```
 
+(review-06-s06-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The pressure of a gas in a gas mixture is termed the *partial pressure*.
@@ -284,6 +289,7 @@ Credits: [Diet Coke Mentos — Michael Murphy](https://commons.wikimedia.org/wik
 - Mole fraction is another way to express the amounts of components in a mixture.
 ```
 
+(review-06-s06)=
 ## Exercises
 
 ```{exercise}

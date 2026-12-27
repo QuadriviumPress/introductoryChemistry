@@ -6,6 +6,8 @@ title: "11.3 Dilutions and Concentrations"
 
 # 11.3 Dilutions and Concentrations
 
+[Key Takeaway](#review-11-s03-takeaway) · [Exercises](#review-11-s03)
+
 ```{note} Learning Objective
 
 1. Learn how to dilute and concentrate solutions.
@@ -108,11 +110,15 @@ Medical and pharmaceutical personnel are constantly dealing with dosages that re
 Credits: [Intravenous solution preparation aboard USNS Mercy — U.S. Navy / Laurie Dexter](https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_The_pharmacy_department_fills_an_intravenous_bag..jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Images resized for the web.
 ```
 
+(review-11-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Calculate the new concentration or volume for a dilution or concentration of a solution.
 ```
 
+(review-11-s03)=
 ## Exercises
 
 ```{exercise}

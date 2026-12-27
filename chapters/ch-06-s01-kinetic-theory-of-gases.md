@@ -6,6 +6,8 @@ title: "6.1 Kinetic Theory of Gases"
 
 # 6.1 Kinetic Theory of Gases
 
+[Key Takeaways](#review-06-s01-takeaway) · [Exercises](#review-06-s01)
+
 ```{note} Learning Objectives
 
 1. State the major concepts behind the kinetic theory of gases.
@@ -35,12 +37,16 @@ This model of gases explains some of the physical properties of gases. Because m
 
 An **ideal gas** (*A gas that exactly follows the statements of the kinetic theory.*) is a gas that exactly follows the statements of the kinetic theory. Unfortunately, *real gases* are not ideal. Many gases deviate slightly from agreeing perfectly with the kinetic theory of gases. However, most gases adhere to the statements so well that the kinetic theory of gases is well accepted by the scientific community.
 
+(review-06-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The physical behavior of gases is explained by the kinetic theory of gases.
 - An ideal gas adheres exactly to the kinetic theory of gases.
 ```
 
+(review-06-s01)=
 ## Exercises
 
 ```{exercise}

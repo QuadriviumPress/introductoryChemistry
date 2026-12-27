@@ -6,6 +6,8 @@ title: "16.5 Other Functional Groups"
 
 # 16.5 Other Functional Groups
 
+[Key Takeaway](#review-16-s05-takeaway) · [Exercises](#review-16-s05)
+
 ```{note} Learning Objective
 
 1. Identify the amine, amide, and thiol functional groups.
@@ -213,11 +215,15 @@ All life on Earth—from the lowliest single-celled organism to humans to blue w
 Because of the existence of essential amino acids, a diet that is properly balanced in protein is necessary. Rice and beans, a very popular food dish in Latin cuisines, actually provides all the essential amino acids in one dish; without one component, the dish would be nutritionally incomplete. Corn (maize) is the most-grown grain crop in the world, but an overreliance on it as a primary food source deprives people of lysine and tryptophan, which are two essential amino acids. (Indeed, it is now widely accepted that the disappearance of certain native American groups was largely due to the overuse of corn as the staple food.) People on restricted diets—whether out of necessity or by choice (e.g., vegetarians)—may be missing the proper amount of an essential amino acid, so it is important to vary the diet when possible to ensure ingestion of a wide range of protein sources.
 ```
 
+(review-16-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Other functional groups include amine, amide, and thiol functional groups.
 ```
 
+(review-16-s05)=
 ## Exercises
 
 ```{exercise}

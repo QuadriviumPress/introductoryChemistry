@@ -6,6 +6,8 @@ title: "9.5 Violations of the Octet Rule"
 
 # 9.5 Violations of the Octet Rule
 
+[Key Takeaway](#review-09-s05-takeaway) · [Exercises](#review-09-s05)
+
 ```{note} Learning Objective
 
 1. Recognize the three major types of violations of the octet rule.
@@ -87,11 +89,15 @@ Identify the violation to the octet rule in XeF<sub>2</sub> by drawing a Lewis e
 The Xe atom has an expanded valence shell with more than eight electrons around it.
 ```
 
+(review-09-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - There are three violations to the octet rule: odd-electron molecules, electron-deficient molecules, and expanded valence shell molecules.
 ```
 
+(review-09-s05)=
 ## Exercises
 
 ```{exercise}

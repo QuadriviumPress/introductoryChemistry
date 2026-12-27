@@ -6,6 +6,8 @@ title: "13.4 Calculating Equilibrium Constant Values"
 
 # 13.4 Calculating Equilibrium Constant Values
 
+[Key Takeaway](#review-13-s04-takeaway) · [Exercises](#review-13-s04)
+
 ```{note} Learning Objective
 
 1. Calculate equilibrium concentrations from the values of the initial amounts and the *K*<sub>eq</sub>.
@@ -243,11 +245,15 @@ The completed ICE chart is as follows:
 Solving for *x* gives the equilibrium concentrations as [N<sub>2</sub>H<sub>2</sub>] = 0.033 M; [N<sub>2</sub>] = 0.042 M; and [H<sub>2</sub>] = 0.042 M
 ```
 
+(review-13-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - An ICE chart is a convenient way to determine equilibrium concentrations from starting amounts.
 ```
 
+(review-13-s04)=
 ## Exercises
 
 ```{exercise}

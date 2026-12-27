@@ -6,6 +6,8 @@ title: "9.1 Lewis Electron Dot Diagrams"
 
 # 9.1 Lewis Electron Dot Diagrams
 
+[Key Takeaways](#review-09-s01-takeaway) · [Exercises](#review-09-s01)
+
 ```{note} Learning Objective
 
 1. Draw a Lewis electron dot diagram for an atom or a monatomic ion.
@@ -198,12 +200,16 @@ The valence electron configuration of thallium, whose symbol is Tl, is 6*s*<sup>
 *9.1 Lewis Electron Dot Diagrams*
 ```
 
+(review-09-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Lewis electron dot diagrams use dots to represent valence electrons around an atomic symbol.
 - Lewis electron dot diagrams for ions have less (for cations) or more (for anions) dots than the corresponding atom.
 ```
 
+(review-09-s01)=
 ## Exercises
 
 ```{exercise}

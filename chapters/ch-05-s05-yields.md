@@ -6,6 +6,8 @@ title: "5.5 Yields"
 
 # 5.5 Yields
 
+[Key Takeaways](#review-05-s05-takeaway) · [Exercises](#review-05-s05)
+
 ```{note} Learning Objective
 
 1. Define and determine theoretical yields, actual yields, and percent yields.
@@ -102,6 +104,9 @@ That is, only about *one-fourteenth* of the original material was turned into th
 Credits: [Albuterol Inhaler — ParentingPatch](https://commons.wikimedia.org/wiki/File:Albuterol_Inhaler.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [Salbutamol-2D-skeletal — Ben Mills (Benjah-bmm27)](https://commons.wikimedia.org/wiki/File:Salbutamol-2D-skeletal.png), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Images resized for the web.
 ```
 
+(review-05-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Theoretical yield is what you calculate the yield will be using the balanced chemical reaction.
@@ -109,6 +114,7 @@ Credits: [Albuterol Inhaler — ParentingPatch](https://commons.wikimedia.org/wi
 - Percent yield is a comparison of the actual yield with the theoretical yield.
 ```
 
+(review-05-s05)=
 ## Exercises
 
 ```{exercise}

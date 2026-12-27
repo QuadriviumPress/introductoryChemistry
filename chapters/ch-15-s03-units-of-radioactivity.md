@@ -6,6 +6,8 @@ title: "15.3 Units of Radioactivity"
 
 # 15.3 Units of Radioactivity
 
+[Key Takeaway](#review-15-s03-takeaway) · [Exercises](#review-15-s03)
+
 ```{note} Learning Objective
 
 1. Express amounts of radioactivity in a variety of units.
@@ -166,11 +168,15 @@ Another means of detecting radioactivity is an electrical device called a **Geig
 Credits: [Geiger counter 2 — TimVickers](https://commons.wikimedia.org/wiki/File:Geiger_counter_2.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Images resized for the web.
 ```
 
+(review-15-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Activity is measured in becquerels (or curies), absorbed dose in grays (or rads), and equivalent or effective dose in sieverts (or rems).
 ```
 
+(review-15-s03)=
 ## Exercises
 
 ```{exercise}

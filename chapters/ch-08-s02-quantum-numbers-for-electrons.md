@@ -6,6 +6,8 @@ title: "8.2 Quantum Numbers for Electrons"
 
 # 8.2 Quantum Numbers for Electrons
 
+[Key Takeaways](#review-08-s02-takeaway) · [Exercises](#review-08-s02)
+
 ```{note} Learning Objectives
 
 1. Explain what spectra are.
@@ -182,12 +184,16 @@ Although we know now that a gas discharge gives off only certain colors of light
 Credits: [Boulevard Hotel (Neon sign), Miami Beach — Photograph: Radomianin](https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Images resized for the web.
 ```
 
+(review-08-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Electrons in atoms have quantized energies.
 - The state of electrons in atoms is described by four quantum numbers.
 ```
 
+(review-08-s02)=
 ## Exercises
 
 ```{exercise}

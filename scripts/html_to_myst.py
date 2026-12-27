@@ -1420,6 +1420,35 @@ def write_myst(toc) -> None:
     (ROOT / "myst.yml").write_text("\n".join(lines), encoding="utf-8")
 
 
+def add_review_links(text, path):
+    """Connect chapter openers to practice and sections to their own exercises."""
+    chapter, section = path.name.split("-")[1:3]
+    if section == "s00":
+        end = next(path.parent.glob(f"ch-{chapter}-*-end-of-chapter-material.md"), None)
+        if end:
+            nav = f"[Additional exercises]({end.name})"
+        else:
+            links = []
+            for page in sorted(path.parent.glob(f"ch-{chapter}-*.md")):
+                if "\n## Exercises\n" in page.read_text(encoding="utf-8"):
+                    part = page.name.split("-")[2]
+                    number = f"{int(chapter)}.{int(part[1:])}"
+                    links.append(f"[Exercises {number}](#review-{chapter}-{part})")
+            nav = " · ".join(links)
+    elif "\n## Exercises\n" in text:
+        target = f"review-{chapter}-{section}"
+        text = text.replace("\n## Exercises\n", f"\n({target})=\n## Exercises\n", 1)
+        nav = f"[Exercises](#{target})"
+        takeaway = re.search(r"^```\{important\} (Key Takeaways?)$", text, re.M)
+        if takeaway:
+            label = f"{target}-takeaway"
+            text = text[:takeaway.start()] + f"({label})=\n## Review\n\n" + text[takeaway.start():]
+            nav = f"[{takeaway[1]}](#{label}) · {nav}"
+    else:
+        return text
+    return re.sub(r"^# .+$", lambda m: m[0] + "\n\n" + nav, text, count=1, flags=re.M)
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         raise SystemExit("usage: python3 scripts/html_to_myst.py /path/to/text_introductory-chemistry")
@@ -1449,6 +1478,9 @@ def main() -> None:
     write_myst(toc)
     restored = restore_figures()
     updated = update_references(ROOT)
+    for page in CHAPTERS.glob("ch-*.md"):
+        text = page.read_text(encoding="utf-8")
+        page.write_text(add_review_links(text, page), encoding="utf-8")
     restored_ids = {figure["source_id"] for figure in json.loads(MANIFEST.read_text(encoding="utf-8")) if figure.get("source_id")}
     missing = sorted(set(missing) - restored_ids)
     print(f"restored {restored} licensed replacement figures")

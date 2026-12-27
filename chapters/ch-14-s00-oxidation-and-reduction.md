@@ -6,6 +6,8 @@ title: "Chapter 14 Oxidation and Reduction"
 
 # Chapter 14 Oxidation and Reduction
 
+[Additional exercises](ch-14-s05-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 Most of us are familiar with rusty iron: metal that has a dark red-brown scale that falls off an object, ultimately weakening it. Although we usually attribute rusting exclusively to iron, this process occurs with many materials. The more formal term for rusting is *corrosion*.

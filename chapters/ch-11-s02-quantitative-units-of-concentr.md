@@ -6,6 +6,8 @@ title: "11.2 Quantitative Units of Concentration"
 
 # 11.2 Quantitative Units of Concentration
 
+[Key Takeaway](#review-11-s02-takeaway) · [Exercises](#review-11-s02)
+
 ```{note} Learning Objective
 
 1. Learn to determine specific concentrations with several common units.
@@ -345,11 +347,15 @@ For ionic solutions, we need to differentiate between the concentration of the s
 
 In addition, the total ion concentration is the sum of the individual ion concentrations. Thus for the 1 M NaCl, the total ion concentration is 2 M; for the 1 M CaCl<sub>2</sub>, the total ion concentration is 3 M.
 
+(review-11-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Quantitative units of concentration include molarity, molality, mass percentage, parts per thousand, parts per million, and parts per billion.
 ```
 
+(review-11-s02)=
 ## Exercises
 
 ```{exercise}

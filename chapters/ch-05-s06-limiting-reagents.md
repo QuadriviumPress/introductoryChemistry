@@ -6,6 +6,8 @@ title: "5.6 Limiting Reagents"
 
 # 5.6 Limiting Reagents
 
+[Key Takeaways](#review-05-s06-takeaway) · [Exercises](#review-05-s06)
+
 ```{note} Learning Objectives
 
 1. Identify a limiting reagent from a set of reactants.
@@ -126,12 +128,16 @@ $$
 H<sub>2</sub>S is the limiting reagent; 1.5 g of MgO are left over.
 ```
 
+(review-05-s06-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The limiting reagent is that reactant that produces the least amount of product.
 - Mass-mass calculations can determine how much product is produced and how much of the other reactants remain.
 ```
 
+(review-05-s06)=
 ## Exercises
 
 ```{exercise}

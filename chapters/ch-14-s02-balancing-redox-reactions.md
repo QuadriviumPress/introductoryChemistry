@@ -6,6 +6,8 @@ title: "14.2 Balancing Redox Reactions"
 
 # 14.2 Balancing Redox Reactions
 
+[Key Takeaways](#review-14-s02-takeaway) · [Exercises](#review-14-s02)
+
 ```{note} Learning Objectives
 
 1. Learn to balanced simple redox reactions by inspection.
@@ -337,12 +339,16 @@ $\text{Cl}^{-}\text{ + MnO}_{4}^{-}\text{ }\rightarrow{}\text{ MnO}_{2}\text{ + 
 H<sub>2</sub>O + Cl<sup>−</sup> + 2MnO<sub>4</sub><sup>−</sup> → 2MnO<sub>2</sub> + ClO<sub>3</sub><sup>−</sup> + 2OH<sup>−</sup>
 ```
 
+(review-14-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Redox reactions can be balanced by inspection or by the half reaction method.
 - A solvent may participate in redox reactions; in aqueous solutions, H<sub>2</sub>O, H<sup>+</sup>, and OH<sup>−</sup> may be reactants or products.
 ```
 
+(review-14-s02)=
 ## Exercises
 
 ```{exercise}

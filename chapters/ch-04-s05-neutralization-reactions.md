@@ -6,6 +6,8 @@ title: "4.5 Neutralization Reactions"
 
 # 4.5 Neutralization Reactions
 
+[Key Takeaways](#review-04-s05-takeaway) · [Exercises](#review-04-s05)
+
 ```{note} Learning Objectives
 
 1. Identify an acid and a base.
@@ -168,6 +170,9 @@ What is the net ionic equation between HNO<sub>3</sub>(aq) and Ti(OH)<sub>4</sub
 4H<sup>+</sup>(aq) + Ti(OH)<sub>4</sub>(s) → 4H<sub>2</sub>O(ℓ) + Ti<sup>4+</sup>(aq)
 ```
 
+(review-04-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The Arrhenius definition of an acid is a substance that increases the amount of H<sup>+</sup> in an aqueous solution.
@@ -176,6 +181,7 @@ What is the net ionic equation between HNO<sub>3</sub>(aq) and Ti(OH)<sub>4</sub
 - Net ionic equations for neutralization reactions may include solid acids, solid bases, solid salts, and water.
 ```
 
+(review-04-s05)=
 ## Exercises
 
 ```{exercise}

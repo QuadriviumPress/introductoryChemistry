@@ -6,6 +6,8 @@ title: "4.4 Composition, Decomposition, and Combustion Reactions"
 
 # 4.4 Composition, Decomposition, and Combustion Reactions
 
+[Key Takeaways](#review-04-s04-takeaway) · [Exercises](#review-04-s04)
+
 ```{note} Learning Objectives
 
 1. Recognize composition, decomposition, and combustion reactions.
@@ -152,6 +154,9 @@ Complete and balance the combustion equation for cyclopropanol, C<sub>3</sub>H<s
 C<sub>3</sub>H<sub>6</sub>O + 4O<sub>2</sub> → 3CO<sub>2</sub> + 3H<sub>2</sub>O
 ```
 
+(review-04-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - A composition reaction produces a single substance from multiple reactants.
@@ -159,6 +164,7 @@ C<sub>3</sub>H<sub>6</sub>O + 4O<sub>2</sub> → 3CO<sub>2</sub> + 3H<sub>2</sub
 - Combustion reactions are the combination of some compound with oxygen to make oxides of the other elements as products (although nitrogen atoms react to make N<sub>2</sub>).
 ```
 
+(review-04-s04)=
 ## Exercises
 
 ```{exercise}

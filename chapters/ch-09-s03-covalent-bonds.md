@@ -6,6 +6,8 @@ title: "9.3 Covalent Bonds"
 
 # 9.3 Covalent Bonds
 
+[Key Takeaways](#review-09-s03-takeaway) · [Exercises](#review-09-s03)
+
 ```{note} Learning Objectives
 
 1. Define *covalent bond*.
@@ -318,6 +320,9 @@ A mineral is any chemical element other than carbon, hydrogen, oxygen, or nitrog
 *Every entry down through pantothenic acid is a vitamin, and everything from calcium and below is a mineral.*
 ```
 
+(review-09-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Covalent bonds are formed when atoms share electrons.
@@ -325,6 +330,7 @@ A mineral is any chemical element other than carbon, hydrogen, oxygen, or nitrog
 - Double bonds or triple bonds between atoms may be necessary to properly illustrate the bonding in some molecules.
 ```
 
+(review-09-s03)=
 ## Exercises
 
 ```{exercise}

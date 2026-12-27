@@ -6,6 +6,8 @@ title: "Chapter 12 Acids and Bases"
 
 # Chapter 12 Acids and Bases
 
+[Additional exercises](ch-12-s08-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 Formerly there were rather campy science-fiction television shows in which the hero was always being threatened with death by being plunged into a vat of boiling acid: “Mwa ha ha, Buck Rogers [or whatever the hero’s name was], prepare to meet your doom by being dropped into a vat of boiling acid!” (The hero always escapes, of course.) This may have been interesting drama but not very good chemistry. If the villain knew his/her/its science, the hero would have been dropped into a vat of boiling base.

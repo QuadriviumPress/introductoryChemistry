@@ -6,6 +6,8 @@ title: "4.6 Oxidation-Reduction Reactions"
 
 # 4.6 Oxidation-Reduction Reactions
 
+[Key Takeaways](#review-04-s06-takeaway) · [Exercises](#review-04-s06)
+
 ```{note} Learning Objectives
 
 1. Define *oxidation* and *reduction*.
@@ -182,6 +184,9 @@ Many foods and beverages contain acids. Acids impart a sour note to the taste of
 *This cola can clearly shows that an acid (phosphoric acid) is an ingredient.*
 ```
 
+(review-04-s06-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Oxidation-reduction (redox) reactions involve the transfer of electrons from one atom to another.
@@ -190,6 +195,7 @@ Many foods and beverages contain acids. Acids impart a sour note to the taste of
 - Oxidation is an increase of oxidation number (a loss of electrons); reduction is a decrease in oxidation number (a gain of electrons).
 ```
 
+(review-04-s06)=
 ## Exercises
 
 ```{exercise}

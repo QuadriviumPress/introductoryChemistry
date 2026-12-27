@@ -6,6 +6,8 @@ title: "12.1 Arrhenius Acids and Bases"
 
 # 12.1 Arrhenius Acids and Bases
 
+[Key Takeaways](#review-12-s01-takeaway) · [Exercises](#review-12-s01)
+
 ```{note} Learning Objectives
 
 1. Identify an Arrhenius acid and an Arrhenius base.
@@ -123,6 +125,9 @@ Write the balanced chemical equation for the neutralization reaction between HCl
 2HCl + Mg(OH)<sub>2</sub> → 2H<sub>2</sub>O + MgCl<sub>2</sub>; magnesium chloride
 ```
 
+(review-12-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - An Arrhenius acid is a compound that increases the H<sup>+</sup> ion concentration in aqueous solution.
@@ -130,6 +135,7 @@ Write the balanced chemical equation for the neutralization reaction between HCl
 - The reaction between an Arrhenius acid and an Arrhenius base is called neutralization and results in the formation of water and a salt.
 ```
 
+(review-12-s01)=
 ## Exercises
 
 ```{exercise}

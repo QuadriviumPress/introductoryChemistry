@@ -6,6 +6,8 @@ title: "Chapter 15 Nuclear Chemistry"
 
 # Chapter 15 Nuclear Chemistry
 
+[Additional exercises](ch-15-s06-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 Most of us have at least one device in our homes that guards our safety and, at the same time, depends on radioactivity to operate properly. This device is a smoke detector.

@@ -6,6 +6,8 @@ title: "Chapter 6 Gases"
 
 # Chapter 6 Gases
 
+[Additional exercises](ch-06-s07-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 Perhaps one of the most spectacular chemical reactions involving a gas occurred on May 6, 1937, when the German airship *Hindenburg* exploded on approach to the Naval Air Station in Lakehurst, New Jersey. The actual cause of the explosion is still unknown, but the entire volume of hydrogen gas used to float the airship, about 200,000 m<sup>3</sup>, burned in less than a minute. Thirty-six people, including one on the ground, were killed.

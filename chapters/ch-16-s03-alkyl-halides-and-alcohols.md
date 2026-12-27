@@ -6,6 +6,8 @@ title: "16.3 Alkyl Halides and Alcohols"
 
 # 16.3 Alkyl Halides and Alcohols
 
+[Key Takeaways](#review-16-s03-takeaway) · [Exercises](#review-16-s03)
+
 ```{note} Learning Objectives
 
 1. Define *functional group*.
@@ -181,6 +183,9 @@ Predict the organic product(s) of this reaction.
 1-butene and 2-butene
 ```
 
+(review-16-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Alkyl halides have a halogen atom as a functional group.
@@ -189,6 +194,7 @@ Predict the organic product(s) of this reaction.
 - In an elimination reaction, a double bond is formed as an HX or an HOH molecule is removed.
 ```
 
+(review-16-s03)=
 ## Exercises
 
 ```{exercise}

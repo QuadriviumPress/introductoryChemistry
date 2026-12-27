@@ -6,6 +6,8 @@ title: "Chapter 10 Solids and Liquids"
 
 # Chapter 10 Solids and Liquids
 
+[Additional exercises](ch-10-s05-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 There is an urban legend that glass is an extremely thick liquid rather than a solid, even at room temperature. Proponents claim that old windows are thicker at the bottom than at the top, suggesting that the glass flowed down over time. Unfortunately, the proponents of this idea have no credible evidence that this is true, as old windows were likely not subject to the stricter manufacturing standards that exist today. Also, when mounting a piece of glass that has an obviously variable thickness, it makes structural sense to put the thicker part at the bottom, where it will support the object better.

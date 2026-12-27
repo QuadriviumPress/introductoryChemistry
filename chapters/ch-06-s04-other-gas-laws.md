@@ -6,6 +6,8 @@ title: "6.4 Other Gas Laws"
 
 # 6.4 Other Gas Laws
 
+[Key Takeaways](#review-06-s04-takeaway) · [Exercises](#review-06-s04)
+
 ```{note} Learning Objectives
 
 1. Review other simple gas laws.
@@ -138,12 +140,16 @@ If *P*<sub>1</sub> = 662 torr, *V*<sub>1</sub> = 46.7 mL, *T*<sub>1</sub> = 266 
 
 As with other gas laws, if you need to determine the value of a variable in the denominator of the combined gas law, you can either cross-multiply all the terms or just take the reciprocal of the combined gas law. Remember, the variable you are solving for must be in the numerator and all by itself on one side of the equation.
 
+(review-06-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - There are other gas laws that relate any two physical properties of a gas.
 - The combined gas law relates pressure, volume, and temperature of a gas.
 ```
 
+(review-06-s04)=
 ## Exercises
 
 ```{exercise}

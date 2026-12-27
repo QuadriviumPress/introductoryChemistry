@@ -6,6 +6,8 @@ title: "7.4 Stoichiometry Calculations Using Enthalpy"
 
 # 7.4 Stoichiometry Calculations Using Enthalpy
 
+[Key Takeaway](#review-07-s04-takeaway) · [Exercises](#review-07-s04)
+
 ```{note} Learning Objective
 
 1. Perform stoichiometry calculations using energy changes from thermochemical equations.
@@ -162,11 +164,15 @@ Thermite reactions are used for this purpose even today. For civilian purposes, 
 Thermite reactions are also used for military purposes. Thermite mixtures are frequently used with additional components as incendiary devices—devices that start fires. Thermite reactions are also useful in disabling enemy weapons: a piece of artillery doesn’t work so well when it has a hole melted into its barrel because of a thermite reaction!
 ```
 
+(review-07-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - The energy change of a chemical reaction can be used in stoichiometry calculations.
 ```
 
+(review-07-s04)=
 ## Exercises
 
 ```{exercise}

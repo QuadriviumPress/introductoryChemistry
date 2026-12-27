@@ -6,6 +6,8 @@ title: "1.2 Chemistry as a Science"
 
 # 1.2 Chemistry as a Science
 
+[Key Takeaways](#review-01-s02-takeaway) · [Exercises](#review-01-s02)
+
 ```{note} Learning Objective
 
 1. Learn what science is and how it works.
@@ -167,6 +169,9 @@ Some sparkling wines are made in the same way—by forcing carbon dioxide into r
 Credits: [Blue glass with carbonated water — W.carter](https://commons.wikimedia.org/wiki/File:Blue_glass_with_carbonated_water.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Images resized for the web.
 ```
 
+(review-01-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Science is a process of knowing about the natural universe through observation and experiment.
@@ -175,6 +180,7 @@ Credits: [Blue glass with carbonated water — W.carter](https://commons.wikimed
 - Science, including chemistry, is both qualitative and quantitative.
 ```
 
+(review-01-s02)=
 ## Exercises
 
 ```{exercise}

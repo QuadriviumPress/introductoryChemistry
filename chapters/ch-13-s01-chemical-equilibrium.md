@@ -6,6 +6,8 @@ title: "13.1 Chemical Equilibrium"
 
 # 13.1 Chemical Equilibrium
 
+[Key Takeaways](#review-13-s01-takeaway) · [Exercises](#review-13-s01)
+
 ```{note} Learning Objectives
 
 1. Define *chemical equilibrium*.
@@ -84,12 +86,16 @@ $$
 
 The reaction must be at equilibrium for this to be the case, however.
 
+(review-13-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Chemical reactions eventually reach equilibrium, a point at which forward and reverse reactions balance each other’s progress.
 - Chemical equilibria are dynamic: the chemical reactions are always occurring; they just cancel each other’s progress.
 ```
 
+(review-13-s01)=
 ## Exercises
 
 ```{exercise}

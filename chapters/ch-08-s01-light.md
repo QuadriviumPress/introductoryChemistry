@@ -6,6 +6,8 @@ title: "8.1 Light"
 
 # 8.1 Light
 
+[Key Takeaways](#review-08-s01-takeaway) · [Exercises](#review-08-s01)
+
 ```{note} Learning Objectives
 
 1. Describe light with its frequency and wavelength.
@@ -138,6 +140,9 @@ Wavelengths, frequencies, and energies of light span a wide range; the entire ra
 The Electromagnetic Spectrum. The electromagnetic spectrum, with its various regions labeled. The borders of each region are approximate.
 ```
 
+(review-08-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Light acts like a wave, with a frequency and a wavelength.
@@ -145,6 +150,7 @@ The Electromagnetic Spectrum. The electromagnetic spectrum, with its various reg
 - Light acts like a particle of energy, whose value is related to the frequency of light.
 ```
 
+(review-08-s01)=
 ## Exercises
 
 ```{exercise}

@@ -6,6 +6,8 @@ title: "13.5 Some Special Types of Equilibria"
 
 # 13.5 Some Special Types of Equilibria
 
+[Key Takeaway](#review-13-s05-takeaway) · [Exercises](#review-13-s05)
+
 ```{note} Learning Objective
 
 1. Identify several special chemical equilibria and construct their *K*<sub>a</sub> expressions.
@@ -453,11 +455,15 @@ One of the acids in wine is tartaric acid (H<sub>2</sub>C<sub>4</sub>H<sub>4</su
 The crystals are harmless to ingest; indeed, cream of tartar is used as an ingredient in cooking. However, most wine drinkers don’t like to chew their wine, so if tartrate crystals are present in a wine, the wine is usually filtered or decanted to remove the crystals. Tartrate crystals are almost exclusively in red wines; white and rose wines do not have as much tartaric acid in them.
 ```
 
+(review-13-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Equilibrium constants exist for certain groups of equilibria, such as weak acids, weak bases, the autoionization of water, and slightly soluble salts.
 ```
 
+(review-13-s05)=
 ## Exercises
 
 ```{exercise}

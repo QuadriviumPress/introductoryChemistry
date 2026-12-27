@@ -6,6 +6,8 @@ title: "8.4 Electronic Structure and the Periodic Table"
 
 # 8.4 Electronic Structure and the Periodic Table
 
+[Key Takeaways](#review-08-s04-takeaway) · [Exercises](#review-08-s04)
+
 ```{note} Learning Objectives
 
 1. Relate the electron configurations of the elements to the shape of the periodic table.
@@ -211,12 +213,16 @@ These dyes are large molecules that strongly absorb certain wavelengths of visib
 *Artificial food colorings are found in a variety of food products, such as processed foods, candies, and egg dyes. Even pet foods have artificial food coloring in them, although it’s likely that the animal doesn’t care!*
 ```
 
+(review-08-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The arrangement of electrons in atoms is responsible for the shape of the periodic table.
 - Electron configurations can be predicted by the position of an atom on the periodic table.
 ```
 
+(review-08-s04)=
 ## Exercises
 
 ```{exercise}

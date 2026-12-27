@@ -6,6 +6,8 @@ title: "10.3 Properties of Liquids"
 
 # 10.3 Properties of Liquids
 
+[Key Takeaways](#review-10-s03-takeaway) · [Exercises](#review-10-s03)
+
 ```{note} Learning Objectives
 
 1. Define the vapor pressure of liquids.
@@ -160,6 +162,9 @@ The answer has to do with cohesion and adhesion (and, to a lesser extent, rust).
 Wax is composed of long hydrocarbon molecules that do not interact well with water. (Hydrocarbons are compounds with C and H atoms; for more information on hydrocarbons, see {ref}`Chapter 16 "Organic Chemistry" <ch:ch16>`.) That is, a thin layer of wax will not be wetted by water. A freshly waxed car has low adhesive forces with water, so water beads up on the surface, as a consequence of its cohesion and surface tension. This minimizes the contact between water and metal, thus minimizing rust.
 ```
 
+(review-10-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - All liquids evaporate.
@@ -168,6 +173,7 @@ Wax is composed of long hydrocarbon molecules that do not interact well with wat
 - All liquids experience capillary action, demonstrating either capillary rise or capillary depression in the presence of other substances.
 ```
 
+(review-10-s03)=
 ## Exercises
 
 ```{exercise}

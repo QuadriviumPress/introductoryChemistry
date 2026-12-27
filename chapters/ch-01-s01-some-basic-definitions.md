@@ -6,6 +6,8 @@ title: "1.1 Some Basic Definitions"
 
 # 1.1 Some Basic Definitions
 
+[Key Takeaways](#review-01-s01-takeaway) · [Exercises](#review-01-s01)
+
 ```{note} Learning Objective
 
 1. Learn the basic terms used to describe matter.
@@ -257,6 +259,9 @@ These are just a few examples of how chemistry impacts your everyday life. And w
 Credits: [Green shampoo bottle — Mezoneni](https://commons.wikimedia.org/wiki/File:Green_shampoo_bottle.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [English breakfast from the Blue Lion Pub — RandomKatze](https://commons.wikimedia.org/wiki/File:English_breakfast_from_the_Blue_Lion_Pub.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en); [Malaysia Federal Highway Traffic Jam — Countryball mys123](https://commons.wikimedia.org/wiki/File:Malaysia_Federal_Highway_Traffic_Jam.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Images resized for the web.
 ```
 
+(review-01-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Chemistry is the study of matter and its interactions with other matter and energy.
@@ -268,6 +273,7 @@ Credits: [Green shampoo bottle — Mezoneni](https://commons.wikimedia.org/wiki/
 - Elements can be described as metals, nonmetals, and semimetals.
 ```
 
+(review-01-s01)=
 ## Exercises
 
 ```{exercise}

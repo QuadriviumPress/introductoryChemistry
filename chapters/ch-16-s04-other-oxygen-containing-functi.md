@@ -6,6 +6,8 @@ title: "16.4 Other Oxygen-Containing Functional Groups"
 
 # 16.4 Other Oxygen-Containing Functional Groups
 
+[Key Takeaway](#review-16-s04-takeaway) · [Exercises](#review-16-s04)
+
 ```{note} Learning Objective
 
 1. Identify the aldehyde, ketone, acid, ester, and ether functional groups.
@@ -198,11 +200,15 @@ $$
 
 is methyl ethyl ether. Diethyl ether, another ether, was once used as an anesthetic, but its flammability and toxicity caused it to fall out of favor. Smaller ether molecules that are liquids at room temperature are common solvents for organic chemical reactions.
 
+(review-16-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Aldehydes, ketones, carboxylic acids, esters, and ethers have oxygen-containing functional groups.
 ```
 
+(review-16-s04)=
 ## Exercises
 
 ```{exercise}

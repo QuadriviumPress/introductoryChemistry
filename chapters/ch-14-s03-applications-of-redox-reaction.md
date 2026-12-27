@@ -6,6 +6,8 @@ title: "14.3 Applications of Redox Reactions: Voltaic Cells"
 
 # 14.3 Applications of Redox Reactions: Voltaic Cells
 
+[Key Takeaways](#review-14-s03-takeaway) · [Exercises](#review-14-s03)
+
 ```{note} Learning Objectives
 
 1. Learn the parts of a voltaic cell.
@@ -267,6 +269,9 @@ Several current barriers to fuel cell use in electric cars include capacity, cos
 The limitations notwithstanding, there is a lot of interest in fuel cell research. If ways can be found to circumvent their current limitations, fuel cells may become more and more common as power sources.
 ```
 
+(review-14-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - A voltaic cell produces electricity as a redox reaction occurs.
@@ -274,6 +279,7 @@ The limitations notwithstanding, there is a lot of interest in fuel cell researc
 - Voltaic cells are fashioned into batteries, which are a convenient source of electricity.
 ```
 
+(review-14-s03)=
 ## Exercises
 
 ```{exercise}

@@ -6,6 +6,8 @@ title: "15.4 Uses of Radioactive Isotopes"
 
 # 15.4 Uses of Radioactive Isotopes
 
+[Key Takeaway](#review-15-s04-takeaway) · [Exercises](#review-15-s04)
+
 ```{note} Learning Objective
 
 1. Learn some applications of radioactivity.
@@ -90,11 +92,15 @@ The verification of a wine’s vintage requires the measurement of the activity 
 Before widespread atmospheric nuclear weapons testing in the 1950s, environmental cesium-137 was negligible. Detecting it in a wine claimed to predate that testing can therefore provide evidence against the claimed vintage. Interpretation requires care because contamination, detection limits, and the wine’s origin can affect the result; the calendar date of the testing is more useful than a changing age cutoff.
 ```
 
+(review-15-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Radioactivity has several practical applications, including tracers, medical applications, dating once-living objects, and preservation of food.
 ```
 
+(review-15-s04)=
 ## Exercises
 
 ```{exercise}

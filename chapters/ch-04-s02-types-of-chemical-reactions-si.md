@@ -6,6 +6,8 @@ title: "4.2 Types of Chemical Reactions: Single- and Double-Displacement Reactio
 
 # 4.2 Types of Chemical Reactions: Single- and Double-Displacement Reactions
 
+[Key Takeaways](#review-04-s02-takeaway) · [Exercises](#review-04-s02)
+
 ```{note} Learning Objectives
 
 1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
@@ -264,6 +266,9 @@ Sr(NO<sub>3</sub>)<sub>2</sub> + KCl → ?
 No reaction; all possible products are soluble.
 ```
 
+(review-04-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - A single-replacement reaction replaces one element for another in a compound.
@@ -273,6 +278,7 @@ No reaction; all possible products are soluble.
 - Solubility rules are used to predict whether some double-replacement reactions will occur.
 ```
 
+(review-04-s02)=
 ## Exercises
 
 ```{exercise}

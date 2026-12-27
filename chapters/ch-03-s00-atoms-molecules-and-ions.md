@@ -6,6 +6,8 @@ title: "Chapter 3 Atoms, Molecules, and Ions"
 
 # Chapter 3 Atoms, Molecules, and Ions
 
+[Additional exercises](ch-03-s06-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 Although not an SI unit, the angstrom (Å) is a useful unit of length. It is one ten-billionth of a meter, or 10<sup>−10</sup> m. Why is it a useful unit? The ultimate particles that compose all matter are about 10<sup>−10</sup> m in size, or about 1 Å. This makes the angstrom a natural—though not approved—unit for describing these particles.

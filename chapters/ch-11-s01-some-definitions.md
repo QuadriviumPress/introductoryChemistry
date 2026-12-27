@@ -6,6 +6,8 @@ title: "11.1 Some Definitions"
 
 # 11.1 Some Definitions
 
+[Key Takeaways](#review-11-s01-takeaway) · [Exercises](#review-11-s01)
+
 ```{note} Learning Objectives
 
 1. Learn some terminology involving solutions.
@@ -101,6 +103,9 @@ Would C<sub>3</sub>H<sub>7</sub>OH be more soluble in CCl<sub>4</sub> or H<sub>2
 H<sub>2</sub>O because both experience hydrogen bonding
 ```
 
+(review-11-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Solutions are composed of a solvent (major component) and a solute (minor component).
@@ -109,6 +114,7 @@ H<sub>2</sub>O because both experience hydrogen bonding
 - “Like dissolves like” is a useful rule for deciding if a solute will be soluble in a solvent.
 ```
 
+(review-11-s01)=
 ## Exercises
 
 ```{exercise}

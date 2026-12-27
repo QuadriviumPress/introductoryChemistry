@@ -6,6 +6,8 @@ title: "2.3 Significant Figures"
 
 # 2.3 Significant Figures
 
+[Key Takeaways](#review-02-s03-takeaway) · [Exercises](#review-02-s03)
+
 ```{note} Learning Objectives
 
 1. Apply the concept of significant figures to limit a measurement to the proper number of digits.
@@ -255,6 +257,9 @@ Express the final answer to the proper number of significant figures.
 
 As you have probably realized by now, the biggest issue in determining the number of significant figures in a value is the zero. Is the zero significant or not? One way to unambiguously determine whether a zero is significant or not is to write a number in scientific notation. Scientific notation will include zeros in the coefficient of the number *only if they are significant*. Thus, the number 8.666 × 10<sup>6</sup> has four significant figures. However, the number 8.6660 × 10<sup>6</sup> has five significant figures. That last zero is significant; if it were not, it would not be written in the coefficient. So when in doubt about expressing the number of significant figures in a quantity, use scientific notation and include the number of zeros that are truly significant.
 
+(review-02-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Significant figures in a quantity indicate the number of known values plus one place that is estimated.
@@ -263,6 +268,7 @@ As you have probably realized by now, the biggest issue in determining the numbe
 - In calculations involving multiplication and division, limit significant figures to the least number of significant figures in all the data values.
 ```
 
+(review-02-s03)=
 ## Exercises
 
 ```{exercise}

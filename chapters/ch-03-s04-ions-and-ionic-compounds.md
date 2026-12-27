@@ -6,6 +6,8 @@ title: "3.4 Ions and Ionic Compounds"
 
 # 3.4 Ions and Ionic Compounds
 
+[Key Takeaways](#review-03-s04-takeaway) · [Exercises](#review-03-s04)
+
 ```{note} Learning Objectives
 
 1. Know how ions form.
@@ -337,6 +339,9 @@ The use of so many sodium compounds in prepared and processed foods has alarmed 
 *Food labels include the amount of sodium per serving. This particular label shows that there are 75 mg of sodium in one serving of this particular food item.*
 ```
 
+(review-03-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Ions form when atoms lose or gain electrons.
@@ -346,6 +351,7 @@ The use of so many sodium compounds in prepared and processed foods has alarmed 
 - Groups of atoms can have an overall charge and make ionic compounds.
 ```
 
+(review-03-s04)=
 ## Exercises
 
 ```{exercise}

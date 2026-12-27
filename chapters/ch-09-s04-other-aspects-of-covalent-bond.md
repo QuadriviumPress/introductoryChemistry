@@ -6,6 +6,8 @@ title: "9.4 Other Aspects of Covalent Bonds"
 
 # 9.4 Other Aspects of Covalent Bonds
 
+[Key Takeaways](#review-09-s04-takeaway) · [Exercises](#review-09-s04)
+
 ```{note} Learning Objectives
 
 1. Describe a nonpolar bond and a polar bond.
@@ -241,6 +243,9 @@ Estimate the energy change of this reaction.
 −295 kJ/mol
 ```
 
+(review-09-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Covalent bonds can be nonpolar or polar, depending on the electronegativities of the atoms involved.
@@ -249,6 +254,7 @@ Estimate the energy change of this reaction.
 - Covalent bond energies can be used to estimate the enthalpy changes of chemical reactions.
 ```
 
+(review-09-s04)=
 ## Exercises
 
 ```{exercise}

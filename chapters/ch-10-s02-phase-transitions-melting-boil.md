@@ -6,6 +6,8 @@ title: "10.2 Phase Transitions: Melting, Boiling, and Subliming"
 
 # 10.2 Phase Transitions: Melting, Boiling, and Subliming
 
+[Key Takeaways](#review-10-s02-takeaway) · [Exercises](#review-10-s02)
+
 ```{note} Learning Objectives
 
 1. Describe what happens during a phase change.
@@ -163,6 +165,9 @@ $$
 
 No chemical change is taking place; however, a physical change is taking place.
 
+(review-10-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Phase changes can occur between any two phases of matter.
@@ -170,6 +175,7 @@ No chemical change is taking place; however, a physical change is taking place.
 - All phase changes are isothermal.
 ```
 
+(review-10-s02)=
 ## Exercises
 
 ```{exercise}

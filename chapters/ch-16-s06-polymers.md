@@ -6,6 +6,8 @@ title: "16.6 Polymers"
 
 # 16.6 Polymers
 
+[Key Takeaways](#review-16-s06-takeaway) · [Exercises](#review-16-s06)
+
 ```{note} Learning Objectives
 
 1. Define the terms *monomer* and *polymer*.
@@ -157,12 +159,16 @@ This polymer is known as *cellulose*. Cellulose is a major component in the cell
 Credits: [Nucleotide nucleoside general — Yikrazuul](https://commons.wikimedia.org/wiki/File:Nucleotide_nucleoside_general.svg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Images resized for the web.
 ```
 
+(review-16-s06-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Polymers are long molecules composed of chains of units called monomers.
 - Several important biological polymers include proteins, starch, cellulose, and DNA.
 ```
 
+(review-16-s06)=
 ## Exercises
 
 ```{exercise}

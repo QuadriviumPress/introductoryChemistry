@@ -6,6 +6,8 @@ title: "16.2 Branched Hydrocarbons"
 
 # 16.2 Branched Hydrocarbons
 
+[Key Takeaways](#review-16-s02-takeaway) · [Exercises](#review-16-s02)
+
 ```{note} Learning Objectives
 
 1. Name a branched hydrocarbon from its structure.
@@ -295,12 +297,16 @@ If a benzene ring is treated as a substituent, it is given the name *phenyl*-. T
 
 where the H atoms have been omitted for clarity.
 
+(review-16-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - A unique name can be given to branched hydrocarbons.
 - A unique structure can be drawn for the name of a hydrocarbon.
 ```
 
+(review-16-s02)=
 ## Exercises
 
 ```{exercise}

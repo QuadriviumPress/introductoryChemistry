@@ -6,6 +6,8 @@ title: "9.2 Electron Transfer: Ionic Bonds"
 
 # 9.2 Electron Transfer: Ionic Bonds
 
+[Key Takeaways](#review-09-s02-takeaway) · [Exercises](#review-09-s02)
+
 ```{note} Learning Objectives
 
 1. State the octet rule.
@@ -149,6 +151,9 @@ Excess sodium intake raises blood pressure and increases the risk of cardiovascu
 Credits: [Sodium — Greenhorn1](https://commons.wikimedia.org/wiki/File:Sodium.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Chlorine-sample — Ben Mills (Benjah-bmm27)](https://commons.wikimedia.org/wiki/File:Chlorine-sample.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Table Salt (NaCl) Crystal — JJ Harrison ( https://www.jjharrison.com.au/ )](https://commons.wikimedia.org/wiki/File:Table_Salt_(NaCl)_Crystal.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Images resized for the web.
 ```
 
+(review-09-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The tendency to form species that have eight electrons in the valence shell is called the octet rule.
@@ -156,6 +161,7 @@ Credits: [Sodium — Greenhorn1](https://commons.wikimedia.org/wiki/File:Sodium.
 - The strength of ionic bonding depends on the magnitude of the charges and the sizes of the ions.
 ```
 
+(review-09-s02)=
 ## Exercises
 
 ```{exercise}

@@ -6,6 +6,8 @@ title: "Chapter 8 Electronic Structure"
 
 # Chapter 8 Electronic Structure
 
+[Additional exercises](ch-08-s06-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 Normal light microscopes can magnify objects up to about 1,500 times. Electron microscopes can magnify objects up to 1,000,000 times. Why can electron microscopes magnify images so much?

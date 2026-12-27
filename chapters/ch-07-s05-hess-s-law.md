@@ -6,6 +6,8 @@ title: "7.5 Hess’s Law"
 
 # 7.5 Hess’s Law
 
+[Key Takeaway](#review-07-s05-takeaway) · [Exercises](#review-07-s05)
+
 ```{note} Learning Objective
 
 1. Learn how to combine chemical equations and their enthalpy changes.
@@ -181,11 +183,15 @@ $\text{2PbCl}_{2}\text{ }\rightarrow{}\text{ Pb + PbCl}_{4}$
 +136 kJ
 ```
 
+(review-07-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Hess’s law allows us to combine reactions algebraically and then combine their enthalpy changes the same way.
 ```
 
+(review-07-s05)=
 ## Exercises
 
 ```{exercise}

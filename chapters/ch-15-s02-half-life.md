@@ -6,6 +6,8 @@ title: "15.2 Half-Life"
 
 # 15.2 Half-Life
 
+[Key Takeaways](#review-15-s02-takeaway) · [Exercises](#review-15-s02)
+
 ```{note} Learning Objectives
 
 1. Define *half-life*.
@@ -160,12 +162,16 @@ The half-life of titanium-44 is 60.0 y. A sample of titanium contains 0.600 g of
 0.189 g
 ```
 
+(review-15-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Natural radioactive processes are characterized by a half-life, the time it takes for half of the material to decay radioactively.
 - The amount of material left over after a certain number of half-lives can be easily calculated.
 ```
 
+(review-15-s02)=
 ## Exercises
 
 ```{exercise}

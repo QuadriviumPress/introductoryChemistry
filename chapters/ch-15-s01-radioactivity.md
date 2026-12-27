@@ -6,6 +6,8 @@ title: "15.1 Radioactivity"
 
 # 15.1 Radioactivity
 
+[Key Takeaways](#review-15-s01-takeaway) · [Exercises](#review-15-s01)
+
 ```{note} Learning Objective
 
 1. Define and give examples of the major types of radioactivity.
@@ -143,12 +145,16 @@ $$
 
 where ${_{\text{0}}^{\text{1}}}\text{n}$ is a neutron. As with any nuclear process, the sums of the atomic numbers and mass numbers must be the same on both sides of the equation. Spontaneous fission is found only in large nuclei. Lead-208 is stable and does not fission spontaneously; measurable spontaneous fission occurs in much heavier nuclei, such as isotopes of uranium. (The fission used in nuclear power plants and in one type of nuclear bomb is induced by a neutron, rather than spontaneous.)
 
+(review-15-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The major types of radioactivity include alpha particles, beta particles, and gamma rays.
 - Fission is a type of radioactivity in which large nuclei spontaneously break apart into smaller nuclei.
 ```
 
+(review-15-s01)=
 ## Exercises
 
 ```{exercise}

@@ -6,6 +6,8 @@ title: "Chapter 2 Measurements"
 
 # Chapter 2 Measurements
 
+[Additional exercises](ch-02-s06-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 Data suggest that a male child will weigh 50% of his adult weight at about 11 years of age. However, he will reach 50% of his adult height at only 2 years of age. It is obvious, then, that people eventually stop growing up but continue to grow out. Data also suggest that the average human height has been increasing over time. In industrialized countries, the average height of people increased 5.5 inches from 1810 to 1984. Most scientists attribute this simple, basic measurement of the human body to better health and nutrition.

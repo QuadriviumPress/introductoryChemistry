@@ -6,6 +6,8 @@ title: "4.1 The Chemical Equation"
 
 # 4.1 The Chemical Equation
 
+[Key Takeaways](#review-04-s01-takeaway) · [Exercises](#review-04-s01)
+
 ```{note} Learning Objectives
 
 1. Define *chemical equation*.
@@ -114,12 +116,16 @@ $$
 {\text{2NaHCO}}_{\text{3}}\text{(s)}\,\xrightarrow{\text{200}^{\circ}\text{C}}\,{\text{Na}}_{\text{2}}{\text{CO}}_{\text{3}}\text{(s)}+{\text{CO}}_{\text{2}}\text{(g)}+{\text{H}}_{\text{2}}\text{O}(\ell{})
 $$
 
+(review-04-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - A chemical equation is a concise description of a chemical reaction.
 - Proper chemical equations are balanced.
 ```
 
+(review-04-s01)=
 ## Exercises
 
 ```{exercise}

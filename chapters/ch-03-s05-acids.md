@@ -6,6 +6,8 @@ title: "3.5 Acids"
 
 # 3.5 Acids
 
+[Key Takeaways](#review-03-s05-takeaway) · [Exercises](#review-03-s05)
+
 ```{note} Learning Objectives
 
 1. Define *acid*.
@@ -81,6 +83,9 @@ All acids have some similar properties. For example, acids have a sour taste; in
 
 Acids are very prevalent in the world around us. We have already mentioned that citrus fruits contain acid; among other compounds, they contain citric acid, H<sub>3</sub>C<sub>6</sub>H<sub>5</sub>O<sub>7</sub>(aq). Oxalic acid, H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>(aq), is found in spinach and other green leafy vegetables. Hydrochloric acid not only is found in the stomach (stomach acid) but also can be bought in hardware stores as a cleaner for concrete and masonry. Phosphoric acid is an ingredient in some soft drinks.
 
+(review-03-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - An acid is a compound of the H<sup>+</sup> ion dissolved in water.
@@ -88,6 +93,7 @@ Acids are very prevalent in the world around us. We have already mentioned that 
 - Acids have certain chemical properties that distinguish them from other compounds.
 ```
 
+(review-03-s05)=
 ## Exercises
 
 ```{exercise}

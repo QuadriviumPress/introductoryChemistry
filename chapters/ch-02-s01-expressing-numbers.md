@@ -6,6 +6,8 @@ title: "2.1 Expressing Numbers"
 
 # 2.1 Expressing Numbers
 
+[Key Takeaways](#review-02-s01-takeaway) · [Exercises](#review-02-s01)
+
 ```{note} Learning Objective
 
 1. Learn to express numbers properly.
@@ -126,6 +128,9 @@ Many quantities in chemistry are expressed in scientific notation. When performi
 Credits: [Casio fx-991EX Scientific Calculator — David Wheatley](https://commons.wikimedia.org/wiki/File:Casio_fx-991EX_Scientific_Calculator.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Images resized for the web.
 ```
 
+(review-02-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Standard notation expresses a number normally.
@@ -133,6 +138,7 @@ Credits: [Casio fx-991EX Scientific Calculator — David Wheatley](https://commo
 - The power of 10 is positive for numbers greater than 1 and negative for numbers between 0 and 1.
 ```
 
+(review-02-s01)=
 ## Exercises
 
 ```{exercise}

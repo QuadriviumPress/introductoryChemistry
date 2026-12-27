@@ -6,6 +6,8 @@ title: "12.4 Strong and Weak Acids and Bases and Their Salts"
 
 # 12.4 Strong and Weak Acids and Bases and Their Salts
 
+[Key Takeaways](#review-12-s04-takeaway) · [Exercises](#review-12-s04)
+
 ```{note} Learning Objectives
 
 1. Define a strong and a weak acid and base.
@@ -235,6 +237,9 @@ Identify each salt as acidic, basic, or neutral.
 
 Some salts are composed of ions that come from both weak acids and weak bases. The overall effect on an aqueous solution depends on which ion exerts more influence on the overall acidity. We will not consider such salts here.
 
+(review-12-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Strong acids and bases are 100% ionized in aqueous solution.
@@ -242,6 +247,7 @@ Some salts are composed of ions that come from both weak acids and weak bases. T
 - Salts of weak acids or bases can affect the acidity or basicity of their aqueous solutions.
 ```
 
+(review-12-s04)=
 ## Exercises
 
 ```{exercise}

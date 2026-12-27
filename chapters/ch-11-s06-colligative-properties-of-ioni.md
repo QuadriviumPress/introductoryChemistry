@@ -6,6 +6,8 @@ title: "11.6 Colligative Properties of Ionic Solutes"
 
 # 11.6 Colligative Properties of Ionic Solutes
 
+[Key Takeaways](#review-11-s06-takeaway) · [Exercises](#review-11-s06)
+
 ```{note} Learning Objective
 
 1. Determine the colligative properties of solutions of ionic solutes.
@@ -162,12 +164,16 @@ So why do people add some salt to boiling water? There are several possible reas
 Credits: [Pasta boiling — MarkTraceur](https://commons.wikimedia.org/wiki/File:Pasta_boiling.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Images resized for the web.
 ```
 
+(review-11-s06-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - For ionic solutes, the calculation of colligative properties must include the fact that the solutes separate into multiple particles when they dissolve.
 - The equations for calculating colligative properties of solutions of ionic solvents include the van’t Hoff factor, *i*.
 ```
 
+(review-11-s06)=
 ## Exercises
 
 ```{exercise}

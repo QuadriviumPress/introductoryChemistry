@@ -6,6 +6,8 @@ title: "7.1 Energy"
 
 # 7.1 Energy
 
+[Key Takeaways](#review-07-s01-takeaway) · [Exercises](#review-07-s01)
+
 ```{note} Learning Objectives
 
 1. Define *energy*.
@@ -91,12 +93,16 @@ In the study of energy, we use the term **system** (*The part of the universe un
 
 One of the fundamental ideas about the total energy of an isolated system is that is does not increase or decrease. When this happens to a quantity, we say that the quantity is *conserved*. The statement that the total energy of an isolated system does not change is called the **law of conservation of energy** (*The total energy of an isolated system does not increase or decrease.*). As a scientific law, this concept occupies the highest level of understanding we have about the natural universe.
 
+(review-07-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Energy is the ability to do work and uses the unit joule.
 - The law of conservation of energy states that the total energy of an isolated system does not increase or decrease.
 ```
 
+(review-07-s01)=
 ## Exercises
 
 ```{exercise}

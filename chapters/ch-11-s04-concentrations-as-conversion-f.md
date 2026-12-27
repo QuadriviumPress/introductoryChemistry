@@ -6,6 +6,8 @@ title: "11.4 Concentrations as Conversion Factors"
 
 # 11.4 Concentrations as Conversion Factors
 
+[Key Takeaway](#review-11-s04-takeaway) · [Exercises](#review-11-s04)
+
 ```{note} Learning Objective
 
 1. Apply concentration units as conversion factors.
@@ -251,11 +253,15 @@ Use the balanced chemical reaction for MnO<sub>4</sub><sup>−</sup> and H<sub>2
 7.28 g
 ```
 
+(review-11-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Know how to apply concentration units as conversion factors.
 ```
 
+(review-11-s04)=
 ## Exercises
 
 ```{exercise}

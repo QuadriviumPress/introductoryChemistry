@@ -6,6 +6,8 @@ title: "9.6 Molecular Shapes"
 
 # 9.6 Molecular Shapes
 
+[Key Takeaway](#review-09-s06-takeaway) · [Exercises](#review-09-s06)
+
 ```{note} Learning Objective
 
 1. Determine the shape of simple molecules.
@@ -148,11 +150,15 @@ Tetrahedral
 | 4 | 2 | bent |
 ```
 
+(review-09-s06-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - The approximate shape of a molecule can be predicted from the number of electron groups and the number of surrounding atoms.
 ```
 
+(review-09-s06)=
 ## Exercises
 
 ```{exercise}

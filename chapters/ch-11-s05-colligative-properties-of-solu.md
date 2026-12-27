@@ -6,6 +6,8 @@ title: "11.5 Colligative Properties of Solutions"
 
 # 11.5 Colligative Properties of Solutions
 
+[Key Takeaways](#review-11-s05-takeaway) · [Exercises](#review-11-s05)
+
 ```{note} Learning Objectives
 
 1. Name the four colligative properties.
@@ -368,6 +370,9 @@ Osmotic Pressure and Red Blood Cells. (a) This is what a normal red blood cell l
 
 Osmotic pressure is also the reason you should not drink seawater if you’re stranded in a lifeboat on an ocean; seawater has a higher osmotic pressure than most of the fluids in your body. You *can* drink the water, but ingesting it will pull water out of your cells as osmosis works to dilute the seawater. Ironically, your cells will die of thirst, and you will also die. (It is OK to drink the water if you are stranded on a body of freshwater, at least from an osmotic pressure perspective.) Osmotic pressure is also thought to be important—in addition to capillary action—in getting water to the tops of tall trees.
 
+(review-11-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Colligative properties depend only on the number of dissolved particles (that is, the concentration), not their identity.
@@ -376,6 +381,7 @@ Osmotic pressure is also the reason you should not drink seawater if you’re st
 - Osmotic pressure is caused by concentration differences between solutions separated by a semipermeable membrane and is an important biological issue.
 ```
 
+(review-11-s05)=
 ## Exercises
 
 ```{exercise}

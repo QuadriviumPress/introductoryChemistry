@@ -6,6 +6,8 @@ title: "10.4 Solids"
 
 # 10.4 Solids
 
+[Key Takeaways](#review-10-s04-takeaway) · [Exercises](#review-10-s04)
+
 ```{note} Learning Objectives
 
 1. Describe the general properties of a solid.
@@ -131,12 +133,16 @@ NaHCO<sub>3</sub> is also known as baking soda, which is used in many baked good
 Credits: [Salt evaporation ponds, Swakopmund — Olga Ernst](https://commons.wikimedia.org/wiki/File:Salt_evaporation_ponds,_Swakopmund.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Images resized for the web.
 ```
 
+(review-10-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Solids can be divided into amorphous solids and crystalline solids.
 - Crystalline solids can be ionic, molecular, covalent network, or metallic.
 ```
 
+(review-10-s04)=
 ## Exercises
 
 ```{exercise}

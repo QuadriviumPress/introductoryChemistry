@@ -6,6 +6,8 @@ title: "5.4 Mole-Mass and Mass-Mass Calculations"
 
 # 5.4 Mole-Mass and Mass-Mass Calculations
 
+[Key Takeaways](#review-05-s04-takeaway) · [Exercises](#review-05-s04)
+
 ```{note} Learning Objectives
 
 1. From a given number of moles of a substance, calculate the mass of another substance involved using the balanced chemical equation.
@@ -229,6 +231,9 @@ $\text{Zn(s) + 2HCl(aq) }\rightarrow{}\text{ ZnCl}_{2}\text{(aq) + H}_{2}\text{(
 3.77 g
 ```
 
+(review-05-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Mole quantities of one substance can be related to mass quantities using a balanced chemical equation.
@@ -236,6 +241,7 @@ $\text{Zn(s) + 2HCl(aq) }\rightarrow{}\text{ ZnCl}_{2}\text{(aq) + H}_{2}\text{(
 - In all cases, quantities of a substance must be converted to moles before the balanced chemical equation can be used to convert to moles of another substance.
 ```
 
+(review-05-s04)=
 ## Exercises
 
 ```{exercise}

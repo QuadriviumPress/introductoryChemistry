@@ -6,6 +6,8 @@ title: "2.5 Other Units: Temperature and Density"
 
 # 2.5 Other Units: Temperature and Density
 
+[Key Takeaways](#review-02-s05-takeaway) · [Exercises](#review-02-s05)
+
 ```{note} Learning Objectives
 
 1. Learn about the various temperature scales that are commonly used in chemistry.
@@ -289,6 +291,9 @@ Other countries use the Celsius scale for everyday purposes. Therefore, oven dia
 Credits: [Oven thermometer 1 2017-07-24 — F ASTILY](https://commons.wikimedia.org/wiki/File:Oven_thermometer_1_2017-07-24.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Images resized for the web.
 ```
 
+(review-02-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Chemistry uses the Celsius and Kelvin scales to express temperatures.
@@ -298,6 +303,7 @@ Credits: [Oven thermometer 1 2017-07-24 — F ASTILY](https://commons.wikimedia.
 - Density can be used to calculate volume from a given mass or mass from a given volume.
 ```
 
+(review-02-s05)=
 ## Exercises
 
 ```{exercise}

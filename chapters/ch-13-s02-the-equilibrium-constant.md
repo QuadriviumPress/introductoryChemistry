@@ -6,6 +6,8 @@ title: "13.2 The Equilibrium Constant"
 
 # 13.2 The Equilibrium Constant
 
+[Key Takeaways](#review-13-s02-takeaway) · [Exercises](#review-13-s02)
+
 ```{note} Learning Objectives
 
 1. Explain the importance of the equilibrium constant.
@@ -322,6 +324,9 @@ $$
 
 because the two solids and one liquid would not appear in the expression.
 
+(review-13-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Every chemical equilibrium can be characterized by an equilibrium constant, known as *K*<sub>eq</sub>.
@@ -329,6 +334,7 @@ because the two solids and one liquid would not appear in the expression.
 - Solids and liquids do not appear in the expression for the equilibrium constant.
 ```
 
+(review-13-s02)=
 ## Exercises
 
 ```{exercise}

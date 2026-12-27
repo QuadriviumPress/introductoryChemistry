@@ -6,6 +6,8 @@ title: "2.2 Expressing Units"
 
 # 2.2 Expressing Units
 
+[Key Takeaways](#review-02-s02-takeaway) · [Exercises](#review-02-s02)
+
 ```{note} Learning Objectives
 
 1. Learn the units that go with various quantities.
@@ -110,6 +112,9 @@ Units not only are multiplied together but also can be divided. For example, if 
 2. 0.203 m/min
 ```
 
+(review-02-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Numbers tell “how much,” and units tell “of what.”
@@ -118,6 +123,7 @@ Units not only are multiplied together but also can be divided. For example, if 
 - Units can be multiplied and divided to generate new units for quantities.
 ```
 
+(review-02-s02)=
 ## Exercises
 
 ```{exercise}

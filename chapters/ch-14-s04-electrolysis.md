@@ -6,6 +6,8 @@ title: "14.4 Electrolysis"
 
 # 14.4 Electrolysis
 
+[Key Takeaways](#review-14-s04-takeaway) · [Exercises](#review-14-s04)
+
 ```{note} Learning Objectives
 
 1. Describe electrolysis from a perspective of redox reactions.
@@ -58,12 +60,16 @@ Another application of electrolysis is **electroplating** (*The deposition of a 
 14.4 Electrolysis
 ```
 
+(review-14-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Electrolysis is the forcing of a nonspontaneous redox reaction to occur by the introduction of electricity into a cell from an outside source.
 - Electrolysis is used to isolate elements and electroplate objects.
 ```
 
+(review-14-s04)=
 ## Exercises
 
 ```{exercise}

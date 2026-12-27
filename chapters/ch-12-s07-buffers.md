@@ -6,6 +6,8 @@ title: "12.7 Buffers"
 
 # 12.7 Buffers
 
+[Key Takeaway](#review-12-s07-takeaway) · [Exercises](#review-12-s07)
+
 ```{note} Learning Objectives
 
 1. Define *buffer*.
@@ -120,11 +122,15 @@ Because the acid properties of aspirin may be problematic, many aspirin brands o
 As useful and common as aspirin is, it was formally marketed as a drug starting in 1899. The US Food and Drug Administration (FDA), the governmental agency charged with overseeing and approving drugs in the United States, wasn’t formed until 1906. Some have argued that if the FDA had been formed before aspirin was introduced, aspirin may never have gotten approval due to its potential for side effects—gastrointestinal bleeding, ringing in the ears, Reye’s syndrome (a liver problem), and some allergic reactions. However, recently aspirin has been touted for its effects in lessening heart attacks and strokes, so it is likely that aspirin is here to stay.
 ```
 
+(review-12-s07-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - A buffer is a solution that resists sudden changes in pH.
 ```
 
+(review-12-s07)=
 ## Exercises
 
 ```{exercise}

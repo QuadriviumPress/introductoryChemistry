@@ -6,6 +6,8 @@ title: "12.3 Acid-Base Titrations"
 
 # 12.3 Acid-Base Titrations
 
+[Key Takeaways](#review-12-s03-takeaway) · [Exercises](#review-12-s03)
+
 ```{note} Learning Objectives
 
 1. Describe a titration experiment.
@@ -102,12 +104,16 @@ $\text{H}_{2}\text{C}_{2}\text{O}_{4}\text{ + 2NaOH }\rightarrow{}\text{ Na}_{2}
 
 How does one know if a reaction is at its equivalence point? Usually, the person performing the titration adds a small amount of an **indicator** (*A substance whose color change indicates the equivalence point of a titration.*), a substance that changes color depending on the acidity or basicity of the solution. Because different indicators change colors at different levels of acidity, choosing the correct one is important in performing an accurate titration.
 
+(review-12-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - A titration is the quantitative reaction of an acid and a base.
 - Indicators are used to show that all the analyte has reacted with the titrant.
 ```
 
+(review-12-s03)=
 ## Exercises
 
 ```{exercise}

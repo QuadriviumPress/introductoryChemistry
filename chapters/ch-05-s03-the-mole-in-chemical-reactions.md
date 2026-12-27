@@ -6,6 +6,8 @@ title: "5.3 The Mole in Chemical Reactions"
 
 # 5.3 The Mole in Chemical Reactions
 
+[Key Takeaways](#review-05-s03-takeaway) · [Exercises](#review-05-s03)
+
 ```{note} Learning Objectives
 
 1. Balance a chemical equation in terms of moles.
@@ -145,12 +147,16 @@ Using the above equation, how many moles of H<sub>2</sub>O are produced when 154
 
 It is important to reiterate that balanced chemical equations are balanced in terms of *moles*. Not grams, kilograms, or liters—but moles. Any stoichiometry problem will likely need to work through the mole unit at some point, especially if you are working with a balanced chemical reaction.
 
+(review-05-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Balanced chemical reactions are balanced in terms of moles.
 - A balanced chemical reaction gives equivalences in moles that allow stoichiometry calculations to be performed.
 ```
 
+(review-05-s03)=
 ## Exercises
 
 ```{exercise}

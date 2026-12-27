@@ -6,6 +6,8 @@ title: "4.3 Ionic Equations: A Closer Look"
 
 # 4.3 Ionic Equations: A Closer Look
 
+[Key Takeaways](#review-04-s03-takeaway) · [Exercises](#review-04-s03)
+
 ```{note} Learning Objectives
 
 1. Write ionic equations for chemical reactions between ionic compounds.
@@ -234,6 +236,9 @@ Credits: [Domestic water heater in Oak Hill, Virginia — Famartin](https://comm
 Credits: [Grand Canyon view from Pima Point 2010 — Chensiyuan](https://commons.wikimedia.org/wiki/File:Grand_Canyon_view_from_Pima_Point_2010.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Images resized for the web.
 ```
 
+(review-04-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Ionic compounds that dissolve separate into individual ions.
@@ -241,6 +246,7 @@ Credits: [Grand Canyon view from Pima Point 2010 — Chensiyuan](https://commons
 - Net ionic equations show only the ions and other substances that change in a chemical reaction.
 ```
 
+(review-04-s03)=
 ## Exercises
 
 ```{exercise}

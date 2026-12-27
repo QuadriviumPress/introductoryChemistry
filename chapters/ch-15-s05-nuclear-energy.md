@@ -6,6 +6,8 @@ title: "15.5 Nuclear Energy"
 
 # 15.5 Nuclear Energy
 
+[Key Takeaways](#review-15-s05-takeaway) · [Exercises](#review-15-s05)
+
 ```{note} Learning Objectives
 
 1. Explain where nuclear energy comes from.
@@ -179,12 +181,16 @@ Notice that the amount of energy given off per mole of this reaction is about on
 
 Fusion powers the sun and other stars and also occurs in thermonuclear weapons. Laboratory research uses magnetic confinement or rapid compression to create conditions for controlled fusion. On December 5, 2022, the National Ignition Facility achieved [fusion ignition in a laboratory experiment](https://www.energy.gov/articles/doe-national-laboratory-makes-history-achieving-fusion-ignition): the fusion reactions released about 3.15 MJ, exceeding the 2.05 MJ of laser energy delivered to the target. That comparison concerns energy delivered to the fuel, rather than all the energy used to run the facility. The experiment demonstrated a major scientific milestone; producing electricity requires further advances in efficiency, repeated operation, and conversion of fusion energy into useful power.
 
+(review-15-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Nuclear energy comes from tiny mass changes in nuclei as radioactive processes occur.
 - In fission, large nuclei break apart and release energy; in fusion, small nuclei merge together and release energy.
 ```
 
+(review-15-s05)=
 ## Exercises
 
 ```{exercise}

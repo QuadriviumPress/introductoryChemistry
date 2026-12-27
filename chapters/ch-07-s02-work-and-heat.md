@@ -6,6 +6,8 @@ title: "7.2 Work and Heat"
 
 # 7.2 Work and Heat
 
+[Key Takeaways](#review-07-s02-takeaway) · [Exercises](#review-07-s02)
+
 ```{note} Learning Objectives
 
 1. Define a type of work in terms of pressure and volume.
@@ -210,6 +212,9 @@ Gold has a specific heat of 0.129 J/g·°C. If 1,377 J are needed to increase th
 | oxygen | 0.918 |
 ```
 
+(review-07-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Work can be defined as a gas changing volume against a constant external pressure.
@@ -217,6 +222,7 @@ Gold has a specific heat of 0.129 J/g·°C. If 1,377 J are needed to increase th
 - Heat can be calculated in terms of mass, temperature change, and specific heat.
 ```
 
+(review-07-s02)=
 ## Exercises
 
 ```{exercise}

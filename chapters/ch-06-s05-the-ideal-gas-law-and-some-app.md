@@ -6,6 +6,8 @@ title: "6.5 The Ideal Gas Law and Some Applications"
 
 # 6.5 The Ideal Gas Law and Some Applications
 
+[Key Takeaways](#review-06-s05-takeaway) · [Exercises](#review-06-s05)
+
 ```{note} Learning Objectives
 
 1. Learn the ideal gas law.
@@ -385,6 +387,9 @@ $n\text{ = 0.021 mol air}$
 This ends up being about 0.6 g of air per breath—not much but enough to keep us alive.
 ```
 
+(review-06-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The ideal gas law relates the four independent physical properties of a gas at any time.
@@ -394,6 +399,7 @@ This ends up being about 0.6 g of air per breath—not much but enough to keep u
 - The ideal gas law can be used to determine densities of gases.
 ```
 
+(review-06-s05)=
 ## Exercises
 
 ```{exercise}

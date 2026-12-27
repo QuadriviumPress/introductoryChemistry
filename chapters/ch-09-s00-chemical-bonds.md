@@ -6,6 +6,8 @@ title: "Chapter 9 Chemical Bonds"
 
 # Chapter 9 Chemical Bonds
 
+[Additional exercises](ch-09-s07-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 Diamond is the hardest natural material known on Earth. Yet diamond is just pure carbon. What is special about this element that makes diamond so hard?

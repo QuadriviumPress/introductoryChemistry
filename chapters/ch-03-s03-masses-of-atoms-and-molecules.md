@@ -6,6 +6,8 @@ title: "3.3 Masses of Atoms and Molecules"
 
 # 3.3 Masses of Atoms and Molecules
 
+[Key Takeaways](#review-03-s03-takeaway) · [Exercises](#review-03-s03)
+
 ```{note} Learning Objective
 
 1. Express the masses of atoms and molecules.
@@ -162,6 +164,9 @@ Sulfur hexafluoride also has another interesting use: a spark suppressant in hig
 Credits: [Medical decontamination exercise (8856731) — U.S. Army National Guard photo by Spc. Israel Fernandez](https://commons.wikimedia.org/wiki/File:Medical_decontamination_exercise_(8856731).jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Sulfur-hexafluoride-3D-balls — Ben Mills (Benjah-bmm27)](https://commons.wikimedia.org/wiki/File:Sulfur-hexafluoride-3D-balls.png), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [SF6 Schaltanlage Schnittmodel Leistungsschalter — Photograph: wdwd](https://commons.wikimedia.org/wiki/File:SF6_Schaltanlage_Schnittmodel_Leistungsschalter.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Images resized for the web.
 ```
 
+(review-03-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The atomic mass unit (u) is a unit that describes the masses of individual atoms and molecules.
@@ -169,6 +174,7 @@ Credits: [Medical decontamination exercise (8856731) — U.S. Army National Guar
 - The molecular mass is the sum of the masses of the atoms in a molecule.
 ```
 
+(review-03-s03)=
 ## Exercises
 
 ```{exercise}

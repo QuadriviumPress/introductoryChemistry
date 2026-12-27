@@ -6,6 +6,8 @@ title: "13.3 Shifting Equilibria: Le Chatelier’s Principle"
 
 # 13.3 Shifting Equilibria: Le Chatelier’s Principle
 
+[Key Takeaways](#review-13-s03-takeaway) · [Exercises](#review-13-s03)
+
 ```{note} Learning Objectives
 
 1. Define *Le Chatelier’s principle*.
@@ -187,6 +189,9 @@ The solubility of aluminum in soil—and thus the ability of plants to absorb it
 Credits: [Hydrangea macrophylla pink and blue — Gustamons](https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_pink_and_blue.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Images resized for the web.
 ```
 
+(review-13-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Le Chatelier’s principle addresses how an equilibrium shifts when the conditions of an equilibrium are changed.
@@ -194,6 +199,7 @@ Credits: [Hydrangea macrophylla pink and blue — Gustamons](https://commons.wik
 - Catalysts do not affect the position of an equilibrium; they help reactions achieve equilibrium faster.
 ```
 
+(review-13-s03)=
 ## Exercises
 
 ```{exercise}

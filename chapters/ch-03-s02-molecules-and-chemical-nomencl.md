@@ -6,6 +6,8 @@ title: "3.2 Molecules and Chemical Nomenclature"
 
 # 3.2 Molecules and Chemical Nomenclature
 
+[Key Takeaways](#review-03-s02-takeaway) · [Exercises](#review-03-s02)
+
 ```{note} Learning Objectives
 
 1. Define *molecule*.
@@ -161,6 +163,9 @@ Give the formula for each molecule.
 
 Some simple molecules have common names that we use as part of the formal system of chemical nomenclature. For example, H<sub>2</sub>O is given the name *water*, not *dihydrogen monoxide*. NH<sub>3</sub> is called *ammonia*, while CH<sub>4</sub> is called *methane*. We will occasionally see other molecules that have common names; we will point them out as they occur.
 
+(review-03-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Molecules are groups of atoms that behave as a single unit.
@@ -168,6 +173,7 @@ Some simple molecules have common names that we use as part of the formal system
 - There are rules that can express a unique name for any given molecule, and a unique formula for any given name.
 ```
 
+(review-03-s02)=
 ## Exercises
 
 ```{exercise}

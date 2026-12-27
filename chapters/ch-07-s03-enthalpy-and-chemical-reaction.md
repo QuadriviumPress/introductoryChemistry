@@ -6,6 +6,8 @@ title: "7.3 Enthalpy and Chemical Reactions"
 
 # 7.3 Enthalpy and Chemical Reactions
 
+[Key Takeaways](#review-07-s03-takeaway) · [Exercises](#review-07-s03)
+
 ```{note} Learning Objectives
 
 1. Define *enthalpy*.
@@ -239,6 +241,9 @@ The reaction warms 750.0 g of H<sub>2</sub>O by 28.4°C. What is Δ*H* for the r
 −891 kJ
 ```
 
+(review-07-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Every chemical reaction occurs with a concurrent change in energy.
@@ -247,6 +252,7 @@ The reaction warms 750.0 g of H<sub>2</sub>O by 28.4°C. What is Δ*H* for the r
 - Enthalpy changes are measured by using calorimetry.
 ```
 
+(review-07-s03)=
 ## Exercises
 
 ```{exercise}

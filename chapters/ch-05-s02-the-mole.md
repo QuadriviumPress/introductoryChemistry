@@ -6,6 +6,8 @@ title: "5.2 The Mole"
 
 # 5.2 The Mole
 
+[Key Takeaways](#review-05-s02-takeaway) · [Exercises](#review-05-s02)
+
 ```{note} Learning Objectives
 
 1. Describe the unit *mole*.
@@ -226,12 +228,16 @@ If the density of benzene, C<sub>6</sub>H<sub>6</sub>, is 0.879 g/mL, how many m
 0.201 mol
 ```
 
+(review-05-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The mole is a key unit in chemistry.
 - The molar mass of a substance, in grams, is numerically equal to one atom’s or molecule’s mass in atomic mass units.
 ```
 
+(review-05-s02)=
 ## Exercises
 
 ```{exercise}

@@ -6,6 +6,8 @@ title: "7.6 Formation Reactions"
 
 # 7.6 Formation Reactions
 
+[Key Takeaways](#review-07-s06-takeaway) · [Exercises](#review-07-s06)
+
 ```{note} Learning Objectives
 
 1. Define a *formation reaction* and be able to recognize one.
@@ -321,12 +323,16 @@ This table is very useful. Assuming a 2,000 Cal daily diet, if our diet consists
 When your body works, it uses calories provided by the diet as its energy source. If we eat more calories than our body uses, we gain weight—about 1 lb of weight for every additional 3,500 Cal we ingest. Similarly, if we want to lose weight, we need to expend an extra 3,500 Cal than we ingest to lose 1 lb of weight. No fancy or fad diets are needed; maintaining an ideal body weight is a straightforward matter of thermochemistry—pure and simple.
 ```
 
+(review-07-s06-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - A formation reaction is the formation of one mole of a substance from its constituent elements.
 - Enthalpies of formation are used to determine the enthalpy change of any given reaction.
 ```
 
+(review-07-s06)=
 ## Exercises
 
 ```{exercise}

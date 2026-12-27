@@ -6,6 +6,8 @@ title: "3.1 Atomic Theory"
 
 # 3.1 Atomic Theory
 
+[Key Takeaways](#review-03-s01-takeaway) · [Exercises](#review-03-s01)
+
 ```{note} Learning Objectives
 
 1. State the modern atomic theory.
@@ -179,6 +181,9 @@ How many protons are in ${_{\text{11}}^{\text{23}}}\text{N}\text{a}$?
 
 It is also common to state the mass number after the name of an element to indicate a particular isotope. *Carbon-12* represents an isotope of carbon with 6 protons and 6 neutrons, while *uranium-238* is an isotope of uranium that has 146 neutrons.
 
+(review-03-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Chemistry is based on the modern atomic theory, which states that all matter is composed of atoms.
@@ -189,6 +194,7 @@ It is also common to state the mass number after the name of an element to indic
 - The periodic table is a chart that organizes all the elements.
 ```
 
+(review-03-s01)=
 ## Exercises
 
 ```{exercise}

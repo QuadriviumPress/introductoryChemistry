@@ -6,6 +6,8 @@ title: "Chapter 11 Solutions"
 
 # Chapter 11 Solutions
 
+[Additional exercises](ch-11-s07-end-of-chapter-material.md)
+
 ```{note} Opening Essay
 
 More than 70% of the earth’s surface is covered by a very important solution—seawater. It is likely that without seawater, no life would exist on Earth.

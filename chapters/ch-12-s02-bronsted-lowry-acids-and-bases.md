@@ -6,6 +6,8 @@ title: "12.2 Brønsted-Lowry Acids and Bases"
 
 # 12.2 Brønsted-Lowry Acids and Bases
 
+[Key Takeaways](#review-12-s02-takeaway) · [Exercises](#review-12-s02)
+
 ```{note} Learning Objectives
 
 1. Identify a Brønsted-Lowry acid and a Brønsted-Lowry base.
@@ -192,12 +194,16 @@ Perhaps the most dangerous household chemical is the lye-based drain cleaner. Ly
 *Drain cleaners can be made from a reactive material that is less caustic than a base.*
 ```
 
+(review-12-s02-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - A Brønsted-Lowry acid is a proton donor; a Brønsted-Lowry base is a proton acceptor.
 - Acid-base reactions include two sets of conjugate acid-base pairs.
 ```
 
+(review-12-s02)=
 ## Exercises
 
 ```{exercise}

@@ -6,6 +6,8 @@ title: "2.4 Converting Units"
 
 # 2.4 Converting Units
 
+[Key Takeaways](#review-02-s04-takeaway) · [Exercises](#review-02-s04)
+
 ```{note} Learning Objective
 
 1. Convert from one unit to another unit of the same type.
@@ -362,6 +364,9 @@ The 767 took off from Montreal on its way to Ottawa, ultimately heading for Edmo
 What happened? At the time, Canada was transitioning from the older English system to the metric system. The Boeing 767s were the first aircraft whose gauges were calibrated in the metric system of units (liters and kilograms) rather than the English system of units (gallons and pounds). Thus, when the fuel gauge read 22,300, the gauge meant kilograms, but the ground crew mistakenly fueled the plane with 22,300 *pounds* of fuel. This ended up being just less than half of the fuel needed to make the trip, causing the engines to quit about halfway to Ottawa. Quick thinking and extraordinary skill saved the lives of 61 passengers and 8 crew members—an incident that would not have occurred if people were watching their units.
 ```
 
+(review-02-s04-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Units can be converted to other units using the proper conversion factors.
@@ -371,6 +376,7 @@ What happened? At the time, Canada was transitioning from the older English syst
 - Exact numbers do not affect the determination of significant figures.
 ```
 
+(review-02-s04)=
 ## Exercises
 
 ```{exercise}

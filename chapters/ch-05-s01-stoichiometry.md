@@ -6,6 +6,8 @@ title: "5.1 Stoichiometry"
 
 # 5.1 Stoichiometry
 
+[Key Takeaway](#review-05-s01-takeaway) · [Exercises](#review-05-s01)
+
 ```{note} Learning Objectives
 
 1. Define *stoichiometry*.
@@ -178,11 +180,15 @@ How many molecules of Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> can you make fr
 259 molecules
 ```
 
+(review-05-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Quantities of substances can be related to each other using balanced chemical equations.
 ```
 
+(review-05-s01)=
 ## Exercises
 
 ```{exercise}

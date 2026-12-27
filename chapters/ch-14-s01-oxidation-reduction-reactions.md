@@ -6,6 +6,8 @@ title: "14.1 Oxidation-Reduction Reactions"
 
 # 14.1 Oxidation-Reduction Reactions
 
+[Key Takeaways](#review-14-s01-takeaway) · [Exercises](#review-14-s01)
+
 ```{note} Learning Objectives
 
 1. Define *oxidation* and *reduction*.
@@ -147,6 +149,9 @@ Iron is an essential mineral in our diet; iron-containing compounds like the hem
 Although it is difficult to establish conclusive reasons, a search of scientific and medical literature suggests a few reasons. One reason is that fine iron filings do not affect the taste of the product. The size of the iron powder (several dozen micrometers) is not noticeable when chewing iron-supplemented foods, and the tongue does not detect any changes in flavor that can be detected when using Fe<sup>2+</sup> salts. Fe<sup>2+</sup> compounds can affect other properties of foodstuffs during preparation and cooking, like dough pliability, yeast growth, and color. Finally, of the common iron substances that might be used, metallic iron is the least expensive. These factors appear to be among the reasons why metallic iron is the supplement of choice in some foods.
 ```
 
+(review-14-s01-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - Oxidation-reduction (redox) reactions involve the transfer of electrons from one atom to another.
@@ -155,6 +160,7 @@ Although it is difficult to establish conclusive reasons, a search of scientific
 - Oxidation is an increase in oxidation number (loss of electrons); reduction is a decrease in oxidation number (gain of electrons).
 ```
 
+(review-14-s01)=
 ## Exercises
 
 ```{exercise}

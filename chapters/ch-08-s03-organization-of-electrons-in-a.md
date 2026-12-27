@@ -6,6 +6,8 @@ title: "8.3 Organization of Electrons in Atoms"
 
 # 8.3 Organization of Electrons in Atoms
 
+[Key Takeaways](#review-08-s03-takeaway) · [Exercises](#review-08-s03)
+
 ```{note} Learning Objectives
 
 1. Learn how electrons are organized in atoms.
@@ -251,6 +253,9 @@ $$
 
 This, then, qualifies as an exception to our expectations. At this point, you do not need to memorize the exceptions; but if you come across one, understand that it is an exception to the normal rules of filling subshells with electrons, which can happen.
 
+(review-08-s03-takeaway)=
+## Review
+
 ```{important} Key Takeaways
 
 - The Pauli exclusion principle limits the number of electrons in the subshells and shells.
@@ -260,6 +265,7 @@ This, then, qualifies as an exception to our expectations. At this point, you do
 - Exceptions to the strict filling of subshells with electrons occur.
 ```
 
+(review-08-s03)=
 ## Exercises
 
 ```{exercise}

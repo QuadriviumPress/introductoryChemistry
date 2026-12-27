@@ -6,6 +6,8 @@ title: "8.5 Periodic Trends"
 
 # 8.5 Periodic Trends
 
+[Key Takeaway](#review-08-s05-takeaway) · [Exercises](#review-08-s05)
+
 ```{note} Learning Objective
 
 1. Be able to state how certain properties of atoms vary based on their relative position on the periodic table.
@@ -224,11 +226,15 @@ Predict which atom will have the highest magnitude of EA, As or Br.
 Br
 ```
 
+(review-08-s05-takeaway)=
+## Review
+
 ```{important} Key Takeaway
 
 - Certain properties—notably atomic radius, IE, and EA—can be qualitatively understood by the positions of the elements on the periodic table.
 ```
 
+(review-08-s05)=
 ## Exercises
 
 ```{exercise}
