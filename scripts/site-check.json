@@ -3,5 +3,7 @@
     "ch-01-s00-what-is-chemistry": true,
     "license": false,
     "ch-11-s00-solutions": true
-  }
+  },
+  "maxWebBytes": 58000000,
+  "maxExportBytes": 1000000
 }

@@ -187,5 +187,7 @@ site:
     style: css/custom.css
     hide_authors: false
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/introductoryChemistry/blob/main/SOURCES.md
