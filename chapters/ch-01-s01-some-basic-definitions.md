@@ -89,7 +89,7 @@ Credits: [Burning matchstick 2010 — Maja Dumat from Deutschland (Germany)](htt
 
 If matter always stayed the same, chemistry would be rather boring. Fortunately, a major part of chemistry involves change. A **physical change** (*A change that occurs when a sample of matter changes one or more of its physical properties.*) occurs when a sample of matter changes one or more of its physical properties. For example, a solid may melt ({ref}`Figure 1.3 "Physical Changes" <fig:ch01:s01:f03>`), or alcohol in a thermometer may change volume as the temperature changes. A physical change does not affect the chemical composition of matter.
 
-```{figure} ../images/restored/fig-1-3.jpg
+```{figure} ../images/restored/fig-1-3.avif
 :label: fig:ch01:s01:f03
 :enumerator: 1.3
 :alt: A small melting ice cube on a stone, with water running onto the pavement.

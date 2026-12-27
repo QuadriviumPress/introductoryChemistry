@@ -29,3 +29,10 @@ npm run convert -- /path/to/text_introductory-chemistry
 ## Presentation gap
 
 Worked examples and end-of-section problems use `{exercise}` with `{solution}` dropdowns. The source’s own “Example N” and “Exercise N” labels stay in the problem text, because later sentences cite those numbers. Even-numbered answers were not in the student HTML. Display math is `$$` rather than numbered `{math}` blocks; the source does not cross-reference equation numbers. Cancellation strokes on units are not drawn; KaTeX rejects the combining strike used for them, and the sentence above each factor still says the unit cancels. Margin definitions from the HTML are kept in parentheses after the bold term.
+
+## Published site checks
+
+Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
+For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+writes a sibling AVIF. Preserve the original and its attribution.

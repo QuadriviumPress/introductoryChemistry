@@ -175,7 +175,7 @@ Interestingly, the color of the flowers is due to the acidity of the soil that t
 The solubility of aluminum in soil—and thus the ability of plants to absorb it—is dependent on the acidity of the soil. If the soil is relatively acidic, the aluminum is more soluble, and plants can absorb it more easily. Under these conditions, hydrangea flowers are blue as Al ions interact with anthocyanin pigments in the plant. In more basic soils, aluminum is less soluble, and under these conditions the hydrangea flowers are red. Gardeners who change the pH of their soils to change the color of their hydrangea flowers are therefore employing Le Chatelier’s principle: the amount of acid in the soil changes the equilibrium of aluminum solubility, which in turn affects the color of the flowers.
 ```
 
-```{figure} ../images/restored/hydrangea.jpg
+```{figure} ../images/restored/hydrangea.avif
 :label: fig:ch13:s03:f01
 :enumerator: 13.1
 :alt: Pink and blue hydrangea flowers growing beside one another.

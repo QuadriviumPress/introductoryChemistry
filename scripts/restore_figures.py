@@ -14,7 +14,7 @@ def figure_block(figure):
     first, *others = figure["assets"]
     body = f'**{figure["title"]}.** {figure["caption"]}'
     for asset in others:
-        body += f'\n\n![{asset["alt"]}](../images/restored/{asset["file"]})'
+        body += f'\n\n![{asset["alt"]}](../images/restored/{asset.get("web_file", asset["file"])})'
     credits = [
         f'[{asset["title"]} — {asset["credit"]}]({asset["source"]}), '
         f'[{asset["license"]}]({asset["license_url"]})'
@@ -28,7 +28,7 @@ def figure_block(figure):
         if figure.get("number") else ":enumerated: false"
     )
     return (
-        f'```{{figure}} ../images/restored/{first["file"]}\n'
+        f'```{{figure}} ../images/restored/{first.get("web_file", first["file"])}\n'
         f':label: {figure["label"]}\n{numbering}\n:alt: {first["alt"]}\n'
         f':align: center\n:width: {figure.get("width", "70%")}\n\n{body}\n```'
     )

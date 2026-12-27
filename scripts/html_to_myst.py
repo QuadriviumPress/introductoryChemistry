@@ -1394,6 +1394,8 @@ def write_myst(toc) -> None:
                 lines.append(f"        - file: {child['file']}")
         else:
             lines.append(f"    - file: {entry['file']}")
+            if entry["file"] == "license.md":
+                lines.append("      searchable: false")
     lines += [
         "site:",
         "  template: book-theme",

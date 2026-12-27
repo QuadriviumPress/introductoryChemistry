@@ -25,6 +25,7 @@ project:
   toc:
     - file: index.md
     - file: license.md
+      searchable: false
     - title: "Chapter 1: What Is Chemistry?"
       children:
         - file: chapters/ch-01-s00-what-is-chemistry.md

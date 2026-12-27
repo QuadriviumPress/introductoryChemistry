@@ -55,7 +55,7 @@ The first audit checked all 419 legacy image files against the Saylor HTML. The 
 
 The alternatives illustrate the same teaching topics; they are not presented as the original photographs. In particular, Figure 3.4 uses a documented training exercise rather than claiming to show the Tokyo attack, the microscopy group distinguishes scanning and transmission electron microscopy, and Figure 1.4 now shows an identified saline solution. The author portrait in omitted front matter is outside this figure-restoration scope. See [FIGURE-AUDIT.md](FIGURE-AUDIT.md) for every location.
 
-The 66 distinct assets in `images/restored/` total approximately 14.9 MB and support 53 figure groups, including the repaired and updated figures. `manifest.json` records their creators, source and license URLs, changes, retrieval dates, delivered-file hashes, captions, alt text, insertion locations, and original PDF pages. `npm run convert` preserves these additions; `npm run verify` checks the files, hashes, figure placements, and displayed attribution.
+The 66 original replacement assets in `images/restored/` total approximately 14.9 MB and support 53 figure groups, including the repaired and updated figures. `manifest.json` records their creators, source and license URLs, changes, retrieval dates, delivered-file hashes, captions, alt text, insertion locations, and original PDF pages. `npm run convert` preserves these additions; `npm run verify` checks the files, hashes, figure placements, and displayed attribution.
 
 | Figure or context | Replacement file | Work and creator | License |
 | --- | --- | --- | --- |
@@ -126,3 +126,11 @@ The 66 distinct assets in `images/restored/` total approximately 14.9 MB and sup
 | 9.1 — Sodium + Chlorine = Sodium Chloride | `chlorine.jpg` | [Chlorine-sample — Ben Mills (Benjah-bmm27)](https://commons.wikimedia.org/wiki/File:Chlorine-sample.jpg) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 | 9.1 — Sodium + Chlorine = Sodium Chloride | `fig-3-5.jpg` | [Table Salt (NaCl) Crystal — JJ Harrison ( https://www.jjharrison.com.au/ )](https://commons.wikimedia.org/wiki/File:Table_Salt_(NaCl)_Crystal.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | Unnumbered — Periodic Table of the Elements | `periodic-table.svg` | [Periodic table large — Robert Campion (2012rc), with updates by Wikimedia Commons contributors](https://commons.wikimedia.org/wiki/File:Periodic_table_large.svg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+
+### Web photographs for Figures 1.3 and 13.1
+
+The ice cube and hydrangea photographs use AVIF copies generated with
+`node scripts/web-photos.mjs images/restored/fig-1-3.jpg images/restored/hydrangea.jpg`.
+The JPEG sources remain in the repository. The restoration manifest records
+both checksums for each photograph. The credits and licenses above apply to
+the web copies.

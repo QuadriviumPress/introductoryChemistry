@@ -64,7 +64,13 @@ for (const figure of restored) {
     }
     const digest = createHash('sha256').update(fs.readFileSync(filename)).digest('hex');
     if (digest !== asset.sha256) errors.push(`Restored asset differs from its provenance record: ${asset.file}`);
-    if (!block.includes(`../images/restored/${asset.file}`)) errors.push(`Restored asset is not displayed: ${asset.file}`);
+    if (asset.web_file) {
+      const web = path.join(root, 'images/restored', asset.web_file);
+      if (!fs.existsSync(web) || createHash('sha256').update(fs.readFileSync(web)).digest('hex') !== asset.web_sha256) {
+        errors.push(`Missing or modified web photograph: ${asset.web_file}`);
+      }
+    }
+    if (!block.includes(`../images/restored/${asset.web_file ?? asset.file}`)) errors.push(`Restored asset is not displayed: ${asset.file}`);
     if (!block.includes(asset.source) || !block.includes(asset.license_url) || !block.includes(asset.credit)) {
       errors.push(`Missing displayed attribution: ${asset.file}`);
     }
