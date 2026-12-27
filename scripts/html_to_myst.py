@@ -1397,6 +1397,8 @@ def write_myst(toc) -> None:
             if entry["file"] == "license.md":
                 lines.append("      searchable: false")
     lines += [
+        "    - file: SOURCES.md",
+        "      searchable: false",
         "site:",
         "  template: book-theme",
         "  title: Introductory Chemistry",
@@ -1406,12 +1408,13 @@ def write_myst(toc) -> None:
         "    logo_dark: images/logo-dark.svg",
         "    logo_alt: Open book logo",
         "    logo_text: Intro Chemistry",
-        "    logo_url: /",
         "    style: css/custom.css",
         "    hide_authors: false",
         "  nav:",
+        "    - title: Book catalogue",
+        "      url: https://quadriviumpress.github.io/",
         "    - title: Sources & Attribution",
-        "      url: https://github.com/QuadriviumPress/introductoryChemistry/blob/main/SOURCES.md",
+        "      url: /sources",
         "",
     ]
     (ROOT / "myst.yml").write_text("\n".join(lines), encoding="utf-8")

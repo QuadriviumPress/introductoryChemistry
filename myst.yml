@@ -174,6 +174,8 @@ project:
         - file: chapters/ch-16-s06-polymers.md
         - file: chapters/ch-16-s07-end-of-chapter-material.md
     - file: chapters/ap-periodic-table.md
+    - file: SOURCES.md
+      searchable: false
 site:
   template: book-theme
   title: Introductory Chemistry
@@ -183,11 +185,10 @@ site:
     logo_dark: images/logo-dark.svg
     logo_alt: Open book logo
     logo_text: Intro Chemistry
-    logo_url: /
     style: css/custom.css
     hide_authors: false
   nav:
     - title: Book catalogue
       url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/introductoryChemistry/blob/main/SOURCES.md
+      url: /sources

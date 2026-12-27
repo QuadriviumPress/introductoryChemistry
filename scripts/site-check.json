@@ -2,7 +2,8 @@
   "search": {
     "ch-01-s00-what-is-chemistry": true,
     "license": false,
-    "ch-11-s00-solutions": true
+    "ch-11-s00-solutions": true,
+    "sources": false
   },
   "maxWebBytes": 58000000,
   "maxExportBytes": 1000000

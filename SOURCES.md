@@ -22,7 +22,7 @@ The wording, examples, exercises, and tables are the Saylor HTML text, converted
 
 This edition also updates dated definitions, references, and examples. The
 file-scoped changes and their previous wording are recorded in
-[`scripts/reference_updates.json`](scripts/reference_updates.json). Conversion
+[`scripts/reference_updates.json`](https://github.com/QuadriviumPress/introductoryChemistry/blob/main/scripts/reference_updates.json). Conversion
 reapplies them after restoring figures and reports an error if the source text
 no longer matches. Historical examples remain historical, and numerical
 exercises and available answers are updated together.
@@ -53,7 +53,7 @@ The Creative Commons badge on the license page is the badge from that repository
 
 The first audit checked all 419 legacy image files against the Saylor HTML. The follow-up compared the [original PDF](https://2012books.lardbucket.org/pdfs/beginning-chemistry.pdf), including its raster-image inventory. It found omissions with no surviving HTML citation. All 102 numbered figures in the PDF are now represented; the 26 missing numbered figures and 25 missing unnumbered image groups have openly licensed alternatives. The missing panel of Figure 9.1 is also restored. No stock photographs were copied from the original PDF.
 
-The alternatives illustrate the same teaching topics; they are not presented as the original photographs. In particular, Figure 3.4 uses a documented training exercise rather than claiming to show the Tokyo attack, the microscopy group distinguishes scanning and transmission electron microscopy, and Figure 1.4 now shows an identified saline solution. The author portrait in omitted front matter is outside this figure-restoration scope. See [FIGURE-AUDIT.md](FIGURE-AUDIT.md) for every location.
+The alternatives illustrate the same teaching topics; they are not presented as the original photographs. In particular, Figure 3.4 uses a documented training exercise rather than claiming to show the Tokyo attack, the microscopy group distinguishes scanning and transmission electron microscopy, and Figure 1.4 now shows an identified saline solution. The author portrait in omitted front matter is outside this figure-restoration scope. See [FIGURE-AUDIT.md](https://github.com/QuadriviumPress/introductoryChemistry/blob/main/FIGURE-AUDIT.md) for every location.
 
 The 66 original replacement assets in `images/restored/` total approximately 14.9 MB and support 53 figure groups, including the repaired and updated figures. `manifest.json` records their creators, source and license URLs, changes, retrieval dates, delivered-file hashes, captions, alt text, insertion locations, and original PDF pages. `npm run convert` preserves these additions; `npm run verify` checks the files, hashes, figure placements, and displayed attribution.
 
