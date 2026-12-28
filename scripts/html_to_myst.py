@@ -1360,6 +1360,8 @@ def collect(source: Path):
 def write_myst(toc) -> None:
     lines = [
         "version: 1",
+        "# Shared navigation, theme and link rules. Run npm ci first.",
+        "extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml",
         "project:",
         "  title: Introductory Chemistry",
         "  short_title: Intro Chemistry",
@@ -1374,15 +1376,6 @@ def write_myst(toc) -> None:
         "    - chemistry",
         "    - introductory chemistry",
         "    - open textbook",
-        "  # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the",
-        "  # page is fine in a browser. Internal links and missing files still fail.",
-        "  error_rules:",
-        "    - rule: link-resolves",
-        "      severity: ignore",
-        "      keys:",
-        '        - "{http,https}://**"',
-        "    - rule: doi-link-valid",
-        "      severity: ignore",
         "  toc:",
         "    - file: index.md",
     ]
@@ -1400,7 +1393,6 @@ def write_myst(toc) -> None:
         "    - file: SOURCES.md",
         "      searchable: false",
         "site:",
-        "  template: book-theme",
         "  title: Introductory Chemistry",
         "  options:",
         "    favicon: images/favicon.svg",
@@ -1410,11 +1402,6 @@ def write_myst(toc) -> None:
         "    logo_text: Intro Chemistry",
         "    style: css/custom.css",
         "    hide_authors: false",
-        "  nav:",
-        "    - title: Book catalogue",
-        "      url: https://quadriviumpress.github.io/",
-        "    - title: Sources & Attribution",
-        "      url: /sources",
         "",
     ]
     (ROOT / "myst.yml").write_text("\n".join(lines), encoding="utf-8")

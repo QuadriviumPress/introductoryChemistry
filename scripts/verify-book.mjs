@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
-import { root, pages } from './verify-myst.mjs';
+import { root, pages } from '@quadriviumpress/myst-tools/verify';
 
 const errors = [];
 const labels = new Set();

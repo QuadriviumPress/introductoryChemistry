@@ -130,7 +130,7 @@ The 66 original replacement assets in `images/restored/` total approximately 14.
 ### Web photographs for Figures 1.3 and 13.1
 
 The ice cube and hydrangea photographs use AVIF copies generated with
-`node scripts/web-photos.mjs images/restored/fig-1-3.jpg images/restored/hydrangea.jpg`.
+`npx myst-tools photos images/restored/fig-1-3.jpg images/restored/hydrangea.jpg`.
 The JPEG sources remain in the repository. The restoration manifest records
 both checksums for each photograph. The credits and licenses above apply to
 the web copies.
