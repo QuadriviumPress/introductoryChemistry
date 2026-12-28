@@ -1,9 +1,12 @@
+# Bindery defaults
 node_modules/
 _build/
 .myst/
-__pycache__/
-*.pyc
 .env
 .env.*
 .DS_Store
 npm-debug.log*
+# End Bindery defaults
+
+__pycache__/
+*.pyc
