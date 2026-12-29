@@ -49,6 +49,14 @@ Replacement assets in `images/restored/` retain their individual CC BY, CC BY-SA
 
 The Creative Commons badge on the license page is the badge from that repository (`shared/images/by-nc-sa.png`).
 
+## Editorial review (2026-12-29)
+
+Chapter 1 was reread. The corrections cover the definition of a compound, how
+theories and laws differ, the freezing point of thermometer mercury, carbon
+dioxide figures, the height of Mount Everest, image descriptions and three
+small slips. One image description in Section 8.2 was cleaned of markup. All
+are recorded in `scripts/reference_updates.json`.
+
 ## Figure audit and replacement credits (2026-10-30)
 
 The first audit checked all 419 legacy image files against the Saylor HTML. The follow-up compared the [original PDF](https://2012books.lardbucket.org/pdfs/beginning-chemistry.pdf), including its raster-image inventory. It found omissions with no surviving HTML citation. All 102 numbered figures in the PDF are now represented; the 26 missing numbered figures and 25 missing unnumbered image groups have openly licensed alternatives. The missing panel of Figure 9.1 is also restored. No stock photographs were copied from the original PDF.

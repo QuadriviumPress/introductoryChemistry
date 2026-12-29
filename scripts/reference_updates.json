@@ -246,6 +246,72 @@
       "old": "[http://www.ptable.com](http://www.ptable.com)",
       "new": "[Ptable](https://ptable.com/)",
       "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s02-quantum-numbers-for-electrons.md",
+      "old": ":alt: \"Electron Orbitals. (a) The lone *s* orbital is spherical in distribution. (b) The three *p* orbitals are shaped like dumbbells, and each one points in a different direction. (c) The five *d* orbitals are rosette in shape, except for the ${d}_{{z}^{2}}$ orbital, which is a “dumbbell + torus” combination. They are all oriented in different directions.\"",
+      "new": ":alt: \"Electron Orbitals. (a) The lone s orbital is spherical in distribution. (b) The three p orbitals are shaped like dumbbells, and each one points in a different direction. (c) The five d orbitals are rosette in shape, except for the d_z² orbital, which is a “dumbbell + torus” combination. They are all oriented in different directions.\"",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s01-some-basic-definitions.md",
+      "old": "A **compound** (*A combination of more than one element.*) is a combination of more than one element.",
+      "new": "A **compound** (*A substance made of two or more elements chemically joined in fixed proportions.*) is a substance made of two or more elements chemically joined in fixed proportions.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s01-some-basic-definitions.md",
+      "old": "c. The alcohol in many thermometers freezes at about −40 degrees Fahrenheit.",
+      "new": "c. The mercury in some older thermometers freezes at about −38 degrees Fahrenheit.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s01-some-basic-definitions.md",
+      "old": ":alt: \"Describing Matter. This flowchart shows how matter can be described.\"",
+      "new": ":alt: \"Flowchart. Matter branches into element and compound. These join and branch again into one substance and more than one substance. More than one substance branches into heterogeneous mixture and homogeneous mixture.\"",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s02-chemistry-as-a-science.md",
+      "old": "can serve as starting point",
+      "new": "can serve as a starting point",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s02-chemistry-as-a-science.md",
+      "old": "A scientific law is the highest understanding of the natural universe that science has and is thought to be inviolate. For example,",
+      "new": "A law describes what happens, often as an equation, while a theory explains why. A theory does not turn into a law when more evidence is found. For example,",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s02-chemistry-as-a-science.md",
+      "old": ":alt: \"English Is Not Science. How would you describe this color? Blue or hardnrf? Either way, you’re not doing science.\"",
+      "new": ":alt: \"A square of plain light blue.\"",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s02-chemistry-as-a-science.md",
+      "old": "the solution would be only about 0.07% carbon dioxide. In reality, the air is only about 0.03% carbon dioxide",
+      "new": "the solution would be only about 0.15% carbon dioxide by mass at room temperature. In reality, the air is only about 0.04% carbon dioxide",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s02-chemistry-as-a-science.md",
+      "old": "sometimes the nature of natural universe is not obvious",
+      "new": "the workings of the natural universe are not always obvious",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s02-chemistry-as-a-science.md",
+      "old": "largest passenger ship build at that time",
+      "new": "largest passenger ship built at that time",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s02-chemistry-as-a-science.md",
+      "old": "29,035 feet above sea level",
+      "new": "29,032 feet above sea level",
+      "count": 1
     }
   ]
 }

@@ -149,7 +149,7 @@ A sample of matter that has the same physical and chemical properties throughout
 
 Chemistry recognizes two different types of substances: elements and compounds. An **element** (*A substance that cannot be broken down into simpler chemical substances by ordinary chemical means.*) is the simplest type of chemical substance; it cannot be broken down into simpler chemical substances by ordinary chemical means. There are [118 recognized elements](https://iupac.org/what-we-do/periodic-table-of-elements/), of which 80 have at least one isotope with no observed radioactive decay. (The other elements are radioactive, a condition we will consider in {ref}`Chapter 15 "Nuclear Chemistry" <ch:ch15>`.) Each element has its own unique set of physical and chemical properties. Examples of elements include iron, carbon, and gold.
 
-A **compound** (*A combination of more than one element.*) is a combination of more than one element. The physical and chemical properties of a compound are different from the physical and chemical properties of its constituent elements; that is, it behaves as a completely different substance. Millions of compounds are known, and more are being discovered and synthesized. Examples of compounds include water, penicillin, and sodium chloride (the chemical name for common table salt).
+A **compound** (*A substance made of two or more elements chemically joined in fixed proportions.*) is a substance made of two or more elements chemically joined in fixed proportions. The physical and chemical properties of a compound are different from the physical and chemical properties of its constituent elements; that is, it behaves as a completely different substance. Millions of compounds are known, and more are being discovered and synthesized. Examples of compounds include water, penicillin, and sodium chloride (the chemical name for common table salt).
 
 Elements and compounds are not the only ways in which matter can be present. We frequently encounter objects that are physical combinations of more than one element or compound. Physical combinations of more than one substance are called **mixtures** (*A physical combination of more than one substance.*). There are two types of mixtures. A **heterogeneous mixture** (*A mixture composed of two or more substances.*) is a mixture composed of two or more substances. It is easy to tell, sometimes by the naked eye, that more than one substance is present. A **homogeneous mixture** (*A combination of two or more substances that is so intimately mixed that the mixture behaves as a single substance.*) is a combination of two or more substances that is so intimately mixed that the mixture behaves as a single substance. Another word for a homogeneous mixture is **solution** (*Another name for a homogeneous mixture.*). Thus, a combination of salt and steel wool is a heterogeneous mixture because it is easy to see which particles of the matter are salt crystals and which are steel wool. On the other hand, if you take salt crystals and dissolve them in water, it is very difficult to tell that you have more than one substance present just by looking—even if you use a powerful microscope. The salt dissolved in water is a homogeneous mixture, or a solution ({ref}`Figure 1.4 "Types of Mixtures" <fig:ch01:s01:f04>`).
 
@@ -223,7 +223,7 @@ Credits: [SiliconCroda — Enricoros at English Wikipedia](https://commons.wikim
 
 ```{figure} ../images/figures/c8130947fc1b8985141d902e0b80ed6c.jpg
 :label: fig:ch01:s01:f06
-:alt: "Describing Matter. This flowchart shows how matter can be described."
+:alt: "Flowchart. Matter branches into element and compound. These join and branch again into one substance and more than one substance. More than one substance branches into heterogeneous mixture and homogeneous mixture."
 :align: center
 
 Describing Matter. This flowchart shows how matter can be described.
@@ -351,7 +351,7 @@ Does each statement represent a physical change or a chemical change?
 
 a. Water boils and becomes steam.
 b. Food is converted into usable form by the digestive system.
-c. The alcohol in many thermometers freezes at about −40 degrees Fahrenheit.
+c. The mercury in some older thermometers freezes at about −38 degrees Fahrenheit.
 ```
 
 ```{solution} ex:ball-ch01-qs01-qd01-qa05

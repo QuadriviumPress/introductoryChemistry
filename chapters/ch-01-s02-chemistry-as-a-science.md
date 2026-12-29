@@ -13,7 +13,7 @@ title: "1.2 Chemistry as a Science"
 1. Learn what science is and how it works.
 ```
 
-Chemistry is a branch of science. Although science itself is difficult to define exactly, the following definition can serve as starting point. **Science** (*The process of knowing about the natural universe through observation and experiment.*) is the process of knowing about the natural universe through observation and experiment. Science is not the only process of knowing (e.g., the ancient Greeks simply sat and *thought*), but it has evolved over more than 350 years into the best process that humanity has devised to date to learn about the universe around us.
+Chemistry is a branch of science. Although science itself is difficult to define exactly, the following definition can serve as a starting point. **Science** (*The process of knowing about the natural universe through observation and experiment.*) is the process of knowing about the natural universe through observation and experiment. Science is not the only process of knowing (e.g., the ancient Greeks simply sat and *thought*), but it has evolved over more than 350 years into the best process that humanity has devised to date to learn about the universe around us.
 
 The process of science is usually stated as the *scientific method*, which is rather naïvely described as follows: (1) state a hypothesis, (2) test the hypothesis, and (3) refine the hypothesis. Actually, however, the process is not that simple. (For example, I don’t go into my lab every day and exclaim, “I am going to state a hypothesis today and spend the day testing it!”) The process is not that simple because science and scientists have a body of knowledge that has already been identified as coming from the highest level of understanding, and most scientists build from that body of knowledge.
 
@@ -25,7 +25,7 @@ Why do we have to do experiments? Why do we have to test? Because the natural un
 
 When enough evidence has been collected to establish a general principle of how the natural universe works, the evidence is summarized in a theory. A **theory** (*A general statement that explains a large number of observations.*) is a general statement that explains a large number of observations. “All matter is composed of atoms” is a general statement, a theory, that explains many observations in chemistry. A theory is a very powerful statement in science. There are many statements referred to as “the theory of \_\_\_\_\_\_\_” or the “\_\_\_\_\_\_ theory” in science (where the blanks represent a word or concept). When written in this way, theories indicate that science has an overwhelming amount of evidence of its correctness. We will see several theories in the course of this text.
 
-A specific statement that is thought to be never violated by the entire natural universe is called a **law** (*A specific statement that is thought to be never violated by the entire natural universe.*). A scientific law is the highest understanding of the natural universe that science has and is thought to be inviolate. For example, the fact that all matter attracts all other matter—the law of gravitation—is one such law. Note that the terms *theory* and *law* used in science have slightly different meanings from those in common usage; theory is often used to mean hypothesis (“I have a theory…”), whereas a law is an arbitrary limitation that can be broken but with potential consequences (such as speed limits). Here again, science uses these terms differently, and it is important to apply their proper definitions when you use these words in science. (See {ref}`Figure 1.8 "Defining a Law" <fig:ch01:s02:f01>`.)
+A specific statement that is thought to be never violated by the entire natural universe is called a **law** (*A specific statement that is thought to be never violated by the entire natural universe.*). A law describes what happens, often as an equation, while a theory explains why. A theory does not turn into a law when more evidence is found. For example, the fact that all matter attracts all other matter—the law of gravitation—is one such law. Note that the terms *theory* and *law* used in science have slightly different meanings from those in common usage; theory is often used to mean hypothesis (“I have a theory…”), whereas a law is an arbitrary limitation that can be broken but with potential consequences (such as speed limits). Here again, science uses these terms differently, and it is important to apply their proper definitions when you use these words in science. (See {ref}`Figure 1.8 "Defining a Law" <fig:ch01:s02:f01>`.)
 
 ```{figure} ../images/restored/fig-1-8.jpg
 :label: fig:ch01:s02:f01
@@ -45,7 +45,7 @@ Of course, there are other things that concern us. For example, is the English l
 
 ```{figure} ../images/figures/487778e973016a61719d5aacfc5798fb.jpg
 :label: fig:ch01:s02:f02
-:alt: "English Is Not Science. How would you describe this color? Blue or hardnrf? Either way, you’re not doing science."
+:alt: "A square of plain light blue."
 :align: center
 :width: 45%
 
@@ -148,7 +148,7 @@ Some of the simple chemical principles discussed in this chapter can be illustra
 
 Carbon dioxide is a compound composed of carbon and oxygen. Under normal conditions, it is a gas. If you cool it down enough, it becomes a solid known as dry ice. Carbon dioxide is an important compound in the cycle of life on earth.
 
-Even though it is a gas, carbon dioxide can dissolve in water, just like sugar or salt can dissolve in water. When that occurs, we have a homogeneous mixture, or a solution, of carbon dioxide in water. However, very little carbon dioxide can dissolve in water. If the atmosphere were pure carbon dioxide, the solution would be only about 0.07% carbon dioxide. In reality, the air is only about 0.03% carbon dioxide, so the amount of carbon dioxide in water is reduced proportionally.
+Even though it is a gas, carbon dioxide can dissolve in water, just like sugar or salt can dissolve in water. When that occurs, we have a homogeneous mixture, or a solution, of carbon dioxide in water. However, very little carbon dioxide can dissolve in water. If the atmosphere were pure carbon dioxide, the solution would be only about 0.15% carbon dioxide by mass at room temperature. In reality, the air is only about 0.04% carbon dioxide, so the amount of carbon dioxide in water is reduced proportionally.
 
 However, when soda and beer are made, manufacturers do two important things: they use pure carbon dioxide gas, and they use it at very high pressures. With higher pressures, more carbon dioxide can dissolve in the water. When the soda or beer container is sealed, the high pressure of carbon dioxide gas remains inside the package. (Of course, there are more ingredients in soda and beer besides carbon dioxide and water.)
 
@@ -218,7 +218,7 @@ Why do scientists need to perform experiments?
 :label: sol:ball-ch01-qs02-qd01-qa03
 :class: dropdown
 
-Scientists perform experiments to test their hypotheses because sometimes the nature of natural universe is not obvious.
+Scientists perform experiments to test their hypotheses because the workings of the natural universe are not always obvious.
 ```
 
 ```{exercise}
@@ -292,9 +292,9 @@ c. astronomy (the study of stars and planets [but not the earth])
 
 Which of these statements are qualitative descriptions?
 
-a. The *Titanic* was the largest passenger ship build at that time.
+a. The *Titanic* was the largest passenger ship built at that time.
 b. The population of the United States is about 306,000,000 people.
-c. The peak of Mount Everest is 29,035 feet above sea level.
+c. The peak of Mount Everest is 29,032 feet above sea level.
 ```
 
 ```{solution} ex:ball-ch01-qs02-qd01-qa09

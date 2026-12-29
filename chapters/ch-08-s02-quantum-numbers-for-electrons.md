@@ -116,7 +116,7 @@ The ℓ quantum number dictates the general shape of electron distribution in sp
 
 ```{figure} ../images/figures/b89ffad445776641a493a18b3200d2f1.jpg
 :label: fig:ch08:s02:f04
-:alt: "Electron Orbitals. (a) The lone *s* orbital is spherical in distribution. (b) The three *p* orbitals are shaped like dumbbells, and each one points in a different direction. (c) The five *d* orbitals are rosette in shape, except for the ${d}_{{z}^{2}}$ orbital, which is a “dumbbell + torus” combination. They are all oriented in different directions."
+:alt: "Electron Orbitals. (a) The lone s orbital is spherical in distribution. (b) The three p orbitals are shaped like dumbbells, and each one points in a different direction. (c) The five d orbitals are rosette in shape, except for the d_z² orbital, which is a “dumbbell + torus” combination. They are all oriented in different directions."
 :align: center
 :width: 85%
 
