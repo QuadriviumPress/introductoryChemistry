@@ -16,7 +16,7 @@ title: "8.2 Quantum Numbers for Electrons"
 
 There are two fundamental ways of generating light: either heat an object up so hot it glows or pass an electrical current through a sample of matter (usually a gas). Incandescent lights and fluorescent lights generate light via these two methods, respectively.
 
-A hot object gives off a continuum of light. We notice this when the visible portion of the electromagnetic spectrum is passed through a prism: the prism separates light into its constituent colors, and all colors are present in a continuous rainbow (part (a) in {ref}`Figure 8.3 "Prisms and Light" <fig:ch08:s02:f01>`). This image is known as a **continuous spectrum** (*An image that contains all colors of light.*). However, when electricity is passed through a gas and light is emitted and this light is passed though a prism, we see only certain lines of light in the image (part (b) in {ref}`Figure 8.3 "Prisms and Light" <fig:ch08:s02:f01>`). This image is called a **line spectrum** (*An image that contains only certain colors of light.*). It turns out that every element has its own unique, characteristic line spectrum.
+A hot object gives off a continuum of light. We notice this when the visible portion of the electromagnetic spectrum is passed through a prism: the prism separates light into its constituent colors, and all colors are present in a continuous rainbow (part (a) in {ref}`Figure 8.3 "Prisms and Light" <fig:ch08:s02:f01>`). This image is known as a **continuous spectrum** (*An image that contains all colors of light.*). However, when electricity is passed through a gas and light is emitted and this light is passed through a prism, we see only certain lines of light in the image (part (b) in {ref}`Figure 8.3 "Prisms and Light" <fig:ch08:s02:f01>`). This image is called a **line spectrum** (*An image that contains only certain colors of light.*). It turns out that every element has its own unique, characteristic line spectrum.
 
 ```{figure} ../images/figures/9c60df4eeccfbc9fc4e843a1fc87f4d3.jpg
 :label: fig:ch08:s02:f01
@@ -130,7 +130,7 @@ The final quantum number is the **spin quantum number** (*The index that indicat
 
 **Example 3**
 
-Of the set of quantum numbers {*n*, ℓ, *m*<sub>ℓ</sub>, *m*<sub>s</sub>}, which are possible and which are not allowed?
+Of the sets of quantum numbers {*n*, ℓ, *m*<sub>ℓ</sub>, *m*<sub>s</sub>}, which are possible and which are not allowed?
 
 1. {3, 2, 1, +1/2}
 2. {2, 2, 0, −1/2}
@@ -151,7 +151,7 @@ Of the set of quantum numbers {*n*, ℓ, *m*<sub>ℓ</sub>, *m*<sub>s</sub>}, wh
 
 **Test Yourself**
 
-Of the set of quantum numbers {*n*, ℓ, *m*<sub>ℓ</sub>, *m*<sub>s</sub>}, which are possible and which are not allowed?
+Of the sets of quantum numbers {*n*, ℓ, *m*<sub>ℓ</sub>, *m*<sub>s</sub>}, which are possible and which are not allowed?
 
 1. {4, 2, −2, 1}
 2. {3, 1, 0, −1/2}
@@ -161,7 +161,7 @@ Of the set of quantum numbers {*n*, ℓ, *m*<sub>ℓ</sub>, *m*<sub>s</sub>}, wh
 :label: sol:ball-ch08-s02-n02-ty2
 :class: dropdown
 
-1. Spin must be either +1/2 or −1/2, so this set of quantum number is not allowed.
+1. Spin must be either +1/2 or −1/2, so this set of quantum numbers is not allowed.
 2. allowed
 ```
 

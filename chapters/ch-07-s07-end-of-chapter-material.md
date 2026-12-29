@@ -82,7 +82,7 @@ What is the heat when 13.66 kg of Fe cool by 622°C? Express your final answer i
 
 **Exercise 7.**
 
-What is final temperature when a 45.6 g sample of Al at 87.3°C gains 188 J of heat?
+What is the final temperature when a 45.6 g sample of Al at 87.3°C gains 188 J of heat?
 ```
 
 ```{solution} ex:ball-ch07-s07-qs01-qd01-qa07
@@ -97,7 +97,7 @@ What is final temperature when a 45.6 g sample of Al at 87.3°C gains 188 J of h
 
 **Exercise 8.**
 
-What is final temperature when 967 g of Au at 557°C lose 559 J of heat?
+What is the final temperature when 967 g of Au at 557°C lose 559 J of heat?
 ```
 
 ```{exercise}

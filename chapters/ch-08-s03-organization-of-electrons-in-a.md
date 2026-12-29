@@ -22,7 +22,7 @@ The He atom has two electrons. The second electron can also go into the 1*s* she
 
 The next atom is Li, with three electrons. However, now the Pauli exclusion principle implies that we cannot put that electron in the 1*s* shell-subshell because no matter how we try, this third electron would have the same set of four quantum numbers as one of the first two electrons. So this third electron must be assigned to a different shell-subshell combination. However, the *n* = 1 shell doesn’t have another subshell; it is restricted to having just ℓ = 0, or an *s* subshell. Therefore, this third electron has to be assigned to the *n* = 2 shell, which has an *s* (ℓ = 0) subshell and a *p* (ℓ = 1) subshell. Again, we usually start with the lowest quantum number, so this third electron is assigned to the 2*s* shell-subshell combination of quantum numbers.
 
-The Pauli exclusion principle has the net effect of limiting the number of electrons that can be assigned a shell-subshell combination of quantum numbers. For example, in any *s* subshell, no matter what the shell number, there can be a maximum of only two electrons. Once the *s* subshell is filled up, any additional electrons must go to another subshell in the shell (if it exists) or to higher-numbered shell. A similar analysis shows that a *p* subshell can hold a maximum of six electrons. A *d* subshell can hold a maximum of 10 electrons, while an *f* subshell can have a maximum of 14 electrons. By limiting subshells to these maxima, we can distribute the available electrons to their shells and subshells.
+The Pauli exclusion principle has the net effect of limiting the number of electrons that can be assigned a shell-subshell combination of quantum numbers. For example, in any *s* subshell, no matter what the shell number, there can be a maximum of only two electrons. Once the *s* subshell is filled up, any additional electrons must go to another subshell in the shell (if it exists) or to a higher-numbered shell. A similar analysis shows that a *p* subshell can hold a maximum of six electrons. A *d* subshell can hold a maximum of 10 electrons, while an *f* subshell can have a maximum of 14 electrons. By limiting subshells to these maxima, we can distribute the available electrons to their shells and subshells.
 
 ```{exercise}
 :label: ex:ball-ch08-s03-n02
@@ -303,7 +303,7 @@ How many subshells are completely filled with electrons for Na? How many subshel
 :label: sol:ball-ch08-s03-qs01-qd01-qa03
 :class: dropdown
 
-Three subshells (1*s*, 2*s*, 2*p*) are completely filled, and one shell (3*s*) is partially filled.
+Three subshells (1*s*, 2*s*, 2*p*) are completely filled, and one subshell (3*s*) is partially filled.
 ```
 
 ```{exercise}

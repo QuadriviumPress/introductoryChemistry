@@ -750,6 +750,42 @@
       "old": "expend an extra 3,500 Cal than we",
       "new": "expend 3,500 Cal more than we",
       "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s07-end-of-chapter-material.md",
+      "old": "What is final temperature when",
+      "new": "What is the final temperature when",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-08-s02-quantum-numbers-for-electrons.md",
+      "old": "and this light is passed though a prism",
+      "new": "and this light is passed through a prism",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s02-quantum-numbers-for-electrons.md",
+      "old": "Of the set of quantum numbers {",
+      "new": "Of the sets of quantum numbers {",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-08-s02-quantum-numbers-for-electrons.md",
+      "old": "−1/2, so this set of quantum number is",
+      "new": "−1/2, so this set of quantum numbers is",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s03-organization-of-electrons-in-a.md",
+      "old": "or to higher-numbered shell.",
+      "new": "or to a higher-numbered shell.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s03-organization-of-electrons-in-a.md",
+      "old": "and one shell (3*s*) is partially",
+      "new": "and one subshell (3*s*) is partially",
+      "count": 1
     }
   ]
 }
