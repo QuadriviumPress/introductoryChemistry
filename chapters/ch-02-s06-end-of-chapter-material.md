@@ -89,7 +89,7 @@ Consider the quantity two dozen eggs. Is the number in this quantity “two” o
 :label: sol:ball-ch02-s06-qs01-qd01-qa07
 :class: dropdown
 
-The quantity is two; dozen is the unit.
+The number is two; dozen is the unit.
 ```
 
 ```{exercise}

@@ -113,7 +113,7 @@ where the mass, specific heat, and change in temperature are multiplied together
 
 **Example 3**
 
-Calculate the heat involved when 25.0 g of Fe increase temperature from 22°C to 76°C. The specific heat of Fe is 0.449 J/g·°C.
+Calculate the heat involved when 25.0 g of Fe increase in temperature from 22°C to 76°C. The specific heat of Fe is 0.449 J/g·°C.
 ```
 
 ```{solution} ex:ball-ch07-s02-n03
@@ -138,7 +138,7 @@ Note how the g and °C units cancel, leaving J, a unit of heat. Also note that t
 
 **Test Yourself**
 
-Calculate the heat involved when 76.5 g of Ag increase temperature from 17.8°C to 144.5°C. The specific heat of Ag is 0.233 J/g·°C.
+Calculate the heat involved when 76.5 g of Ag increase in temperature from 17.8°C to 144.5°C. The specific heat of Ag is 0.233 J/g·°C.
 ```
 
 ```{solution} ex:ball-ch07-s02-n03-ty2
@@ -299,7 +299,7 @@ What is the work when a gas contracts from 4.66 L to 1.22 L under an external pr
 
 **Exercise 7.**
 
-Like work, the sign on heat can be positive or negative. What is happening to the total energy of a system if heat is positive?
+Like the sign on work, the sign on heat can be positive or negative. What is happening to the total energy of a system if heat is positive?
 ```
 
 ```{solution} ex:ball-ch07-s02-qs01-qd01-qa07
@@ -314,7 +314,7 @@ When heat is positive, the total energy of the system is increasing.
 
 **Exercise 8.**
 
-Like work, the sign on heat can be positive or negative. What is happening to the total energy of a system if heat is negative?
+Like the sign on work, the sign on heat can be positive or negative. What is happening to the total energy of a system if heat is negative?
 ```
 
 ```{exercise}
@@ -322,7 +322,7 @@ Like work, the sign on heat can be positive or negative. What is happening to th
 
 **Exercise 9.**
 
-What is the heat when 55.6 g of Fe increase temperature from 25.6°C to 177.9°C? The heat capacity of Fe is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
+What is the heat when 55.6 g of Fe increase in temperature from 25.6°C to 177.9°C? The specific heat of Fe is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
 ```
 
 ```{solution} ex:ball-ch07-s02-qs01-qd01-qa09
@@ -337,7 +337,7 @@ What is the heat when 55.6 g of Fe increase temperature from 25.6°C to 177.9°C
 
 **Exercise 10.**
 
-What is the heat when 0.444 g of Au increases temperature from 17.8°C to 222.5°C? The heat capacity of Au is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
+What is the heat when 0.444 g of Au increases in temperature from 17.8°C to 222.5°C? The specific heat of Au is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
 ```
 
 ```{exercise}
@@ -345,7 +345,7 @@ What is the heat when 0.444 g of Au increases temperature from 17.8°C to 222.5�
 
 **Exercise 11.**
 
-What is the heat when 245 g of H<sub>2</sub>O cool from 355 K to 298 K? The heat capacity of H<sub>2</sub>O is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
+What is the heat when 245 g of H<sub>2</sub>O cool from 355 K to 298 K? The specific heat of H<sub>2</sub>O is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
 ```
 
 ```{solution} ex:ball-ch07-s02-qs01-qd01-qa11
@@ -360,7 +360,7 @@ What is the heat when 245 g of H<sub>2</sub>O cool from 355 K to 298 K? The heat
 
 **Exercise 12.**
 
-What is the heat when 100.0 g of Mg cool from 725 K to 552 K? The heat capacity of Mg is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
+What is the heat when 100.0 g of Mg cool from 725 K to 552 K? The specific heat of Mg is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
 ```
 
 ```{exercise}
@@ -368,7 +368,7 @@ What is the heat when 100.0 g of Mg cool from 725 K to 552 K? The heat capacity 
 
 **Exercise 13.**
 
-It takes 452 J of heat to raise the temperature of a 36.8 g sample of a metal from 22.9°C to 98.2°C. What is the heat capacity of the metal?
+It takes 452 J of heat to raise the temperature of a 36.8 g sample of a metal from 22.9°C to 98.2°C. What is the specific heat of the metal?
 ```
 
 ```{solution} ex:ball-ch07-s02-qs01-qd01-qa13
@@ -383,7 +383,7 @@ It takes 452 J of heat to raise the temperature of a 36.8 g sample of a metal fr
 
 **Exercise 14.**
 
-It takes 2,267 J of heat to raise the temperature of a 44.5 g sample of a metal from 33.9°C to 288.3°C. What is the heat capacity of the metal?
+It takes 2,267 J of heat to raise the temperature of a 44.5 g sample of a metal from 33.9°C to 288.3°C. What is the specific heat of the metal?
 ```
 
 ```{exercise}
@@ -391,7 +391,7 @@ It takes 2,267 J of heat to raise the temperature of a 44.5 g sample of a metal 
 
 **Exercise 15.**
 
-An experimenter adds 336 J of heat to a 56.2 g sample of Hg. What is its change in temperature? The heat capacity of Hg is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
+An experimenter adds 336 J of heat to a 56.2 g sample of Hg. What is its change in temperature? The specific heat of Hg is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
 ```
 
 ```{solution} ex:ball-ch07-s02-qs01-qd01-qa15
@@ -406,7 +406,7 @@ An experimenter adds 336 J of heat to a 56.2 g sample of Hg. What is its change 
 
 **Exercise 16.**
 
-To a 0.444 g sample of H<sub>2</sub>O, 23.4 J of heat are added. What is its change in temperature? The heat capacity of H<sub>2</sub>O is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
+To a 0.444 g sample of H<sub>2</sub>O, 23.4 J of heat are added. What is its change in temperature? The specific heat of H<sub>2</sub>O is in {ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`.
 ```
 
 ```{exercise}

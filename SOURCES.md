@@ -57,6 +57,13 @@ dioxide figures, the height of Mount Everest, image descriptions and three
 small slips. One image description in Section 8.2 was cleaned of markup. All
 are recorded in `scripts/reference_updates.json`.
 
+Chapters 1–7 were then proofread. Besides grammar and spelling, the corrections
+cover the rounding rule in Section 2.3, the height of a mole of pennies
+(Section 5.2), a total pressure labelled as partial (Section 6.6), the balloon
+descent in Exercise 12 of Section 6.7, specific heat in the Section 7.2 and 7.3
+exercises, and the corollary of Hess’s law cited in Section 7.5. They are
+recorded in the same file.
+
 ## Figure audit and replacement credits (2026-10-30)
 
 The first audit checked all 419 legacy image files against the Saylor HTML. The follow-up compared the [original PDF](https://2012books.lardbucket.org/pdfs/beginning-chemistry.pdf), including its raster-image inventory. It found omissions with no surviving HTML citation. All 102 numbered figures in the PDF are now represented; the 26 missing numbered figures and 25 missing unnumbered image groups have openly licensed alternatives. The missing panel of Figure 9.1 is also restored. No stock photographs were copied from the original PDF.

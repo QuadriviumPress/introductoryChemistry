@@ -70,7 +70,7 @@ $n_{2}\text{ = 7.1 }\times{}\text{ 10}^{21}\text{ particles}$
 
 **Test Yourself**
 
-A 12.8 L volume of gas contains 3.00 × 10<sup>20</sup> gas particles. At constant temperature and pressure, what volume does 8.22 × 10<sup>18</sup> gas particles fill?
+A 12.8 L volume of gas contains 3.00 × 10<sup>20</sup> gas particles. At constant temperature and pressure, what volume do 8.22 × 10<sup>18</sup> gas particles fill?
 ```
 
 ```{solution} ex:ball-ch06-s04-n02-ty2
@@ -80,7 +80,7 @@ A 12.8 L volume of gas contains 3.00 × 10<sup>20</sup> gas particles. At consta
 0.351 L
 ```
 
-The variable *n* in Avogadro’s law can also stand for the number of moles of gas in addition to number of particles.
+The variable *n* in Avogadro’s law can also stand for the number of moles of gas in addition to the number of particles.
 
 One thing we notice about all the gas laws is that, collectively, volume and pressure are always in the numerator, and temperature is always in the denominator. This suggests that we can propose a gas law that combines pressure, volume, and temperature. This gas law is known as the **combined gas law** (*A gas law that combines pressure, volume, and temperature.*), and its mathematical form is
 
@@ -90,7 +90,7 @@ $$
 \end{aligned}
 $$
 
-This allows us to follow changes in all three major properties of a gas. Again, the usual warnings apply about how to solve for an unknown algebraically (isolate it on one side of the equation in the numerator), units (they must be the same for the two similar variables of each type), and units of temperature must be in kelvins.
+This allows us to follow changes in all three major properties of a gas. Again, the usual warnings apply about how to solve for an unknown algebraically (isolate it on one side of the equation in the numerator), units (they must be the same for the two similar variables of each type), and units of temperature (which must be kelvins).
 
 ```{exercise}
 :label: ex:ball-ch06-s04-n03

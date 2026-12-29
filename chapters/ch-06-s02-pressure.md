@@ -30,7 +30,7 @@ $$
 \text{1 atm}=\text{76}0\text{ mmHg}=\text{76}0\text{ torr}
 $$
 
-We can use these equivalences as with any equivalences—to perform conversions from one unit to another. Relating these to the formal SI unit of pressure, 1 atm = 101,325 Pa.
+We can use these equivalences as with any equivalences—to perform conversions from one unit to another. Relating these to the formal SI unit of pressure, we find that 1 atm = 101,325 Pa.
 
 ```{exercise}
 :label: ex:ball-ch06-s02-n02
@@ -128,7 +128,7 @@ Define *pressure*. What causes it?
 :label: sol:ball-ch06-s02-qs01-qd01-qa01
 :class: dropdown
 
-Pressure is force per unit area. It is caused by gas particles hitting the walls of its container.
+Pressure is force per unit area. It is caused by gas particles hitting the walls of their container.
 ```
 
 ```{exercise}

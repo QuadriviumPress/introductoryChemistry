@@ -77,7 +77,7 @@ You must remember to perform this final subtraction to determine the amount rema
 
 **Example 14**
 
-A 5.00 g quantity of Rb are combined with 3.44 g of MgCl<sub>2</sub> according to this chemical reaction:
+A 5.00 g quantity of Rb is combined with 3.44 g of MgCl<sub>2</sub> according to this chemical reaction:
 
 $\text{2Rb(s) + MgCl}_{2}\text{(s) }\rightarrow{}\text{ Mg(s) + 2RbCl(s)}$
 
@@ -134,7 +134,7 @@ H<sub>2</sub>S is the limiting reagent; 1.5 g of MgO are left over.
 ```{important} Key Takeaways
 
 - The limiting reagent is that reactant that produces the least amount of product.
-- Mass-mass calculations can determine how much product is produced and how much of the other reactants remain.
+- Mass-mass calculations can determine how much product is produced and how much of the other reactants remains.
 ```
 
 (review-05-s06)=

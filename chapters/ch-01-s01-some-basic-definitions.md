@@ -22,7 +22,7 @@ The definition of chemistry—the study of the interactions of matter with other
 
 **Example 1**
 
-Which of the following is matter and not matter?
+Which of the following is matter and which is not matter?
 
 1. a hot dog
 2. love
@@ -43,7 +43,7 @@ Which of the following is matter and not matter?
 
 **Test Yourself**
 
-Which of the following is matter and not matter?
+Which of the following is matter and which is not matter?
 
 1. the moon
 2. an idea for a new invention

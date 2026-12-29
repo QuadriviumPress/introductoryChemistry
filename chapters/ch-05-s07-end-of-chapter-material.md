@@ -236,7 +236,7 @@ A chemical reaction has an actual yield of 19.98 g and a percent yield of 88.40%
 
 **Exercise 19.**
 
-Given the initial amounts listed, what is the limiting reagent, and how much of the other reactants are in excess?
+Given the initial amounts listed, what is the limiting reagent, and how much of each of the other reactants is in excess?
 
 $$
 \,\underset{\text{35}.0\text{ g}}{{\text{P}}_{\text{4}}}+\underset{\text{12}.\text{7 g}}{\text{3NaOH }}+\underset{\text{9}.\text{33 g}}{{\text{3H}}_{\text{2}}\text{O}}\rightarrow{}{\text{2Na}}_{\text{2}}{\text{HPO}}_{\text{4}}+{\text{PH}}_{\text{3}}
@@ -255,7 +255,7 @@ The limiting reagent is NaOH; 21.9 g of P<sub>4</sub> and 3.61 g of H<sub>2</sub
 
 **Exercise 20.**
 
-Given the initial amounts listed, what is the limiting reagent, and how much of the other reactants are in excess?
+Given the initial amounts listed, what is the limiting reagent, and how much of each of the other reactants is in excess?
 
 $$
 \,\underset{\text{46}.\text{3 g}}{{\text{2NaCrO}}_{\text{2}}}+\underset{\text{88}.\text{2 g}}{{\text{3NaBrO}}_{\text{4}}}+\underset{\text{32}.\text{5 g}}{\text{2NaOH}}\rightarrow{}{\text{3NaBrO}}_{\text{3}}+{\text{2Na}}_{\text{2}}{\text{CrO}}_{\text{4}}+{\text{H}}_{\text{2}}\text{O}
@@ -286,7 +286,7 @@ Both products predict that O<sub>2</sub> is the limiting reagent; 20.3 g of C<su
 
 **Exercise 22.**
 
-Just in case you suspect Exercise 21 is rigged, do it for another chemical reaction and verify that it does not matter which product you use to predict the limiting reagent by using both products in this combustion reaction to determine the limiting reagent and the amount of the reactant in excess. Initial amounts of each reactant are given.
+Just in case you suspect Exercise 21 is rigged, do it for another chemical reaction and verify that it does not matter which product you use to predict the limiting reagent by using both products in this reaction to determine the limiting reagent and the amount of the reactant in excess. Initial amounts of each reactant are given.
 
 $$
 \,\underset{\text{35}.0\text{ g}}{{\text{2P}}_{\text{4}}}+\underset{\text{12}.\text{7 g}}{\text{6NaOH }}+\underset{\text{9}.\text{33 g}}{{\text{6H}}_{\text{2}}\text{O}}\rightarrow{}3{\text{Na}}_{\text{2}}{\text{HPO}}_{\text{4}}+5{\text{PH}}_{\text{3}}

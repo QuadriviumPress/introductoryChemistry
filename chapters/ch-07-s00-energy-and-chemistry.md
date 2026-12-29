@@ -10,9 +10,9 @@ title: "Chapter 7 Energy and Chemistry"
 
 ```{note} Opening Essay
 
-It takes energy to launch a spaceship into space. If it takes 1 energy unit to warm 0.25 g of water by 1°C, then it takes over 15,100 energy units to put that 0.25 g of water into earth orbit. The most powerful engines designed to lift rockets into space were part of the Saturn V rocket, that was built by the National Aeronautics and Space Administration (NASA). The rocket had three stages, with the first stage having the capability of launching about 3.5 million kg of mass. About 2.3 million kg was the actual fuel for the first stage; rockets in space have the unpleasant task of having to take their own chemicals with them to provide thrust.
+It takes energy to launch a spaceship into space. If it takes 1 energy unit to warm 0.25 g of water by 1°C, then it takes over 15,100 energy units to put that 0.25 g of water into earth orbit. The most powerful engines designed to lift rockets into space were part of the Saturn V rocket, which was built by the National Aeronautics and Space Administration (NASA). The rocket had three stages, with the first stage having the capability of launching about 3.5 million kg of mass. About 2.3 million kg was the actual fuel for the first stage; rockets in space have the unpleasant task of having to take their own chemicals with them to provide thrust.
 
-Having to carry its own fuel puts a lot of mass burden on an engine in space. This is why NASA is developing other types of engines to minimize fuel mass. An ion thruster uses xenon atoms that have had at least one electron removed from their atoms. The resulting ions can be accelerated by electric fields, causing a thrust. Because xenon atoms are very large for atoms, the thrusting efficiency is high even though the actual thrust is low. Because of this, ion engines are useful only in space.
+Having to carry its own fuel puts a lot of mass burden on an engine in space. This is why NASA is developing other types of engines to minimize fuel mass. An ion thruster uses xenon atoms that have had at least one electron removed. The resulting ions can be accelerated by electric fields, causing a thrust. Because xenon atoms are very large for atoms, the thrusting efficiency is high even though the actual thrust is low. Because of this, ion engines are useful only in space.
 
 (fig:ch07:f02)=
 

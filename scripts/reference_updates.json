@@ -312,6 +312,444 @@
       "old": "29,035 feet above sea level",
       "new": "29,032 feet above sea level",
       "count": 1
+    },
+    {
+      "page": "chapters/ch-01-s01-some-basic-definitions.md",
+      "old": "is matter and not matter?",
+      "new": "is matter and which is not matter?",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-01-s02-chemistry-as-a-science.md",
+      "old": "evidence of its correctness",
+      "new": "evidence of their correctness",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s02-expressing-units.md",
+      "old": "represent more than one of the fundamental unit",
+      "new": "represent multiples of the fundamental unit",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s03-significant-figures.md",
+      "old": "as proper measurement",
+      "new": "as a proper measurement",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s03-significant-figures.md",
+      "old": "the rightmost column that all numbers have",
+      "new": "the rightmost column in which all numbers have",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s03-significant-figures.md",
+      "old": "7, which is greater than 7",
+      "new": "7, which is greater than 5",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s03-significant-figures.md",
+      "old": "two and three significant figures each,",
+      "new": "two and three significant figures, respectively,",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s04-converting-units.md",
+      "old": "**How Fast Is Fast?.** A garden",
+      "new": "**How Fast Is Fast?** A garden",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s04-converting-units.md",
+      "old": "nor the 1 enter into",
+      "new": "nor the 1 enters into",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s04-converting-units.md",
+      "old": "and express our final answer to the correct",
+      "new": "and express to the correct",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s04-converting-units.md",
+      "old": "not be able make it",
+      "new": "not be able to make it",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s05-other-units-temperature-and-de.md",
+      "old": "Because degrees Fahrenheit is the",
+      "new": "Because Fahrenheit is the",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-02-s06-end-of-chapter-material.md",
+      "old": "The quantity is two;",
+      "new": "The number is two;",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-03-s00-atoms-molecules-and-ions.md",
+      "old": "Jonas Ångstrom, a Swedish",
+      "new": "Jonas Ångström, a Swedish",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-03-s01-atomic-theory.md",
+      "old": "What are the number of protons",
+      "new": "What are the numbers of protons",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-03-s01-atomic-theory.md",
+      "old": "use the name of elements",
+      "new": "use the names of elements",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-03-s03-masses-of-atoms-and-molecules.md",
+      "old": "two times with the atomic mass",
+      "new": "two times and the atomic mass",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-03-s03-masses-of-atoms-and-molecules.md",
+      "old": "has a similar molecular mass (about 146 u) as sarin (about 140 u)",
+      "new": "has a molecular mass (about 146 u) similar to that of sarin (about 140 u)",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-03-s04-ions-and-ionic-compounds.md",
+      "old": "charges of the electrons is balanced",
+      "new": "charges of the electrons are balanced",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-03-s04-ions-and-ionic-compounds.md",
+      "old": "little understanding which two",
+      "new": "little understanding of which two",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-03-s04-ions-and-ionic-compounds.md",
+      "old": "sodium intake with high blood pressure",
+      "new": "sodium intake in high blood pressure",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-03-s05-acids.md",
+      "old": "1. As a binary acid, the acid’s name",
+      "new": "1. For a binary acid, the acid’s name",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-04-s02-types-of-chemical-reactions-si.md",
+      "old": ":label: ex:ball-ch04-s02-n06-ty2\n\n**Test Yourself**\n\nWill a double-replacement equation occur? If so, identify the products.",
+      "new": ":label: ex:ball-ch04-s02-n06-ty2\n\n**Test Yourself**\n\nWill a double-replacement reaction occur? If so, identify the products.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-04-s02-types-of-chemical-reactions-si.md",
+      "old": "replaces one element for another",
+      "new": "replaces one element with another",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-04-s03-ionic-equations-a-closer-look.md",
+      "old": "amount of compound can be dissolved",
+      "new": "amount of compound that can be dissolved",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-04-s05-neutralization-reactions.md",
+      "old": "the **Arrhenius definition** of an acid",
+      "new": "the **Arrhenius definitions** of an acid",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-04-s06-oxidation-reduction-reactions.md",
+      "old": "the sum of the oxidation number on all atoms must equal the charge on the species, so",
+      "new": "the sum of the oxidation numbers on all atoms must equal the charge on the species, so",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-04-s06-oxidation-reduction-reactions.md",
+      "old": "naturally or as an additive.",
+      "new": "naturally or as additives.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-04-s06-oxidation-reduction-reactions.md",
+      "old": "erythrobic",
+      "new": "erythorbic",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-04-s07-end-of-chapter-material.md",
+      "old": "Disproportion is a",
+      "new": "Disproportionation is a",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-05-s01-stoichiometry.md",
+      "old": "multiplying by our conversion factor,\n",
+      "new": "multiplying by our conversion factor, we obtain\n",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s01-stoichiometry.md",
+      "old": "flour}}$ or $\\frac{\\text{1 pound sugar",
+      "new": "flour}}$ and $\\frac{\\text{1 pound sugar",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s02-the-mole.md",
+      "old": "would have about the same diameter as our galaxy, the Milky Way",
+      "new": "would have a height about equal to the diameter of our galaxy, the Milky Way",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s02-the-mole.md",
+      "old": "units of NaCl ions",
+      "new": "formula units of NaCl",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s02-the-mole.md",
+      "old": "molar mass of a substance, in grams, is",
+      "new": "molar mass of a substance, in grams per mole, is",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s04-mole-mass-and-mass-mass-calcul.md",
+      "old": "slightly different from doing it one step",
+      "new": "slightly different from the one obtained by doing it one step",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s05-yields.md",
+      "old": "What is the theoretical yield and the percent",
+      "new": "What are the theoretical yield and the percent",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s06-limiting-reagents.md",
+      "old": "quantity of Rb are combined",
+      "new": "quantity of Rb is combined",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s06-limiting-reagents.md",
+      "old": "much of the other reactants remain.",
+      "new": "much of the other reactants remains.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-05-s07-end-of-chapter-material.md",
+      "old": "how much of the other reactants are in excess?",
+      "new": "how much of each of the other reactants is in excess?",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-05-s07-end-of-chapter-material.md",
+      "old": "Just in case you suspect Exercise 21 is rigged, do it for another chemical reaction and verify that it does not matter which product you use to predict the limiting reagent by using both products in this combustion reaction",
+      "new": "Just in case you suspect Exercise 21 is rigged, do it for another chemical reaction and verify that it does not matter which product you use to predict the limiting reagent by using both products in this reaction",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s02-pressure.md",
+      "old": "unit of pressure, 1 atm = 101,325 Pa.",
+      "new": "unit of pressure, we find that 1 atm = 101,325 Pa.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s02-pressure.md",
+      "old": "hitting the walls of its container",
+      "new": "hitting the walls of their container",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s03-gas-laws.md",
+      "old": "another quantity, final pressure",
+      "new": "another quantity, a final pressure",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s04-other-gas-laws.md",
+      "old": "what volume does 8.22",
+      "new": "what volume do 8.22",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s04-other-gas-laws.md",
+      "old": "in addition to number of particles",
+      "new": "in addition to the number of particles",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s04-other-gas-laws.md",
+      "old": "and units of temperature must be in kelvins.",
+      "new": "and units of temperature (which must be kelvins).",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s05-the-ideal-gas-law-and-some-app.md",
+      "old": "Then solving for K, we get",
+      "new": "Then solving for *T*, we get",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s06-gas-mixtures.md",
+      "old": "the partial pressure inside the container is 733",
+      "new": "the total pressure inside the container is 733",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s06-gas-mixtures.md",
+      "old": "law of partial pressure says",
+      "new": "law of partial pressures says",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-06-s07-end-of-chapter-material.md",
+      "old": "a. initial volume before ascent?\nb. final volume if it descends",
+      "new": "a. initial volume before descent?\nb. final volume if it descends",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s00-energy-and-chemistry.md",
+      "old": "rocket, that was built",
+      "new": "rocket, which was built",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s00-energy-and-chemistry.md",
+      "old": "one electron removed from their atoms.",
+      "new": "one electron removed.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s01-energy.md",
+      "old": "is that is does not",
+      "new": "is that it does not",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "of Fe increase temperature",
+      "new": "of Fe increase in temperature",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "of Ag increase temperature",
+      "new": "of Ag increase in temperature",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "of Au increases temperature",
+      "new": "of Au increases in temperature",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "Like work, the sign on heat",
+      "new": "Like the sign on work, the sign on heat",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "The heat capacity of Fe is in",
+      "new": "The specific heat of Fe is in",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "The heat capacity of Au is in",
+      "new": "The specific heat of Au is in",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "The heat capacity of H<sub>2</sub>O is in",
+      "new": "The specific heat of H<sub>2</sub>O is in",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "The heat capacity of Mg is in",
+      "new": "The specific heat of Mg is in",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "The heat capacity of Hg is in",
+      "new": "The specific heat of Hg is in",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s02-work-and-heat.md",
+      "old": "What is the heat capacity of the metal?",
+      "new": "What is the specific heat of the metal?",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-07-s03-enthalpy-and-chemical-reaction.md",
+      "old": "the energy of the reactants has some energy",
+      "new": "the reactants have some energy",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s03-enthalpy-and-chemical-reaction.md",
+      "old": "we substitute for our experimental",
+      "new": "we substitute our experimental",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s03-enthalpy-and-chemical-reaction.md",
+      "old": "Assume the solution has the same density and heat capacity of water.",
+      "new": "Assume the solution has the same density and specific heat as water.",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-07-s04-stoichiometry-calculations-usi.md",
+      "old": "The answer is that relates to",
+      "new": "The answer is that it relates to",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s04-stoichiometry-calculations-usi.md",
+      "old": "Like any stoichiometric quantity, we",
+      "new": "As with any stoichiometric quantity, we",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s05-hess-s-law.md",
+      "old": "According to the first corollary, the first",
+      "new": "According to the second corollary, the first",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s06-formation-reactions.md",
+      "old": "exists and the proper phase",
+      "new": "exists and in the proper phase",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s06-formation-reactions.md",
+      "old": "sweetened, which bring other",
+      "new": "sweetened, which brings other",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-07-s06-formation-reactions.md",
+      "old": "expend an extra 3,500 Cal than we",
+      "new": "expend 3,500 Cal more than we",
+      "count": 1
     }
   ]
 }

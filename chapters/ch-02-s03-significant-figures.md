@@ -34,7 +34,7 @@ Consider using a ruler to measure the width of an object, as shown in {ref}`Figu
 Expressing Width. What is the proper way to express the width of this object?
 ```
 
-Does it make any sense to try to report a thousandths place for the measurement? No, it doesn’t; we are not exactly sure of the hundredths place (after all, it was an estimate only), so it would be fruitless to estimate a thousandths place. Our best measurement, then, stops at the hundredths place, and we report 1.36 cm as proper measurement.
+Does it make any sense to try to report a thousandths place for the measurement? No, it doesn’t; we are not exactly sure of the hundredths place (after all, it was an estimate only), so it would be fruitless to estimate a thousandths place. Our best measurement, then, stops at the hundredths place, and we report 1.36 cm as a proper measurement.
 
 This concept of reporting the proper number of digits in a measurement or a calculation is called **significant figures** (*The limit of the number of places a measurement can be properly expressed with.*). Significant figures (sometimes called significant digits) represent the limits of what values of a measurement or a calculation we are sure of. The convention for a measurement is that the quantity reported should be all known values and the first estimated value. The conventions for calculations are discussed as follows.
 
@@ -151,7 +151,7 @@ Give the number of significant figures in each measurement.
 2. five significant figures
 ```
 
-How are significant figures handled in calculations? It depends on what type of calculation is being performed. If the calculation is an addition or a subtraction, the rule is as follows: limit the reported answer to the rightmost column that all numbers have significant figures in common. For example, if you were to add 1.2 and 4.71, we note that the first number stops its significant figures in the tenths column, while the second number stops its significant figures in the hundredths column. We therefore limit our answer to the tenths column.
+How are significant figures handled in calculations? It depends on what type of calculation is being performed. If the calculation is an addition or a subtraction, the rule is as follows: limit the reported answer to the rightmost column in which all numbers have significant figures in common. For example, if you were to add 1.2 and 4.71, we note that the first number stops its significant figures in the tenths column, while the second number stops its significant figures in the hundredths column. We therefore limit our answer to the tenths column.
 
 ```{figure} ../images/figures/529440a4e2f4b43906813b22eda127f6.jpg
 :label: fig:fwk:ball:eq02:001
@@ -191,7 +191,7 @@ Express the final answer to the proper number of significant figures.
 :class: dropdown
 
 1. If we use a calculator to add these two numbers, we would get 119.902. However, most calculators do not understand significant figures, and we need to limit the final answer to the tenths place. Thus, we drop the 02 and report a final answer of 119.9 (rounding down).
-2. A calculator would answer 201.867. However, we have to limit our final answer to the hundredths place. Because the first number being dropped is 7, which is greater than 7, we round up and report a final answer of 201.87.
+2. A calculator would answer 201.867. However, we have to limit our final answer to the hundredths place. Because the first number being dropped is 7, which is greater than 5, we round up and report a final answer of 201.87.
 ```
 
 ```{exercise}
@@ -209,7 +209,7 @@ Express the answer for 3.445 + 90.83 − 72.4 to the proper number of significan
 21.9
 ```
 
-If the operations being performed are multiplication or division, the rule is as follows: limit the answer to the number of significant figures that the data value with the *least* number of significant figures has. So if we are dividing 23 by 448, which have two and three significant figures each, we should limit the final reported answer to two significant figures (the lesser of two and three significant figures):
+If the operations being performed are multiplication or division, the rule is as follows: limit the answer to the number of significant figures that the data value with the *least* number of significant figures has. So if we are dividing 23 by 448, which have two and three significant figures, respectively, we should limit the final reported answer to two significant figures (the lesser of two and three significant figures):
 
 $$
 \frac{23}{448}=0.051339286...=0.051

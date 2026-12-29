@@ -254,7 +254,7 @@ Will a double-replacement reaction occur? If so, identify the products.
 
 **Test Yourself**
 
-Will a double-replacement equation occur? If so, identify the products.
+Will a double-replacement reaction occur? If so, identify the products.
 
 Sr(NO<sub>3</sub>)<sub>2</sub> + KCl → ?
 ```
@@ -271,7 +271,7 @@ No reaction; all possible products are soluble.
 
 ```{important} Key Takeaways
 
-- A single-replacement reaction replaces one element for another in a compound.
+- A single-replacement reaction replaces one element with another in a compound.
 - The periodic table or an activity series can help predict whether single-replacement reactions occur.
 - A double-replacement reaction exchanges the cations (or the anions) of two ionic compounds.
 - A precipitation reaction is a double-replacement reaction in which one product is a solid precipitate.

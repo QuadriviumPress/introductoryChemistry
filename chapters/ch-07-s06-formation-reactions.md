@@ -18,7 +18,7 @@ Hess’s law allows us to construct new chemical reactions and predict what thei
 
 But what are the benchmark reactions? We need to have some agreed-on sets of reactions that provide the central data for any thermochemical equation.
 
-**Formation reactions** (*A chemical reaction that forms one mole of a substance from its constituent elements in their standard states.*) are chemical reactions that form one mole of a substance from its constituent elements in their standard states. By *standard states* we mean as a diatomic molecule if that is how the element exists and the proper phase at normal temperatures (typically room temperature). The product is one mole of substance, which may require that coefficients on the reactant side be fractional (a change from our normal insistence that all coefficients be whole numbers). For example, the formation reaction for methane (CH<sub>4</sub>) is
+**Formation reactions** (*A chemical reaction that forms one mole of a substance from its constituent elements in their standard states.*) are chemical reactions that form one mole of a substance from its constituent elements in their standard states. By *standard states* we mean as a diatomic molecule if that is how the element exists and in the proper phase at normal temperatures (typically room temperature). The product is one mole of substance, which may require that coefficients on the reactant side be fractional (a change from our normal insistence that all coefficients be whole numbers). For example, the formation reaction for methane (CH<sub>4</sub>) is
 
 $$
 \text{C(s) + 2H}_{2}\text{(g) }\rightarrow{}\text{ CH}_{4}\text{(g)}
@@ -318,9 +318,9 @@ Nutritionists typically generalize the Calorie content of foods by separating it
 | carbohydrate | 4 Cal/g |
 | fat | 9 Cal/g |
 
-This table is very useful. Assuming a 2,000 Cal daily diet, if our diet consists solely of proteins and carbohydrates, we need only about 500 g of food for sustenance—a little more than a pound. If our diet consists solely of fats, we need only about 220 g of food—less than a half pound. Of course, most of us have a mixture of proteins, carbohydrates, and fats in our diets. Water has no caloric value in the diet, so any water in the diet is calorically useless. (However, it is important for hydration; also, many forms of water in our diet are highly flavored and sweetened, which bring other nutritional issues to bear.)
+This table is very useful. Assuming a 2,000 Cal daily diet, if our diet consists solely of proteins and carbohydrates, we need only about 500 g of food for sustenance—a little more than a pound. If our diet consists solely of fats, we need only about 220 g of food—less than a half pound. Of course, most of us have a mixture of proteins, carbohydrates, and fats in our diets. Water has no caloric value in the diet, so any water in the diet is calorically useless. (However, it is important for hydration; also, many forms of water in our diet are highly flavored and sweetened, which brings other nutritional issues to bear.)
 
-When your body works, it uses calories provided by the diet as its energy source. If we eat more calories than our body uses, we gain weight—about 1 lb of weight for every additional 3,500 Cal we ingest. Similarly, if we want to lose weight, we need to expend an extra 3,500 Cal than we ingest to lose 1 lb of weight. No fancy or fad diets are needed; maintaining an ideal body weight is a straightforward matter of thermochemistry—pure and simple.
+When your body works, it uses calories provided by the diet as its energy source. If we eat more calories than our body uses, we gain weight—about 1 lb of weight for every additional 3,500 Cal we ingest. Similarly, if we want to lose weight, we need to expend 3,500 Cal more than we ingest to lose 1 lb of weight. No fancy or fad diets are needed; maintaining an ideal body weight is a straightforward matter of thermochemistry—pure and simple.
 ```
 
 (review-07-s06-takeaway)=

@@ -49,7 +49,7 @@ $$
 \text{123}\text{.2}{\text{ g Cl}}_{2}\,\times{}\,\frac{1{\text{ mol Cl}}_{2}}{70.90{\text{ g Cl}}_{2}}\,\times{}\,\frac{2{\text{ mol AlCl}}_{3}}{3{\text{ mol Cl}}_{2}}=1.159{\text{ mol AlCl}}_{3}
 $$
 
-The units still cancel appropriately, and we get the same numerical answer in the end. Sometimes the answer may be slightly different from doing it one step at a time because of rounding of the intermediate answers, but the final answers should be effectively the same.
+The units still cancel appropriately, and we get the same numerical answer in the end. Sometimes the answer may be slightly different from the one obtained by doing it one step at a time because of rounding of the intermediate answers, but the final answers should be effectively the same.
 
 ```{exercise}
 :label: ex:ball-ch05-s04-n02

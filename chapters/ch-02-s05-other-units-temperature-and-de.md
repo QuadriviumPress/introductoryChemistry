@@ -270,7 +270,7 @@ Care must be used with density as a conversion factor. Make sure the mass units 
 
 ```{tip} Food and Drink App: Cooking Temperatures
 
-Because degrees Fahrenheit is the common temperature scale in the United States, kitchen appliances, such as ovens, are calibrated in that scale. A cool oven may be only 150°F, while a cake may be baked at 350°F and a chicken roasted at 400°F. The broil setting on many ovens is 500°F, which is typically the highest temperature setting on a household oven.
+Because Fahrenheit is the common temperature scale in the United States, kitchen appliances, such as ovens, are calibrated in that scale. A cool oven may be only 150°F, while a cake may be baked at 350°F and a chicken roasted at 400°F. The broil setting on many ovens is 500°F, which is typically the highest temperature setting on a household oven.
 
 People who live at high altitudes, typically 2,000 ft above sea level or higher, are sometimes urged to use slightly different cooking instructions on some products, such as cakes and bread, because water boils at a lower temperature the higher in altitude you go, meaning that foods cook slower. For example, in Cleveland water typically boils at 212°F (100°C), but in Denver, the Mile-High City, water boils at about 200°F (93.3°C), which can significantly lengthen cooking times. Good cooks need to be aware of this.
 

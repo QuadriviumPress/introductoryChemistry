@@ -48,7 +48,7 @@ $$
 \frac{\text{1 egg}}{\text{2 c pancake mix}}
 $$
 
-This conversion factor is, in a strange way, equivalent to 1 because the recipe relates the two quantities. Starting with our initial quantity and multiplying by our conversion factor,
+This conversion factor is, in a strange way, equivalent to 1 because the recipe relates the two quantities. Starting with our initial quantity and multiplying by our conversion factor, we obtain
 
 $$
 \text{9}\text{ c pancake mix}\times{}\frac{\text{1 egg}}{\text{2}\text{ c pancake mix}}=4.5\text{ eggs}
@@ -203,7 +203,7 @@ Think back to the pound cake recipe. What possible conversion factors can you co
 :label: sol:ball-ch05-s01-qs01-qd01-qa01
 :class: dropdown
 
-$\frac{\text{1 pound butter}}{\text{1 pound flour}}$ or $\frac{\text{1 pound sugar}}{\text{1 pound eggs}}$ are two conversion factors that can be constructed from the pound cake recipe. Other conversion factors are also possible.
+$\frac{\text{1 pound butter}}{\text{1 pound flour}}$ and $\frac{\text{1 pound sugar}}{\text{1 pound eggs}}$ are two conversion factors that can be constructed from the pound cake recipe. Other conversion factors are also possible.
 ```
 
 ```{exercise}

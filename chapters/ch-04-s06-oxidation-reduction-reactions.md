@@ -54,7 +54,7 @@ Assign oxidation numbers to the atoms in each substance.
 
 1. Br<sub>2</sub> is the elemental form of bromine. Therefore, by rule 1, each atom has an oxidation number of 0.
 2. By rule 3, oxygen is normally assigned an oxidation number of −2. For the sum of the oxidation numbers to equal the charge on the species (which is zero), the silicon atom is assigned an oxidation number of +4.
-3. The compound barium nitrate can be separated into two parts: the Ba<sup>2+</sup> ion and the nitrate ion. Considering these separately, the Ba<sup>2+</sup> ion has an oxidation number of +2 by rule 2. Now consider the NO<sub>3</sub><sup>−</sup> ion. Oxygen is assigned an oxidation number of −2, and there are three oxygens. According to rule 4, the sum of the oxidation number on all atoms must equal the charge on the species, so we have the simple algebraic equation
+3. The compound barium nitrate can be separated into two parts: the Ba<sup>2+</sup> ion and the nitrate ion. Considering these separately, the Ba<sup>2+</sup> ion has an oxidation number of +2 by rule 2. Now consider the NO<sub>3</sub><sup>−</sup> ion. Oxygen is assigned an oxidation number of −2, and there are three oxygens. According to rule 4, the sum of the oxidation numbers on all atoms must equal the charge on the species, so we have the simple algebraic equation
 
    $x\text{ + 3(}-\text{2) = }-\text{1}$
 
@@ -149,7 +149,7 @@ To demonstrate that this is a redox reaction, the oxidation numbers of the speci
 
 Many foods and beverages contain acids. Acids impart a sour note to the taste of foods, which may add some pleasantness to the food. For example, orange juice contains citric acid, H<sub>3</sub>C<sub>6</sub>H<sub>5</sub>O<sub>7</sub>. Note how this formula shows hydrogen atoms in two places; the first hydrogen atoms written are the hydrogen atoms that can form H<sup>+</sup> ions, while the second hydrogen atoms written are part of the citrate ion, C<sub>6</sub>H<sub>5</sub>O<sub>7</sub><sup>3−</sup>. Lemons and limes contain much more citric acid—about 60 times as much—which accounts for these citrus fruits being more sour than most oranges. Vinegar is essentially a ~5% solution of acetic acid (HC<sub>2</sub>H<sub>3</sub>O<sub>2</sub>) in water. Apples contain malic acid (H<sub>2</sub>C<sub>4</sub>H<sub>4</sub>O<sub>5</sub>; the name *malic acid* comes from the apple’s botanical genus name, *malus*), while lactic acid (HC<sub>3</sub>H<sub>5</sub>O<sub>3</sub>) is found in wine and sour milk products, such as yogurt and some cottage cheeses.
 
-{ref}`Table 4.2 "Various Acids Found in Food and Beverages" <tbl:ch04:s06:t01>` lists some acids found in foods, either naturally or as an additive. Frequently, the salts of acid anions are used as additives, such as monosodium glutamate (MSG), which is the sodium salt derived from glutamic acid. As you read the list, you should come to the inescapable conclusion that it is impossible to avoid acids in food and beverages.
+{ref}`Table 4.2 "Various Acids Found in Food and Beverages" <tbl:ch04:s06:t01>` lists some acids found in foods, either naturally or as additives. Frequently, the salts of acid anions are used as additives, such as monosodium glutamate (MSG), which is the sodium salt derived from glutamic acid. As you read the list, you should come to the inescapable conclusion that it is impossible to avoid acids in food and beverages.
 
 (tbl:ch04:s06:t01)=
 
@@ -164,7 +164,7 @@ Many foods and beverages contain acids. Acids impart a sour note to the taste of
 | benzoic acid | HC<sub>6</sub>H<sub>5</sub>CO<sub>2</sub> | preservative; found in processed foods |
 | citric acid | H<sub>3</sub>C<sub>6</sub>H<sub>5</sub>O<sub>7</sub> | flavoring; found in citrus fruits |
 | dehydroacetic acid | HC<sub>8</sub>H<sub>7</sub>O<sub>4</sub> | preservative, especially for strawberries and squash |
-| erythrobic acid | HC<sub>6</sub>H<sub>7</sub>O<sub>6</sub> | antioxidant; found in processed foods |
+| erythorbic acid | HC<sub>6</sub>H<sub>7</sub>O<sub>6</sub> | antioxidant; found in processed foods |
 | fatty acids | various | thickener and emulsifier; found in processed foods |
 | fumaric acid | H<sub>2</sub>C<sub>4</sub>H<sub>2</sub>O<sub>4</sub> | flavoring; acid reactant in some baking powders |
 | glutamic acid | H<sub>2</sub>C<sub>5</sub>H<sub>7</sub>NO<sub>4</sub> | flavoring; found in processed foods and in tomatoes, some cheeses, and soy products |

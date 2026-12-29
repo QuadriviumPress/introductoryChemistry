@@ -61,7 +61,7 @@ The worker achieved almost three-fourths of the possible yield.
 
 **Test Yourself**
 
-A synthesis produced 2.05 g of NH<sub>3</sub> from 16.5 g of N<sub>2</sub>. What is the theoretical yield and the percent yield?
+A synthesis produced 2.05 g of NH<sub>3</sub> from 16.5 g of N<sub>2</sub>. What are the theoretical yield and the percent yield?
 
 $\text{N}_{2}\text{(g) + 3H}_{2}\text{(g) }\rightarrow{}\text{ 2NH}_{3}\text{(g)}$
 ```

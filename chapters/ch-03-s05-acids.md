@@ -56,7 +56,7 @@ Name each acid without consulting {ref}`Table 3.9 "Names and Formulas of Acids" 
 :label: sol:ball-ch03-s05-n02
 :class: dropdown
 
-1. As a binary acid, the acid’s name is *hydro-* + stem name + *-ic acid*. Because this acid contains a bromine atom, the name is hydrobromic acid.
+1. For a binary acid, the acid’s name is *hydro-* + stem name + *-ic acid*. Because this acid contains a bromine atom, the name is hydrobromic acid.
 2. Because this acid is derived from the sulfate ion, the name of the acid is the stem of the anion name + *-ic acid*. The name of this acid is sulfuric acid.
 ```
 

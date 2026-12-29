@@ -64,7 +64,7 @@ First, determine what quantities we are given. We are given an initial pressure 
 
 $P_{1}\text{ = 2.44 atm and }V_{1}\text{ = 4.01 L}$
 
-We are given another quantity, final pressure of 1.93 atm, but not a final volume. This final volume is the variable we will solve for.
+We are given another quantity, a final pressure of 1.93 atm, but not a final volume. This final volume is the variable we will solve for.
 
 $P_{2}\text{ = 1.93 atm and }V_{2}\text{ = ? L}$
 

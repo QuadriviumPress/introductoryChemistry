@@ -64,7 +64,7 @@ How many molecules are present in 4.61 × 10<sup>−2</sup> mol of O<sub>2</sub>
 2.78 × 10<sup>22</sup> molecules
 ```
 
-How big is a mole? It is very large. Suppose you had a mole of dollar bills that need to be counted. If a hypothetical group of 8.0 billion people each counted one bill per second, it would take about 2.4 million years to count all the bills. A mole of sand would fill a cube about 32 km on a side. A mole of pennies stacked on top of each other would have about the same diameter as our galaxy, the Milky Way. A mole is a lot of things—but atoms and molecules are very tiny. One mole of carbon atoms would make a cube that is 1.74 cm on a side, small enough to carry in your pocket.
+How big is a mole? It is very large. Suppose you had a mole of dollar bills that need to be counted. If a hypothetical group of 8.0 billion people each counted one bill per second, it would take about 2.4 million years to count all the bills. A mole of sand would fill a cube about 32 km on a side. A mole of pennies stacked on top of each other would have a height about equal to the diameter of our galaxy, the Milky Way. A mole is a lot of things—but atoms and molecules are very tiny. One mole of carbon atoms would make a cube that is 1.74 cm on a side, small enough to carry in your pocket.
 
 Why is the mole unit so important? It represents the link between the microscopic and the macroscopic, especially in terms of mass. *To the precision needed in this book, a substance’s molar mass in grams per mole has the same numerical value as the mass of one atom, molecule, or formula unit in atomic mass units*. The mole unit allows us to express amounts of atoms and molecules in visible amounts that we can understand.
 
@@ -82,7 +82,7 @@ $$
 
 But it also goes beyond carbon. Previously we defined atomic and molecular masses as the number of atomic mass units per atom or molecule. Now we can do so in terms of grams. Atomic and molecular masses describe individual particles, usually in atomic mass units (u). A **molar mass** (*The mass per mole of a substance, commonly expressed in grams per mole.*) describes a macroscopic amount. At the precision used here, the numerical value of a particle’s mass in u is the same as the numerical value of its molar mass in g/mol. (The term *molar* is the adjective form of mole and has nothing to do with teeth.)
 
-Here are some examples. The mass of a hydrogen atom is 1.0079 u; the mass of 1 mol of hydrogen atoms is 1.0079 g. Elemental hydrogen exists as a diatomic molecule, H<sub>2</sub>. One molecule has a mass of 1.0079 + 1.0079 = 2.0158 u, while 1 mol H<sub>2</sub> has a mass of 2.0158 g. A molecule of H<sub>2</sub>O has a mass of about 18.01 u; 1 mol H<sub>2</sub>O has a mass of 18.01 g. A single unit of NaCl has a mass of 58.45 u; NaCl has a molar mass of 58.45 g/mol. In each of these moles of substances, there are 6.022 × 10<sup>23</sup> units: 6.022 × 10<sup>23</sup> atoms of H, 6.022 × 10<sup>23</sup> molecules of H<sub>2</sub> and H<sub>2</sub>O, 6.022 × 10<sup>23</sup> units of NaCl ions. These relationships give us plenty of opportunities to construct conversion factors for simple calculations.
+Here are some examples. The mass of a hydrogen atom is 1.0079 u; the mass of 1 mol of hydrogen atoms is 1.0079 g. Elemental hydrogen exists as a diatomic molecule, H<sub>2</sub>. One molecule has a mass of 1.0079 + 1.0079 = 2.0158 u, while 1 mol H<sub>2</sub> has a mass of 2.0158 g. A molecule of H<sub>2</sub>O has a mass of about 18.01 u; 1 mol H<sub>2</sub>O has a mass of 18.01 g. A single unit of NaCl has a mass of 58.45 u; NaCl has a molar mass of 58.45 g/mol. In each of these moles of substances, there are 6.022 × 10<sup>23</sup> units: 6.022 × 10<sup>23</sup> atoms of H, 6.022 × 10<sup>23</sup> molecules of H<sub>2</sub> and H<sub>2</sub>O, 6.022 × 10<sup>23</sup> formula units of NaCl. These relationships give us plenty of opportunities to construct conversion factors for simple calculations.
 
 ```{exercise}
 :label: ex:ball-ch05-s02-n03
@@ -234,7 +234,7 @@ If the density of benzene, C<sub>6</sub>H<sub>6</sub>, is 0.879 g/mL, how many m
 ```{important} Key Takeaways
 
 - The mole is a key unit in chemistry.
-- The molar mass of a substance, in grams, is numerically equal to one atom’s or molecule’s mass in atomic mass units.
+- The molar mass of a substance, in grams per mole, is numerically equal to one atom’s or molecule’s mass in atomic mass units.
 ```
 
 (review-05-s02)=

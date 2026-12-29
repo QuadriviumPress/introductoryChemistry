@@ -59,7 +59,7 @@ Neutral atoms have the same number of electrons as they have protons, so their o
 **Example 1**
 
 1. The most common carbon atoms have six protons and six neutrons in their nuclei. What are the atomic number and the mass number of these carbon atoms?
-2. An isotope of uranium has an atomic number of 92 and a mass number of 235. What are the number of protons and neutrons in the nucleus of this atom?
+2. An isotope of uranium has an atomic number of 92 and a mass number of 235. What are the numbers of protons and neutrons in the nucleus of this atom?
 ```
 
 ```{solution} ex:ball-ch03-s01-n02
@@ -85,7 +85,7 @@ The number of protons in the nucleus of a tin atom is 50, while the number of ne
 Atomic number = 50, mass number = 118
 ```
 
-When referring to an atom, we simply use the element’s name: the term *sodium* refers to the element as well as an atom of sodium. But it can be unwieldy to use the name of elements all the time. Instead, chemistry defines a symbol for each element. The **atomic symbol** (*A one- or two-letter representation of the name of an element.*) is a one- or two-letter abbreviation of the name of the element. By convention, the first letter of an element’s symbol is always capitalized, while the second letter (if present) is lowercase. Thus, the symbol for hydrogen is H, the symbol for sodium is Na, and the symbol for nickel is Ni. Most symbols come from the English name of the element, although some symbols come from an element’s Latin name. (The symbol for sodium, Na, comes from its Latin name, *natrium*.) {ref}`Table 3.2 "Names and Symbols of Common Elements" <tbl:ch03:s01:t02>` lists some common elements and their symbols. You should memorize the symbols in {ref}`Table 3.2 "Names and Symbols of Common Elements" <tbl:ch03:s01:t02>`, as this is how we will be representing elements throughout chemistry.
+When referring to an atom, we simply use the element’s name: the term *sodium* refers to the element as well as an atom of sodium. But it can be unwieldy to use the names of elements all the time. Instead, chemistry defines a symbol for each element. The **atomic symbol** (*A one- or two-letter representation of the name of an element.*) is a one- or two-letter abbreviation of the name of the element. By convention, the first letter of an element’s symbol is always capitalized, while the second letter (if present) is lowercase. Thus, the symbol for hydrogen is H, the symbol for sodium is Na, and the symbol for nickel is Ni. Most symbols come from the English name of the element, although some symbols come from an element’s Latin name. (The symbol for sodium, Na, comes from its Latin name, *natrium*.) {ref}`Table 3.2 "Names and Symbols of Common Elements" <tbl:ch03:s01:t02>` lists some common elements and their symbols. You should memorize the symbols in {ref}`Table 3.2 "Names and Symbols of Common Elements" <tbl:ch03:s01:t02>`, as this is how we will be representing elements throughout chemistry.
 
 ```{table} Names and Symbols of Common Elements
 :label: tbl:ch03:s01:t02

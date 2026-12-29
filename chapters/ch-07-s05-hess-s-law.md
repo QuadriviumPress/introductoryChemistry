@@ -78,7 +78,7 @@ $$
 \text{C(s) + O}_{2}\text{(g) }\rightarrow{}\text{ CO}_{2}\text{(g)     }\Delta{}H\text{ = }-\text{393.5 kJ}
 $$
 
-According to the first corollary, the first reaction has an energy change of two times −393.5 kJ, or −787.0 kJ:
+According to the second corollary, the first reaction has an energy change of two times −393.5 kJ, or −787.0 kJ:
 
 $$
 \text{2C(s) + 2O}_{2}\text{(g) }\rightarrow{}\text{ 2CO}_{2}\text{(g)     }\Delta{}H\text{ = }-\text{787.0 kJ}

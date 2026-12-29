@@ -39,7 +39,7 @@ $$
 
 That is, we can now add an energy amount to the equivalences—the enthalpy change of a balanced chemical reaction. This equivalence can also be used to construct conversion factors so that we can relate enthalpy change to amounts of substances reacted or produced.
 
-Note that these equivalences address a concern. When an amount of energy is listed for a balanced chemical reaction, what amount(s) of reactants or products does it refer to? The answer is that relates to the number of moles of the substance as indicated by its coefficient in the balanced chemical reaction. Thus, 2 mol of H<sub>2</sub> are related to −570 kJ, while 1 mol of O<sub>2</sub> is related to −570 kJ. This is why the unit on the energy change is kJ, not kJ/mol.
+Note that these equivalences address a concern. When an amount of energy is listed for a balanced chemical reaction, what amount(s) of reactants or products does it refer to? The answer is that it relates to the number of moles of the substance as indicated by its coefficient in the balanced chemical reaction. Thus, 2 mol of H<sub>2</sub> are related to −570 kJ, while 1 mol of O<sub>2</sub> is related to −570 kJ. This is why the unit on the energy change is kJ, not kJ/mol.
 
 For example, consider the thermochemical equation
 
@@ -103,7 +103,7 @@ how much heat is given off when 1.00 g of H<sub>2</sub> reacts?
 −15.1 kJ
 ```
 
-Like any stoichiometric quantity, we can start with energy and determine an amount, rather than the other way around.
+As with any stoichiometric quantity, we can start with energy and determine an amount, rather than the other way around.
 
 ```{exercise}
 :label: ex:ball-ch07-s04-n03

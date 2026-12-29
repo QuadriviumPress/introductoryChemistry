@@ -69,7 +69,7 @@ $\text{N}_{2}\text{(g) + O}_{2}\text{(g) }\rightarrow{}\text{ 2NO(g)     }\Delta
 
 You may have noticed that the Δ*H* for a chemical reaction may be positive or negative. The number is assumed to be positive if it has no sign; a + sign can be added explicitly to avoid confusion. A chemical reaction that has a positive Δ*H* is said to be **endothermic** (*A chemical reaction that has a positive change in enthalpy.*), while a chemical reaction that has a negative Δ*H* is said to be **exothermic** (*A chemical reaction that has a negative change in enthalpy.*).
 
-What does it mean if the Δ*H* of a process is positive? It means that the system in which the chemical reaction is occurring is gaining energy. If one considers the energy of a system as being represented as a height on a vertical energy plot, the enthalpy change that accompanies the reaction can be diagrammed as in part (a) in {ref}`Figure 7.3 "Reaction Energy" <fig:ch07:s03:f01>`: the energy of the reactants has some energy, and the system increases its energy as it goes to products. The products are higher on the vertical scale than the reactants. Endothermic, then, implies that the system *gains*, or absorbs, energy.
+What does it mean if the Δ*H* of a process is positive? It means that the system in which the chemical reaction is occurring is gaining energy. If one considers the energy of a system as being represented as a height on a vertical energy plot, the enthalpy change that accompanies the reaction can be diagrammed as in part (a) in {ref}`Figure 7.3 "Reaction Energy" <fig:ch07:s03:f01>`: the reactants have some energy, and the system increases its energy as it goes to products. The products are higher on the vertical scale than the reactants. Endothermic, then, implies that the system *gains*, or absorbs, energy.
 
 An opposite situation exists for an exothermic process, as shown in part (b) in {ref}`Figure 7.3 "Reaction Energy" <fig:ch07:s03:f01>`. If the enthalpy change of a reaction is negative, the system is losing energy, so the products have less energy than the reactants, and the products are lower on the vertical energy scale than the reactants are. Exothermic, then, implies that the system *loses*, or gives off, energy.
 
@@ -145,7 +145,7 @@ $$
 \text{NaOH (aq) + HCl(aq) }\rightarrow{}\text{ NaCl(aq) + H}_{2}\text{O(}\ell{}\text{)}
 $$
 
-An observer notes that the temperature increases from 22.4°C to 29.1°C. Assuming that the heat capacities and densities of the solutions are the same as those of pure water, we now have the information we need to determine the enthalpy change of the chemical reaction. The total amount of solution is 200.0 mL, and with a density of 1.00 g/mL, we thus have 200.0 g of solution. Using the equation for *q*, we substitute for our experimental measurements and the specific heat of water ({ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`):
+An observer notes that the temperature increases from 22.4°C to 29.1°C. Assuming that the heat capacities and densities of the solutions are the same as those of pure water, we now have the information we need to determine the enthalpy change of the chemical reaction. The total amount of solution is 200.0 mL, and with a density of 1.00 g/mL, we thus have 200.0 g of solution. Using the equation for *q*, we substitute our experimental measurements and the specific heat of water ({ref}`Table 7.1 "Specific Heats of Various Substances" <tbl:ch07:s02:t01>`):
 
 $$
 q=\text{(200}\text{.0}\text{ g)}(4.184\,\frac{\text{J}}{\text{ g}\cdot{}^{\circ}\text{C}})(6.7^{\circ}\text{C)}
@@ -400,7 +400,7 @@ Draw an energy level diagram for the chemical reaction in Exercise 9. (See {ref}
 
 **Exercise 13.**
 
-In a 250 mL solution, 0.25 mol of KOH(aq) and 0.25 mol of HNO<sub>3</sub>(aq) are combined. The temperature of the solution increases from 22.5°C to 35.9°C. Assume the solution has the same density and heat capacity of water. What is the heat of the reaction, and what is the Δ*H* of the reaction on a molar basis?
+In a 250 mL solution, 0.25 mol of KOH(aq) and 0.25 mol of HNO<sub>3</sub>(aq) are combined. The temperature of the solution increases from 22.5°C to 35.9°C. Assume the solution has the same density and specific heat as water. What is the heat of the reaction, and what is the Δ*H* of the reaction on a molar basis?
 ```
 
 ```{solution} ex:ball-ch07-s03-qs01-qd01-qa13
@@ -415,7 +415,7 @@ heat of reaction = −14.0 kJ; Δ*H* = −56.0 kJ/mol of reactants
 
 **Exercise 14.**
 
-In a 600 mL solution, 0.50 mol of Ca(OH)<sub>2</sub>(aq) and 0.50 mol of H<sub>2</sub>SO<sub>4</sub>(aq) are combined. The temperature of the solution increases by 22.3°C. What is the heat of the reaction, and what is the Δ*H* of the reaction on a molar basis? Assume the solution has the same density and heat capacity of water.
+In a 600 mL solution, 0.50 mol of Ca(OH)<sub>2</sub>(aq) and 0.50 mol of H<sub>2</sub>SO<sub>4</sub>(aq) are combined. The temperature of the solution increases by 22.3°C. What is the heat of the reaction, and what is the Δ*H* of the reaction on a molar basis? Assume the solution has the same density and specific heat as water.
 ```
 
 ```{exercise}

@@ -127,7 +127,7 @@ $$
 T=\frac{\text{(0}\text{.00120)(435)}}{\text{(1}\text{.65}\times{}{\text{10}}^{-\text{5}}\text{)(62}\text{.36)}}\text{ K}
 $$
 
-Then solving for K, we get
+Then solving for *T*, we get
 
 $T\text{ = 507 K}$
 ```

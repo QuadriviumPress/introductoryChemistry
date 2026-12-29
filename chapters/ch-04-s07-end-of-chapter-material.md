@@ -297,7 +297,7 @@ g. Na<sub>2</sub>S
 
 **Exercise 21.**
 
-Disproportion is a type of redox reaction in which the same substance is both oxidized and reduced. Identify the element that is disproportionating and indicate the initial and final oxidation numbers of that element.
+Disproportionation is a type of redox reaction in which the same substance is both oxidized and reduced. Identify the element that is disproportionating and indicate the initial and final oxidation numbers of that element.
 
 $\text{2CuCl(aq) }\rightarrow{}\text{ CuCl}_{2}\text{(aq) + Cu(s)}$
 ```
@@ -314,7 +314,7 @@ Copper is disproportionating. Initially, its oxidation number is +1; in the prod
 
 **Exercise 22.**
 
-Disproportion is a type of redox reaction in which the same substance is both oxidized and reduced. Identify the element that is disproportionating and indicate the initial and final oxidation numbers of that element.
+Disproportionation is a type of redox reaction in which the same substance is both oxidized and reduced. Identify the element that is disproportionating and indicate the initial and final oxidation numbers of that element.
 
 $\text{3Cl}_{2}\text{(g) + 6OH}^{-}\text{(aq) }\rightarrow{}\text{ 5Cl}^{-}\text{(aq) + ClO}_{3}^{-}\text{(aq) + 3H}_{2}\text{O(}\ell{}\text{)}$
 ```

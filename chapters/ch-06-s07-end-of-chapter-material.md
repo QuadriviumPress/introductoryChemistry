@@ -149,7 +149,7 @@ b. 3155 L
 
 If a balloon is filled with 1.000 mol of He at 760 torr and 22°C, what is its
 
-a. initial volume before ascent?
+a. initial volume before descent?
 b. final volume if it descends to the bottom of the Mariana Trench, where the surrounding temperature is 1.4°C and the pressure is 1,060 atm?
 ```
 
