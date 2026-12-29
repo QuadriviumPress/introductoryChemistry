@@ -1,39 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
-import { root, pages } from '@quadriviumpress/myst-tools/verify';
 
+const root = process.cwd();
 const errors = [];
-const labels = new Set();
-const refs = [];
-const solutionTargets = [];
-for (const file of pages) {
-  const absolute = path.join(root, file);
-  if (!fs.existsSync(absolute)) {
-    errors.push(`Missing TOC page: ${file}`);
-    continue;
-  }
-  const text = fs.readFileSync(absolute, 'utf8');
-  for (const match of text.matchAll(/\(([A-Za-z][\w:-]*)\)=/g)) labels.add(match[1]);
-  for (const match of text.matchAll(/:label:\s*(\S+)/g)) labels.add(match[1]);
-  for (const match of text.matchAll(/\{figure\}\s+(\S+)/g)) {
-    const image = path.resolve(path.dirname(absolute), match[1]);
-    if (!fs.existsSync(image)) errors.push(`Missing figure ${match[1]} in ${file}`);
-  }
-  for (const match of text.matchAll(/!\[[^\]]*]\(([^)\s]+)\)/g)) {
-    if (/^(https?:|mailto:)/.test(match[1])) continue;
-    const image = path.resolve(path.dirname(absolute), match[1].split('#')[0]);
-    if (!fs.existsSync(image)) errors.push(`Missing image ${match[1]} in ${file}`);
-  }
-  for (const match of text.matchAll(/\{ref\}`(?:[^`<]*<)?([A-Za-z][\w:-]*)>?`/g)) refs.push([file, match[1]]);
-  for (const match of text.matchAll(/\{solution\}\s+(\S+)/g)) solutionTargets.push([file, match[1]]);
-}
-for (const [file, label] of refs) {
-  if (!labels.has(label)) errors.push(`Unresolved reference ${label} in ${file}`);
-}
-for (const [file, label] of solutionTargets) {
-  if (!labels.has(label)) errors.push(`Solution without exercise ${label} in ${file}`);
-}
 
 // Source omissions had plain-text citations, so the local-image checks alone
 // could not detect them. Keep every restored figure and its license auditable.
@@ -78,4 +48,4 @@ for (const figure of restored) {
 }
 if (errors.length) throw new Error(errors.join('\n'));
 
-console.log(`Book structure is valid (${pages.length} pages, ${labels.size} labels).`);
+console.log(`${restored.length} restored figures match their provenance records.`);

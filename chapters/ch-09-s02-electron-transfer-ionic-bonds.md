@@ -127,7 +127,7 @@ The strength of ionic bonding depends on two major characteristics: the magnitud
 | MgO | 3,791 |
 ```
 
-```{tip} Chemistry Is Everywhere: Salt
+````{tip} Chemistry Is Everywhere: Salt
 
 The element sodium (part [a] in the accompanying figure) is a very reactive metal; given the opportunity, it will react with the sweat on your hands and form sodium hydroxide, which is a very corrosive substance. The element chlorine (part [b] in the accompanying figure) is a pale yellow, corrosive gas that should not be inhaled due to its poisonous nature. Bring these two hazardous substances together, however, and they react to make the ionic compound sodium chloride (part [c] in the accompanying figure), known simply as salt.
 
@@ -150,6 +150,7 @@ Excess sodium intake raises blood pressure and increases the risk of cardiovascu
 
 Credits: [Sodium — Greenhorn1](https://commons.wikimedia.org/wiki/File:Sodium.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Chlorine-sample — Ben Mills (Benjah-bmm27)](https://commons.wikimedia.org/wiki/File:Chlorine-sample.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Table Salt (NaCl) Crystal — JJ Harrison ( https://www.jjharrison.com.au/ )](https://commons.wikimedia.org/wiki/File:Table_Salt_(NaCl)_Crystal.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Images resized for the web.
 ```
+````
 
 (review-09-s02-takeaway)=
 ## Review
