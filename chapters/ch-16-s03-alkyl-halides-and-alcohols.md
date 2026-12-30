@@ -24,13 +24,13 @@ A simple alkyl halide can be named like an ionic salt, first by stating the name
 
 The systematic way of naming alkyl halides is to name the halogen as a substituent, just like an alkyl group, and use numbers to indicate the position of the halogen atom on the main chain. The name of the halogen as a substituent comes from the stem of the element’s name plus the ending -*o*, so the substituent names are *fluoro*-, *chloro*-, *bromo*- and *iodo*-. If there is more than one of a certain halogen, we use numerical prefixes to indicate the number of each kind, just as with alkyl groups. For example, this molecule
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/4a7d1dd0a3eca18f199b4d5909bd438e.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/4a7d1dd0a3eca18f199b4d5909bd438e.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 
 is 2-bromobutane, while this molecule
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/a042bc4380cb9d496997ab95d1c740fc.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/a042bc4380cb9d496997ab95d1c740fc.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 
@@ -43,7 +43,7 @@ is 2,3-dichloropentane. If alkyl groups are present, the substituents are listed
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/d72935fec08964f38ce1c9551de16d74.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/d72935fec08964f38ce1c9551de16d74.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -62,7 +62,7 @@ The longest carbon chain has five C atoms, so the molecule is a pentane. There a
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/9e0adc281d7d30020b2d9a68041f103c.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/9e0adc281d7d30020b2d9a68041f103c.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -80,7 +80,7 @@ Like alkyl halides, alcohols have a common naming system and a more formal syste
 
 As with alkyl halides, though, this system is limited (although for smaller alcohols, it is very common in everyday usage). The formal system of naming uses the name of the hydrocarbon containing the OH group and having the correct number of C atoms, dropping the final -*e* of the name and appending the suffix -*ol*. Thus CH<sub>3</sub>OH is methanol and CH<sub>3</sub>CH<sub>2</sub>OH is ethanol. For larger alcohol molecules, we use a number to indicate the position of the OH group on the longest carbon chain, similar to the number needed for alkenes and alkynes. Again, the carbon chain is numbered to give the OH group the lowest number, no matter how large the other numbers are. So CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH is 1-propanol, while CH<sub>3</sub>CHOHCH<sub>3</sub> is 2-propanol. (A common component in many medicine cabinets, 2‑propanol is also known as isopropanol or isopropyl alcohol [{ref}`Figure 16.3 "Isopropyl Alcohol" <fig:ch16:s03:f01>`]).
 
-```{figure} ../images/figures/d3049a7cae5987a989f9edfbc5c3ee2e.jpg
+```{figure} ../images/figures/d3049a7cae5987a989f9edfbc5c3ee2e.avif
 :label: fig:ch16:s03:f01
 :alt: "Isopropyl Alcohol. What you find labeled *isopropyl alcohol* in a medicine cabinet is more formally called 2-propanol."
 :align: center
@@ -98,7 +98,7 @@ Another acceptable way of naming an alcohol—especially a more complicated mole
 
 Name this molecule as an alcohol and as a substituted alkane.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/77a37e0d1f74007d741de643b87cd41f.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/77a37e0d1f74007d741de643b87cd41f.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -117,7 +117,7 @@ The longest carbon chain containing the OH group has four C atoms, so the parent
 
 Name this molecule as an alcohol and as a substituted alkane.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/52dae9163dc87e2c5074cdb542233a7d.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/52dae9163dc87e2c5074cdb542233a7d.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -133,7 +133,7 @@ Most alkyl halides are insoluble in H<sub>2</sub>O. Smaller alcohols, however, a
 
 One reaction common to alcohols and alkyl halides is **elimination** (*The removal of an HZ (Z = halogen, OH) from an alkyl halide or an alcohol.*), the removal of the functional group (either X or OH) and an H atom from an adjacent carbon. The general reaction can be written as follows:
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/cdef38fd8418ba1fddd516d8ff3fdb5b.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/cdef38fd8418ba1fddd516d8ff3fdb5b.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 
@@ -146,7 +146,7 @@ where Z represents either the X or the OH group. The biggest difference between 
 
 Predict the organic product(s) of this reaction.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/c2e9861844d4c6f6994a808f174e46fb.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/c2e9861844d4c6f6994a808f174e46fb.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -157,7 +157,7 @@ Predict the organic product(s) of this reaction.
 
 Under these conditions, an HOH (otherwise known as H<sub>2</sub>O) molecule will be eliminated, and an alkene will be formed. It does not matter which adjacent carbon loses the H atom; in either case the product will be
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/9a71f4e7c850e6a8e3ad0a94d1a9f10e.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/9a71f4e7c850e6a8e3ad0a94d1a9f10e.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 
@@ -171,7 +171,7 @@ which is propene.
 
 Predict the organic product(s) of this reaction.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/27881ea82734a6c3a7a8eddf3e049cfb.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/27881ea82734a6c3a7a8eddf3e049cfb.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -227,7 +227,7 @@ What is elimination? How does it differ for alkyl halides and alcohols?
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/4b457d3a2e56f587e488f2efd8776c7f.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/4b457d3a2e56f587e488f2efd8776c7f.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -246,7 +246,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/97aa16e9f0ca1f4d8635787d6ab97719.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/97aa16e9f0ca1f4d8635787d6ab97719.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -258,7 +258,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/3e5e4450a2734de2594765cd46f50cbd.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/3e5e4450a2734de2594765cd46f50cbd.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -277,7 +277,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/555f1280217b6a393e8fc41a7d72e1ef.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/555f1280217b6a393e8fc41a7d72e1ef.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -289,7 +289,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/f2c0cf365805637bc3a2183b4a82b00e.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/f2c0cf365805637bc3a2183b4a82b00e.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -308,7 +308,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/b5fa859ec75d364d972a0bc5de0b93d9.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/b5fa859ec75d364d972a0bc5de0b93d9.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -320,7 +320,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/c720c4504f2e9275744360bf9eadf6dd.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/c720c4504f2e9275744360bf9eadf6dd.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -339,7 +339,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/d091446d99d716c2b6bbb61791182eb8.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/d091446d99d716c2b6bbb61791182eb8.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -351,7 +351,7 @@ Name this molecule.
 
 Predict the product(s) of this elimination reaction.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/08b2949619f7ac4f7c0ef58520cdceb4.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/08b2949619f7ac4f7c0ef58520cdceb4.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -370,7 +370,7 @@ Predict the product(s) of this elimination reaction.
 
 Predict the product(s) of this elimination reaction.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/b72519c202dd7ecd4ddf0e1b97c1ed37.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/b72519c202dd7ecd4ddf0e1b97c1ed37.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -382,7 +382,7 @@ Predict the product(s) of this elimination reaction.
 
 Predict the product(s) of this elimination reaction.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/69ee7086a622bbd828bcb1c36cfdb3e1.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/69ee7086a622bbd828bcb1c36cfdb3e1.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```
@@ -401,7 +401,7 @@ Predict the product(s) of this elimination reaction.
 
 Predict the product(s) of this elimination reaction.
 
-![16.3 Alkyl Halides and Alcohols](../images/figures/7687a972c9409d0a847c0b02b2a5a74f.jpg)
+![16.3 Alkyl Halides and Alcohols](../images/figures/7687a972c9409d0a847c0b02b2a5a74f.avif)
 
 *16.3 Alkyl Halides and Alcohols*
 ```

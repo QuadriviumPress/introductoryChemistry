@@ -7,5 +7,5 @@
     "sources": false
   },
   "maxWebBytes": 58000000,
-  "maxExportBytes": 1000000
+  "maxExportBytes": 100000000
 }

@@ -24,7 +24,7 @@ Gases were among the first substances studied in terms of the modern scientific 
 
 {ref}`Figure 6.1 "The Kinetic Theory of Gases" <fig:ch06:s01:f01>` shows a representation of how we mentally picture the gas phase.
 
-```{figure} ../images/figures/f96045a15a4c4046ef168c82bdba558f.jpg
+```{figure} ../images/figures/f96045a15a4c4046ef168c82bdba558f.avif
 :label: fig:ch06:s01:f01
 :alt: "The Kinetic Theory of Gases. The kinetic theory of gases describes this state of matter as composed of tiny particles in constant motion with a lot of distance between the particles."
 :align: center

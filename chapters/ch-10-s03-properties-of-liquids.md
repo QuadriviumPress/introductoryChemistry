@@ -18,7 +18,7 @@ There are some properties that all liquids have. The liquid that we are most fam
 
 All liquids have a certain portion of their particles having enough energy to enter the gas phase, and if these particles are at the surface of the liquid, they do so ({ref}`Figure 10.5 "Evaporation" <fig:ch10:s03:f01>`). The formation of a gas from a liquid at temperatures below the boiling point is called **evaporation** (*The formation of a gas phase from a liquid at temperatures below the boiling point.*). At these temperatures, the material in the gas phase is called **vapor** (*Material in the gas phase due to evaporation.*), rather than gas; the term *gas* is reserved for when the gas phase is the stable phase.
 
-```{figure} ../images/figures/110332af0e42286a6cfb6dd15e006230.jpg
+```{figure} ../images/figures/110332af0e42286a6cfb6dd15e006230.avif
 :label: fig:ch10:s03:f01
 :alt: "Evaporation. Some particles of a liquid have enough energy to escape the liquid phase to become a vapor."
 :align: center
@@ -29,7 +29,7 @@ Evaporation. Some particles of a liquid have enough energy to escape the liquid 
 
 If the available volume is large enough, eventually all the liquid will become vapor. But if the available volume is not enough, eventually some of the vapor particles will reenter the liquid phase ({ref}`Figure 10.6 "Equilibrium" <fig:ch10:s03:f02>`). At some point, the number of particles entering the vapor phase will equal the number of particles leaving the vapor phase, so there is no net change in the amount of vapor in the system. We say that the system is *at equilibrium*. The partial pressure of the vapor at equilibrium is called the *vapor pressure of the liquid*.
 
-```{figure} ../images/figures/786dfee791f1c0bb5f1f81c24ae54066.jpg
+```{figure} ../images/figures/786dfee791f1c0bb5f1f81c24ae54066.avif
 :label: fig:ch10:s03:f02
 :alt: "Equilibrium. At some point, the number of particles entering the vapor phase will be balanced by the number of particles returning to the liquid. This point is called equilibrium."
 :align: center
@@ -42,7 +42,7 @@ Understand that the liquid has not stopped evaporating. The reverse process—co
 
 The vapor pressure for a substance is dependent on the temperature of the substance; as the temperature increases, so does the vapor pressure. {ref}`Figure 10.7 "Plots of Vapor Pressure versus Temperature for Several Liquids" <fig:ch10:s03:f03>` is a plot of vapor pressure versus temperature for several liquids. Having defined vapor pressure, we can also redefine the *boiling point* of a liquid: the temperature at which the vapor pressure of a liquid equals the surrounding environmental pressure. The normal boiling point, then, is the temperature at which the vapor pressure is 760 torr, or exactly 1 atm. Thus boiling points vary with surrounding pressure, a fact that can have large implications on cooking foods at lower- or higher-than-normal elevations. Atmospheric pressure varies significantly with altitude. At the summit of Mount Everest the pressure is about 250 torr, so water boils near 70°C.
 
-```{figure} ../images/figures/6d3ad33c9ac18fe42b14713873328f50.jpg
+```{figure} ../images/figures/6d3ad33c9ac18fe42b14713873328f50.avif
 :label: fig:ch10:s03:f03
 :alt: "Plots of Vapor Pressure versus Temperature for Several Liquids. The vapor pressure of a liquid depends on the identity of the liquid and the temperature, as this plot shows."
 :align: center
@@ -67,7 +67,7 @@ See the accompanying figure. Five hundred torr is between 400 and 600, so we ext
 
 (fig:ch10:s03:f04)=
 
-![Using Figure 10.7 'Plots of Vapor Pressure versus Temperature for Several Liquids' to Answer Example 4. By reading the graph properly, you can estimate the boiling point of a liquid at different temperatures.](../images/figures/4ea5727b7a8df2036d3dfaefd839261f.jpg)
+![Using Figure 10.7 'Plots of Vapor Pressure versus Temperature for Several Liquids' to Answer Example 4. By reading the graph properly, you can estimate the boiling point of a liquid at different temperatures.](../images/figures/4ea5727b7a8df2036d3dfaefd839261f.avif)
 
 *Using Figure 10.7 "Plots of Vapor Pressure versus Temperature for Several Liquids" to Answer Example 4. By reading the graph properly, you can estimate the boiling point of a liquid at different temperatures.*
 ```
@@ -91,7 +91,7 @@ The vapor pressure curve for water is not exactly zero at the melting point—0�
 
 All liquids share some other properties as well. **Surface tension** (*An effect caused by an imbalance of forces on the atoms at the surface of a liquid.*) is an effect caused by an imbalance of forces on the atoms at the surface of a liquid, as shown in {ref}`Figure 10.9 "Surface Tension" <fig:ch10:s03:f05>`. The blue particle in the bulk of the liquid experiences intermolecular forces from all around, as illustrated by the arrows. However, the yellow particle on the surface does not experience any forces above it because there are no particles above it. This leads to an imbalance of forces that we call surface tension.
 
-```{figure} ../images/figures/c0aebd842489a117c57a4225efddc949.jpg
+```{figure} ../images/figures/c0aebd842489a117c57a4225efddc949.avif
 :label: fig:ch10:s03:f05
 :alt: "Surface Tension. Surface tension comes from the fact that particles at the surface of a liquid do not experience interactions from all directions, leading to an imbalance of forces on the surface."
 :align: center
@@ -102,7 +102,7 @@ Surface Tension. Surface tension comes from the fact that particles at the surfa
 
 Surface tension is responsible for several well-known behaviors of liquids, including water. Liquids with high surface tension tend to bead up when present in small amounts ({ref}`Figure 10.10 "Effects of Surface Tension" <fig:ch10:s03:f06>`). Surface tension causes liquids to form spheres in free fall or zero gravity (see {ref}`Figure 10.3 "Liquids and Gravity" <fig:ch10:s02:f01>`: the “floating” water isn’t in the shape of a sphere by accident; it is the result of surface tension). Surface tension is also responsible for the fact that small insects can “walk” on water. Because of surface tension, it takes energy to break the surface of a liquid, and if an object (such as an insect) is light enough, there is not enough force due to gravity for the object to break through the surface, so the object stays on top of the water ({ref}`Figure 10.11 "Walking on Water" <fig:ch10:s03:f07>`). Carefully done, this phenomenon can also be illustrated with a thin razor blade or a paper clip.
 
-```{figure} ../images/restored/fig-10-11.jpg
+```{figure} ../images/restored/fig-10-11.avif
 :label: fig:ch10:s03:f07
 :enumerator: 10.11
 :alt: A water strider on clear water, with dimples beneath its legs and shadows on the riverbed.
@@ -114,7 +114,7 @@ Surface tension is responsible for several well-known behaviors of liquids, incl
 Credits: [Water strider on Natisone river — Vid Pogacnik](https://commons.wikimedia.org/wiki/File:Water_strider_on_Natisone_river.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Images resized for the web.
 ```
 
-```{figure} ../images/restored/fig-10-10.jpg
+```{figure} ../images/restored/fig-10-10.avif
 :label: fig:ch10:s03:f06
 :enumerator: 10.10
 :alt: Rounded water droplets resting on green leaves.
@@ -128,7 +128,7 @@ Credits: [Water droplets leaf — Dhivya dhivi DJ](https://commons.wikimedia.org
 
 The fact that small droplets of water bead up on surfaces does not mean that water—or any other liquid—does not interact with other substances. Sometimes the attraction can be very strong. **Adhesion** (*The tendency of a substance to interact with other substances because of intermolecular forces.*) is the tendency of a substance to interact with other substances because of intermolecular forces, while **cohesion** (*The tendency of a substance to interact with itself.*) is the tendency of a substance to interact with itself. If cohesive forces within a liquid are stronger than adhesive forces between a liquid and another substance, then the liquid tends to keep to itself; it will bead up. However, if adhesive forces between a liquid and another substance are stronger than cohesive forces, then the liquid will spread out over the other substance, trying to maximize the interface between the other substance and the liquid. We say that the liquid *wets* the other substance.
 
-```{figure} ../images/restored/car-droplets.jpg
+```{figure} ../images/restored/car-droplets.avif
 :label: fig:ch10:car-droplets
 :enumerated: false
 :alt: Water droplets beading on the roof and windows of a black car.
@@ -144,7 +144,7 @@ Adhesion and cohesion are important for other phenomena as well. In particular, 
 
 On the other hand, some liquids have stronger cohesive forces than adhesive forces. In this case, in the presence of a capillary, the liquid is forced down from its surface; this is an example of a type of capillary action called *capillary depression*. In this case, the meniscus curves downward. Mercury has very strong cohesive forces; when a capillary is placed in a pool of mercury, the surface of the mercury liquid is depressed ({ref}`Figure 10.12 "Capillary Action" <fig:ch10:s03:f08>`).
 
-```{figure} ../images/figures/201e06382648a98b327b42d16a953704.jpg
+```{figure} ../images/figures/201e06382648a98b327b42d16a953704.avif
 :label: fig:ch10:s03:f08
 :alt: "Capillary Action. (a) Capillary rise is seen when adhesion is strong, such as with water in a thin glass tube. (b) Capillary depression is seen when cohesive forces are stronger than adhesive forces, such as with mercury and thin glass tubes."
 :align: center

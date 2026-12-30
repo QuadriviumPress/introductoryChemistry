@@ -98,7 +98,7 @@ $$
 
 Now that we have identified the enthalpy changes of the two component chemical equations, we can combine the Δ*H* values and add them:
 
-```{figure} ../images/figures/b7d2e2506233d48301c23d2f7f747c3b.jpg
+```{figure} ../images/figures/b7d2e2506233d48301c23d2f7f747c3b.avif
 :label: fig:fwk:ball:eq07:001
 :alt: "7.5 Hess’s Law"
 :align: center
@@ -147,7 +147,7 @@ We combine these three reactions, modified as stated:
 
 (fig:fwk:ball:eq07:002)=
 
-![7.5 Hess’s Law](../images/figures/9dfc1ec181716ebb238aafe6297ad2f3.jpg)
+![7.5 Hess’s Law](../images/figures/9dfc1ec181716ebb238aafe6297ad2f3.avif)
 
 *7.5 Hess’s Law*
 

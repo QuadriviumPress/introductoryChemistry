@@ -17,7 +17,7 @@ title: "9.4 Other Aspects of Covalent Bonds"
 
 Consider the H<sub>2</sub> molecule:
 
-![9.4 Other Aspects of Covalent Bonds](../images/figures/2ee12b4f444ad22c420d6606d216ec95.jpg)
+![9.4 Other Aspects of Covalent Bonds](../images/figures/2ee12b4f444ad22c420d6606d216ec95.avif)
 
 *9.4 Other Aspects of Covalent Bonds*
 
@@ -25,25 +25,25 @@ Because the nuclei of each H atom contain protons, the electrons in the bond are
 
 Now consider the HF molecule:
 
-![9.4 Other Aspects of Covalent Bonds](../images/figures/1bb97c02158612d7bfdc11e014c90226.jpg)
+![9.4 Other Aspects of Covalent Bonds](../images/figures/1bb97c02158612d7bfdc11e014c90226.avif)
 
 *9.4 Other Aspects of Covalent Bonds*
 
 There are two different atoms involved in the covalent bond. The H atom has one proton in its nucleus that is attracting the bonding pair of electrons. However, the F atom has nine protons in its nucleus, with nine times the attraction of the H atom. The F atom attracts the electrons so much more strongly that the electrons remain closer to the F atom than to the H atom; the electrons are no longer equally balanced between the two nuclei. Instead of representing the HF molecule as
 
-![9.4 Other Aspects of Covalent Bonds](../images/figures/41e702018637268667c02bb627b07b8d.jpg)
+![9.4 Other Aspects of Covalent Bonds](../images/figures/41e702018637268667c02bb627b07b8d.avif)
 
 *9.4 Other Aspects of Covalent Bonds*
 
 it may be more appropriate to draw the covalent bond as
 
-![9.4 Other Aspects of Covalent Bonds](../images/figures/10becee6b88bd66cc5e79934d46b3b3f.jpg)
+![9.4 Other Aspects of Covalent Bonds](../images/figures/10becee6b88bd66cc5e79934d46b3b3f.avif)
 
 *9.4 Other Aspects of Covalent Bonds*
 
 with the electrons in the bond being nearer to the F atom than the H atom. Because the electrons in the bond are nearer to the F atom, this side of the molecule takes on a partial negative charge, which is represented by δ− (δ is the lowercase Greek letter delta). The other side of the molecule, the H atom, adopts a partial positive charge, which is represented by δ+:
 
-![9.4 Other Aspects of Covalent Bonds](../images/figures/65e3cee0b9901162fbf170df99a88bc2.jpg)
+![9.4 Other Aspects of Covalent Bonds](../images/figures/65e3cee0b9901162fbf170df99a88bc2.avif)
 
 *9.4 Other Aspects of Covalent Bonds*
 
@@ -53,7 +53,7 @@ Technically, any covalent bond between two different elements is polar. However,
 
 Scientists have devised a scale called **electronegativity** (*A qualitative scale for judging how much atoms of any element attract electrons.*), a scale for judging how much atoms of any element attract electrons. Electronegativity is a unitless number; the higher the number, the more an atom attracts electrons. A common scale for electronegativity is shown in {ref}`Figure 9.2 "Electronegativities of the Elements" <fig:ch09:s04:f01>`.
 
-```{figure} ../images/figures/86495288d4baa241709baaed0454b93a.jpg
+```{figure} ../images/figures/86495288d4baa241709baaed0454b93a.avif
 :label: fig:ch09:s04:f01
 :alt: "Electronegativities of the Elements. Electronegativities are used to determine the polarity of covalent bonds."
 :align: center
@@ -157,7 +157,7 @@ $$
 
 we can draw Lewis electron dot diagrams for each substance to see what bonds are broken and what bonds are formed:
 
-```{figure} ../images/figures/72e9322c5bc19f9dfe4f29274b96e0c1.jpg
+```{figure} ../images/figures/72e9322c5bc19f9dfe4f29274b96e0c1.avif
 :label: fig:fwk:ball:eq09:001
 :alt: "9.4 Other Aspects of Covalent Bonds"
 :align: center
@@ -196,7 +196,7 @@ Estimate the energy change of this reaction.
 
 (fig:fwk:ball:eq09:002)=
 
-![9.4 Other Aspects of Covalent Bonds](../images/figures/cc38089c302da32d77bf03c33e67e605.jpg)
+![9.4 Other Aspects of Covalent Bonds](../images/figures/cc38089c302da32d77bf03c33e67e605.avif)
 
 *9.4 Other Aspects of Covalent Bonds*
 ```
@@ -231,7 +231,7 @@ Estimate the energy change of this reaction.
 
 (fig:fwk:ball:eq09:003)=
 
-![9.4 Other Aspects of Covalent Bonds](../images/figures/96d82ff0d391c2b080616e967c3634cc.jpg)
+![9.4 Other Aspects of Covalent Bonds](../images/figures/96d82ff0d391c2b080616e967c3634cc.avif)
 
 *9.4 Other Aspects of Covalent Bonds*
 ```

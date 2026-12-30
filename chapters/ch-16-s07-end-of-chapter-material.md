@@ -43,7 +43,7 @@ Draw the carbon backbone of all noncyclic alkanes with only four C atoms.
 :label: sol:ball-ch16-s07-qs01-qd01-qa03
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/5d1befbe614324f313367938738b4568.jpg)
+![16.7 End-of-Chapter Material](../images/figures/5d1befbe614324f313367938738b4568.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -68,7 +68,7 @@ Cyclic alkanes can also have substituent groups on the ring. Draw the carbon bac
 :label: sol:ball-ch16-s07-qs01-qd01-qa05
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/0cad68e691b2179602c8ec5df98f4983.jpg)
+![16.7 End-of-Chapter Material](../images/figures/0cad68e691b2179602c8ec5df98f4983.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -93,7 +93,7 @@ Draw and name all possible isomers of pentene.
 :label: sol:ball-ch16-s07-qs01-qd01-qa07
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/75b2a689399ccedf3df3940ab5b7b426.jpg)
+![16.7 End-of-Chapter Material](../images/figures/75b2a689399ccedf3df3940ab5b7b426.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -118,7 +118,7 @@ Polyunsaturated alkenes have more than one C–C double bond. Draw the carbon ba
 :label: sol:ball-ch16-s07-qs01-qd01-qa09
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/e679426a2b9633701c6eaa372ce48c9a.jpg)
+![16.7 End-of-Chapter Material](../images/figures/e679426a2b9633701c6eaa372ce48c9a.avif)
 
 *16.7 End-of-Chapter Material*
 
@@ -168,7 +168,7 @@ Molecules with multiple double bonds can also participate in addition reactions.
 :label: sol:ball-ch16-s07-qs01-qd01-qa13
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/42d4dbe873546fc3cb0e544446dc5051.jpg)
+![16.7 End-of-Chapter Material](../images/figures/42d4dbe873546fc3cb0e544446dc5051.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -216,7 +216,7 @@ In the gasoline industry, what is called *isooctane* is actually 2,2,4-trimethyl
 :label: sol:ball-ch16-s07-qs01-qd01-qa17
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/2be94bf52721e7b66bba1e3dad89f64d.jpg)
+![16.7 End-of-Chapter Material](../images/figures/2be94bf52721e7b66bba1e3dad89f64d.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -236,7 +236,7 @@ Isooctane (see Exercise 17) is an isomer of what straight-chain alkane?
 
 The actual name for the explosive TNT is 2,4,6-trinitrotoluene. If the structure of TNT is
 
-![16.7 End-of-Chapter Material](../images/figures/f4aec236649b5be8e7790a25b3c1253e.jpg)
+![16.7 End-of-Chapter Material](../images/figures/f4aec236649b5be8e7790a25b3c1253e.avif)
 
 *16.7 End-of-Chapter Material*
 
@@ -247,7 +247,7 @@ propose the structure of the parent compound toluene.
 :label: sol:ball-ch16-s07-qs01-qd01-qa19
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/983980f22db63633bdded830f8e52dfc.jpg)
+![16.7 End-of-Chapter Material](../images/figures/983980f22db63633bdded830f8e52dfc.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -272,7 +272,7 @@ Draw the structures of all possible straight-chain isomers of bromopentane.
 :label: sol:ball-ch16-s07-qs01-qd01-qa21
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/6c570a2463473ed7f3eb99a6dc0a2e75.jpg)
+![16.7 End-of-Chapter Material](../images/figures/6c570a2463473ed7f3eb99a6dc0a2e75.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -320,7 +320,7 @@ Draw the structure and name of the alcohol whose double elimination would yield 
 :label: sol:ball-ch16-s07-qs01-qd01-qa25
 :class: dropdown
 
-![The names are 1,2-dihydroxyethane and 1,1-dihydroxyethane, respectively.](../images/figures/725caedbdbec042d6ac248fcb9e3014d.jpg)
+![The names are 1,2-dihydroxyethane and 1,1-dihydroxyethane, respectively.](../images/figures/725caedbdbec042d6ac248fcb9e3014d.avif)
 
 *The names are 1,2-dihydroxyethane and 1,1-dihydroxyethane, respectively.*
 ```
@@ -345,7 +345,7 @@ Draw the smallest molecule that can have a separate aldehyde and carboxylic acid
 :label: sol:ball-ch16-s07-qs01-qd01-qa27
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/cc4a33d12aa80e805b32f1ef957c2201.jpg)
+![16.7 End-of-Chapter Material](../images/figures/cc4a33d12aa80e805b32f1ef957c2201.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -357,7 +357,7 @@ Draw the smallest molecule that can have a separate aldehyde and carboxylic acid
 
 Name the functional group(s) in urea, a molecule with the following structure:
 
-![16.7 End-of-Chapter Material](../images/figures/7c7f0a826633039b7bdb438393a84beb.jpg)
+![16.7 End-of-Chapter Material](../images/figures/7c7f0a826633039b7bdb438393a84beb.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -374,7 +374,7 @@ Ethyl acetate is a common ingredient in nail-polish remover because it is a good
 :label: sol:ball-ch16-s07-qs01-qd01-qa29
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/443c2647f4443ab7a9948057b6b7799b.jpg)
+![16.7 End-of-Chapter Material](../images/figures/443c2647f4443ab7a9948057b6b7799b.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -399,7 +399,7 @@ Draw the structure of diethyl ether, once used as an anesthetic.
 :label: sol:ball-ch16-s07-qs01-qd01-qa31
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/d204afb9b87efd858a78249a73eef873.jpg)
+![16.7 End-of-Chapter Material](../images/figures/d204afb9b87efd858a78249a73eef873.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -449,7 +449,7 @@ With four monomers, draw two possible structures of a copolymer composed of ethy
 
 (answers will vary)
 
-![16.7 End-of-Chapter Material](../images/figures/6f8407f21044ae81b7545c6a8b69456f.jpg)
+![16.7 End-of-Chapter Material](../images/figures/6f8407f21044ae81b7545c6a8b69456f.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -469,7 +469,7 @@ With four monomers, draw two possible structures of a copolymer composed of ethy
 
 Draw the silicone that can be made from this monomer:
 
-![16.7 End-of-Chapter Material](../images/figures/6ff3c54533fb66da1bb0255de27cdc6c.jpg)
+![16.7 End-of-Chapter Material](../images/figures/6ff3c54533fb66da1bb0255de27cdc6c.avif)
 
 *16.7 End-of-Chapter Material*
 ```
@@ -478,7 +478,7 @@ Draw the silicone that can be made from this monomer:
 :label: sol:ball-ch16-s07-qs01-qd01-qa37
 :class: dropdown
 
-![16.7 End-of-Chapter Material](../images/figures/5cf1372186bf5cf242d23fb18169ead3.jpg)
+![16.7 End-of-Chapter Material](../images/figures/5cf1372186bf5cf242d23fb18169ead3.avif)
 
 *16.7 End-of-Chapter Material*
 ```

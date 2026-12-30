@@ -31,7 +31,7 @@ $$
 
 {ref}`Figure 8.19 "Atomic Radii Trends on the Periodic Table" <fig:ch08:s05:f01>` shows spheres representing the atoms of the *s* and *p* blocks from the periodic table to scale, showing the two trends for the atomic radius.
 
-```{figure} ../images/figures/f07b1af3eb2bc0e5cffb096bdfa3c5dd.jpg
+```{figure} ../images/figures/f07b1af3eb2bc0e5cffb096bdfa3c5dd.avif
 :label: fig:ch08:s05:f01
 :alt: "Atomic Radii Trends on the Periodic Table. Although there are some reversals in the trend (e.g., see Po in the bottom row), atoms generally get smaller as you go across the periodic table and larger as you go down any one column. Numbers are the radii in pm."
 :align: center
@@ -94,7 +94,7 @@ $$
 
 {ref}`Figure 8.20 "Ionization Energy on the Periodic Table" <fig:ch08:s05:f02>` shows values of IE versus position on the periodic table. Again, the trend isn’t absolute, but the general trends going across and down the periodic table should be obvious.
 
-```{figure} ../images/figures/e1287901f5021ca67a87677efadabcf6.jpg
+```{figure} ../images/figures/e1287901f5021ca67a87677efadabcf6.avif
 :label: fig:ch08:s05:f02
 :alt: "Ionization Energy on the Periodic Table. Values are in kJ/mol."
 :align: center
@@ -183,7 +183,7 @@ $$
 
 There is not a definitive trend as you go down the periodic table; sometimes EA increases, sometimes it decreases. {ref}`Figure 8.21 "Electron Affinity on the Periodic Table" <fig:ch08:s05:f03>` shows EA values versus position on the periodic table for the *s*- and *p*-block elements. The trend isn’t absolute, especially considering the large positive EA values for the second column. However, the general trend going across the periodic table should be obvious.
 
-```{figure} ../images/figures/0e13db7b7ff94e446d5359489fbd9361.jpg
+```{figure} ../images/figures/0e13db7b7ff94e446d5359489fbd9361.avif
 :label: fig:ch08:s05:f03
 :alt: "Electron Affinity on the Periodic Table. Values are in kJ/mol."
 :align: center

@@ -146,7 +146,7 @@ $$
 
 For larger and larger atoms, the order of filling the shells and subshells seems to become even more complicated. There are some useful ways to remember the order, like that shown in {ref}`Figure 8.7 "Electron Shell Filling Order" <fig:ch08:s03:f01>`. If you follow the arrows in order, they pass through the subshells in the order that they are filled with electrons in larger atoms. Initially, the order is the same as the expected shell-subshell order, but for larger atoms, there is some shifting around of the principal quantum numbers. However, {ref}`Figure 8.7 "Electron Shell Filling Order" <fig:ch08:s03:f01>` gives a valid ordering of filling subshells with electrons for most atoms.
 
-```{figure} ../images/figures/2ce666a9158fed81b2c0b417aa3b8432.jpg
+```{figure} ../images/figures/2ce666a9158fed81b2c0b417aa3b8432.avif
 :label: fig:ch08:s03:f01
 :alt: "Electron Shell Filling Order. Starting with the top arrow, follow each arrow. The subshells you reach along each arrow give the ordering of filling of subshells in larger atoms. The *n* = 5 and higher shells have more subshells, but only those subshells that are needed to accommodate the electrons of the known elements are given."
 :align: center

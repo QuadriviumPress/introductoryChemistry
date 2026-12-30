@@ -19,7 +19,7 @@ A number indicates “how much,” but the unit indicates “of what.” The “
 
 Chemistry, like most sciences, uses the International System of Units, or SI for short. (The letters *SI* stand for the French “le Système International d’unités.”) SI specifies certain units for various types of quantities, based on seven **fundamental units** (*One of the seven basic units of SI used in science.*) for various quantities. We will use most of the fundamental units in chemistry. Initially, we will deal with three fundamental units. The meter (m) is the SI unit of length. It is a little longer than a yard (see {ref}`Figure 2.3 "The Meter" <fig:ch02:s02:f01>`). The SI unit of mass is the kilogram (kg), which is about 2.2 pounds (lb). The SI unit of time is the second (s).
 
-```{figure} ../images/figures/67d75b028a8e56c36f0622ce6b20547e.jpg
+```{figure} ../images/figures/67d75b028a8e56c36f0622ce6b20547e.avif
 :label: fig:ch02:s02:f01
 :alt: "The Meter. The SI standard unit of length, the meter, is a little longer than a yard."
 :align: center
@@ -56,7 +56,7 @@ In addition to the fundamental units, SI also allows for **derived units** (*A u
 
 Volume is defined as length times width times height, so it has units of meter × meter × meter or meter<sup>3</sup> (m<sup>3</sup>), sometimes spoken as “cubic meters.” The cubic meter is a rather large unit, however, so another unit is defined that is somewhat more manageable: the liter (L). A liter is 1/1,000th of a cubic meter and is a little more than 1 quart in volume (see {ref}`Figure 2.4 "The Liter" <fig:ch02:s02:f02>`). Prefixes can also be used with the liter unit, so we can speak of milliliters (1/1,000th of a liter; mL) and kiloliters (1,000 L; kL).
 
-```{figure} ../images/figures/6866a70a4b52e0fd95f9dd3e1f3426a2.jpg
+```{figure} ../images/figures/6866a70a4b52e0fd95f9dd3e1f3426a2.avif
 :label: fig:ch02:s02:f02
 :alt: "The Liter. The SI unit of volume, the liter, is slightly larger than 1 quart."
 :align: center
@@ -67,7 +67,7 @@ The Liter. The SI unit of volume, the liter, is slightly larger than 1 quart.
 
 Another definition of a liter is one-tenth of a meter cubed. Because one-tenth of a meter is 10 cm, then a liter is equal to 1,000 cm<sup>3</sup> ({ref}`Figure 2.5 "The Size of 1 Liter" <fig:ch02:s02:f03>`). Because 1 L equals 1,000 mL, we conclude that 1 mL equals 1 cm<sup>3</sup>; thus, these units are interchangeable.
 
-```{figure} ../images/figures/bc67b47d19b97832c407540ac8a35255.jpg
+```{figure} ../images/figures/bc67b47d19b97832c407540ac8a35255.avif
 :label: fig:ch02:s02:f03
 :alt: "The Size of 1 Liter. One liter equals 1,000 cm3, so 1 cm3 is the same as 1 mL."
 :align: center

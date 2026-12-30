@@ -142,7 +142,7 @@ $$
 
 We can write it in terms of the (reverse) formation reaction of NO<sub>2</sub> and the formation reaction of N<sub>2</sub>O<sub>4</sub>:
 
-```{figure} ../images/figures/8a0b798c104aff2c5de827cb54992b4a.jpg
+```{figure} ../images/figures/8a0b798c104aff2c5de827cb54992b4a.avif
 :label: fig:fwk:ball:eq07:003
 :alt: "7.6 Formation Reactions"
 :align: center

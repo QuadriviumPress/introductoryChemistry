@@ -18,7 +18,7 @@ Whether or not a given isotope is radioactive is a characteristic of that partic
 
 Consider the following example. Suppose we have 100.0 g of tritium (a radioactive isotope of hydrogen). It has a half-life of 12.3 y. After 12.3 y, half of the sample will have decayed from hydrogen-3 to helium-3 by emitting a beta particle, so that only 50.0 g of the original tritium remains. After another 12.3 y—making a total of 24.6 y—another half of the remaining tritium will have decayed, leaving 25.0 g of tritium. After another 12.3 y—now a total of 36.9 y—another half of the remaining tritium will have decayed, leaving 12.5 g. This sequence of events is illustrated in {ref}`Figure 15.1 "Radioactive Decay" <fig:ch15:s02:f01>`.
 
-```{figure} ../images/figures/b74c214add9ab54e095294c9b55c73fe.jpg
+```{figure} ../images/figures/b74c214add9ab54e095294c9b55c73fe.avif
 :label: fig:ch15:s02:f01
 :alt: "Radioactive Decay. During each successive half-life, half of the initial amount will radioactively decay."
 :align: center

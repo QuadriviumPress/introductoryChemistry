@@ -125,7 +125,7 @@ What is 98.6°F on the Kelvin scale?
 
 {ref}`Figure 2.9 "Fahrenheit, Celsius, and Kelvin Temperatures" <fig:ch02:s05:f01>` compares the three temperature scales. Note that science uses the Celsius and Kelvin scales almost exclusively; virtually no practicing chemist expresses laboratory-measured temperatures with the Fahrenheit scale. (The Fahrenheit scale remains common in everyday weather reports in the United States, while many countries use degrees Celsius.)
 
-```{figure} ../images/figures/c97725114932d2ab691995032a916885.jpg
+```{figure} ../images/figures/c97725114932d2ab691995032a916885.avif
 :label: fig:ch02:s05:f01
 :alt: "Fahrenheit, Celsius, and Kelvin Temperatures. A comparison of the three temperature scales."
 :align: center
@@ -279,7 +279,7 @@ At the other end is pressure cooking. A pressure cooker is a closed vessel that 
 Other countries use the Celsius scale for everyday purposes. Therefore, oven dials in their kitchens are marked in degrees Celsius. It can be confusing for US cooks to use ovens abroad—a 425°F oven in the United States is equivalent to a 220°C oven in other countries. These days, many oven thermometers are marked with both temperature scales.
 ```
 
-```{figure} ../images/restored/oven-thermometer.jpg
+```{figure} ../images/restored/oven-thermometer.avif
 :label: fig:ch02:oven-thermometer
 :enumerated: false
 :alt: An oven thermometer with Fahrenheit and Celsius scales.

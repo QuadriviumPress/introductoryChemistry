@@ -157,7 +157,7 @@ Thermite reactions are used for this purpose even today. For civilian purposes, 
 
 (fig:ch07:s04:f01)=
 
-![A small clay pot contains a thermite mixture. It is reacting at high temperature in the photo and will eventually produce molten metal to join the railroad tracks below it.](../images/figures/c3e366ad3cf23dc1de728bb0e30e1e04.jpg)
+![A small clay pot contains a thermite mixture. It is reacting at high temperature in the photo and will eventually produce molten metal to join the railroad tracks below it.](../images/figures/c3e366ad3cf23dc1de728bb0e30e1e04.avif)
 
 *A small clay pot contains a thermite mixture. It is reacting at high temperature in the photo and will eventually produce molten metal to join the railroad tracks below it.*
 

@@ -16,7 +16,7 @@ title: "14.4 Electrolysis"
 
 Up to this point, we have considered redox reactions for processes that are spontaneous. When set up as a voltaic cell or battery, such reactions can be used as a source of electricity. However, it is possible to go in the other direction. By forcing electricity into a cell, we can make a redox reaction occur that normally would not be spontaneous. Under these circumstances, the cell is called an **electrolytic cell** (*A cell into which electricity is forced to make a nonspontaneous reaction occur.*), and the process that occurs in the cell is called **electrolysis** (*The process of making a nonspontaneous redox reaction occur by forcing electricity into a cell.*) ({ref}`Figure 14.5 "Electrolysis" <fig:ch14:s04:f01>`).
 
-```{figure} ../images/figures/9679947ab90398b8826bea46aa85c1c6.jpg
+```{figure} ../images/figures/9679947ab90398b8826bea46aa85c1c6.avif
 :label: fig:ch14:s04:f01
 :alt: "Electrolysis. In an electrolytic cell, electricity is forced through the cell to induce a nonspontaneous redox reaction. Here, the redox reaction 2H2O → 2H2 + O2 is being caused by the introduction of electricity, which is supplied by the battery."
 :align: center
@@ -51,7 +51,7 @@ With the development of the Hall-Héroult process, the price of aluminum dropped
 
 Another application of electrolysis is **electroplating** (*The deposition of a thin layer of metal on an object for protective or decorative purposes.*), which is the deposition of a thin layer of metal on an object for protective or decorative purposes ({ref}`Figure 14.6 <fig:ch14:s04:f02>`). Essentially, a metal object is connected to the cathode of an electrolytic cell and immersed in a solution of a particular metal cation. When the electrolytic cell is operated, a thin coating of the metal cation is reduced to the elemental metal on the surface of the object; the thickness of the coating can be as little as a few micrometers (10<sup>−6</sup> m). Jewelry, eating utensils, electrical contacts, and car parts like bumpers are common items that are electroplated. Gold, silver, nickel, copper, and chromium are common metals used in electroplating.
 
-```{figure} ../images/figures/8d0b7b02810a8e18deb3f81b723eca8d.jpg
+```{figure} ../images/figures/8d0b7b02810a8e18deb3f81b723eca8d.avif
 :label: fig:ch14:s04:f02
 :alt: "14.4 Electrolysis"
 :align: center

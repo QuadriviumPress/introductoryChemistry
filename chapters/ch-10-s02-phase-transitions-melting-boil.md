@@ -70,7 +70,7 @@ During melting, energy goes exclusively to changing the phase of a substance; it
 
 What happens when a solid becomes a liquid? In a solid, individual particles are stuck in place because the intermolecular forces cannot be overcome by the energy of the particles. When more energy is supplied (e.g., by raising the temperature), there comes a point at which the particles have enough energy to move around but not enough energy to separate. This is the liquid phase: particles are still in contact but are able to move around each other. This explains why liquids can assume the shape of their containers: the particles move around and, under the influence of gravity, fill the lowest volume possible (unless the liquid is in a zero-gravity environment—see {ref}`Figure 10.3 "Liquids and Gravity" <fig:ch10:s02:f01>`).
 
-```{figure} ../images/restored/fig-10-3.jpg
+```{figure} ../images/restored/fig-10-3.avif
 :label: fig:ch10:s02:f01
 :enumerator: 10.3
 :alt: An astronaut’s fingers next to a floating sphere of water inside the International Space Station.
@@ -138,7 +138,7 @@ As with melting, the energy in boiling goes exclusively to changing the phase of
 
 What happens when a liquid becomes a gas? We have already established that a liquid is composed of particles in contact with each other. When a liquid becomes a gas, the particles separate from each other, with each particle going its own way in space. This is how gases tend to fill their containers. Indeed, in the gas phase most of the volume is empty space; only about 1/1,000th of the volume is actually taken up by matter ({ref}`Figure 10.4 "Liquids and Gases" <fig:ch10:s02:f02>`). It is this property of gases that explains why they can be compressed, a fact that is considered in {ref}`Chapter 6 "Gases" <ch:ch06>`.
 
-```{figure} ../images/figures/072f4a9f130bbf646a1b0e79b2ec5c41.jpg
+```{figure} ../images/figures/072f4a9f130bbf646a1b0e79b2ec5c41.avif
 :label: fig:ch10:s02:f02
 :alt: "Liquids and Gases. In (a), the particles are a liquid; the particles are in contact but are also able to move around each other. In (b), the particles are a gas, and most of the volume is actually empty space. The particles are not to scale; in reality, the dots representing the particles would be about 1/100th the size as depicted."
 :align: center

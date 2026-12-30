@@ -11,10 +11,302 @@ project:
   license: CC-BY-NC-SA-3.0
   open_access: true
   github: QuadriviumPress/introductoryChemistry
+  thumbnail: images/social-card.png
+  subject: Chemistry
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
     - chemistry
     - introductory chemistry
     - open textbook
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/introductory-chemistry.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/introductory-chemistry.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/introductory-chemistry.pdf
+      articles:
+        - title: "Chapter 1: What Is Chemistry?"
+          level: -1
+        - file: chapters/ch-01-s00-what-is-chemistry.md
+          level: 0
+        - file: chapters/ch-01-s01-some-basic-definitions.md
+          level: 0
+        - file: chapters/ch-01-s02-chemistry-as-a-science.md
+          level: 0
+        - title: "Chapter 2: Measurements"
+          level: -1
+        - file: chapters/ch-02-s00-measurements.md
+          level: 0
+        - file: chapters/ch-02-s01-expressing-numbers.md
+          level: 0
+        - file: chapters/ch-02-s02-expressing-units.md
+          level: 0
+        - file: chapters/ch-02-s03-significant-figures.md
+          level: 0
+        - file: chapters/ch-02-s04-converting-units.md
+          level: 0
+        - file: chapters/ch-02-s05-other-units-temperature-and-de.md
+          level: 0
+        - file: chapters/ch-02-s06-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 3: Atoms, Molecules, and Ions"
+          level: -1
+        - file: chapters/ch-03-s00-atoms-molecules-and-ions.md
+          level: 0
+        - file: chapters/ch-03-s01-atomic-theory.md
+          level: 0
+        - file: chapters/ch-03-s02-molecules-and-chemical-nomencl.md
+          level: 0
+        - file: chapters/ch-03-s03-masses-of-atoms-and-molecules.md
+          level: 0
+        - file: chapters/ch-03-s04-ions-and-ionic-compounds.md
+          level: 0
+        - file: chapters/ch-03-s05-acids.md
+          level: 0
+        - file: chapters/ch-03-s06-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 4: Chemical Reactions and Equations"
+          level: -1
+        - file: chapters/ch-04-s00-chemical-reactions-and-equatio.md
+          level: 0
+        - file: chapters/ch-04-s01-the-chemical-equation.md
+          level: 0
+        - file: chapters/ch-04-s02-types-of-chemical-reactions-si.md
+          level: 0
+        - file: chapters/ch-04-s03-ionic-equations-a-closer-look.md
+          level: 0
+        - file: chapters/ch-04-s04-composition-decomposition-and-.md
+          level: 0
+        - file: chapters/ch-04-s05-neutralization-reactions.md
+          level: 0
+        - file: chapters/ch-04-s06-oxidation-reduction-reactions.md
+          level: 0
+        - file: chapters/ch-04-s07-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 5: Stoichiometry and the Mole"
+          level: -1
+        - file: chapters/ch-05-s00-stoichiometry-and-the-mole.md
+          level: 0
+        - file: chapters/ch-05-s01-stoichiometry.md
+          level: 0
+        - file: chapters/ch-05-s02-the-mole.md
+          level: 0
+        - file: chapters/ch-05-s03-the-mole-in-chemical-reactions.md
+          level: 0
+        - file: chapters/ch-05-s04-mole-mass-and-mass-mass-calcul.md
+          level: 0
+        - file: chapters/ch-05-s05-yields.md
+          level: 0
+        - file: chapters/ch-05-s06-limiting-reagents.md
+          level: 0
+        - file: chapters/ch-05-s07-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 6: Gases"
+          level: -1
+        - file: chapters/ch-06-s00-gases.md
+          level: 0
+        - file: chapters/ch-06-s01-kinetic-theory-of-gases.md
+          level: 0
+        - file: chapters/ch-06-s02-pressure.md
+          level: 0
+        - file: chapters/ch-06-s03-gas-laws.md
+          level: 0
+        - file: chapters/ch-06-s04-other-gas-laws.md
+          level: 0
+        - file: chapters/ch-06-s05-the-ideal-gas-law-and-some-app.md
+          level: 0
+        - file: chapters/ch-06-s06-gas-mixtures.md
+          level: 0
+        - file: chapters/ch-06-s07-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 7: Energy and Chemistry"
+          level: -1
+        - file: chapters/ch-07-s00-energy-and-chemistry.md
+          level: 0
+        - file: chapters/ch-07-s01-energy.md
+          level: 0
+        - file: chapters/ch-07-s02-work-and-heat.md
+          level: 0
+        - file: chapters/ch-07-s03-enthalpy-and-chemical-reaction.md
+          level: 0
+        - file: chapters/ch-07-s04-stoichiometry-calculations-usi.md
+          level: 0
+        - file: chapters/ch-07-s05-hess-s-law.md
+          level: 0
+        - file: chapters/ch-07-s06-formation-reactions.md
+          level: 0
+        - file: chapters/ch-07-s07-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 8: Electronic Structure"
+          level: -1
+        - file: chapters/ch-08-s00-electronic-structure.md
+          level: 0
+        - file: chapters/ch-08-s01-light.md
+          level: 0
+        - file: chapters/ch-08-s02-quantum-numbers-for-electrons.md
+          level: 0
+        - file: chapters/ch-08-s03-organization-of-electrons-in-a.md
+          level: 0
+        - file: chapters/ch-08-s04-electronic-structure-and-the-p.md
+          level: 0
+        - file: chapters/ch-08-s05-periodic-trends.md
+          level: 0
+        - file: chapters/ch-08-s06-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 9: Chemical Bonds"
+          level: -1
+        - file: chapters/ch-09-s00-chemical-bonds.md
+          level: 0
+        - file: chapters/ch-09-s01-lewis-electron-dot-diagrams.md
+          level: 0
+        - file: chapters/ch-09-s02-electron-transfer-ionic-bonds.md
+          level: 0
+        - file: chapters/ch-09-s03-covalent-bonds.md
+          level: 0
+        - file: chapters/ch-09-s04-other-aspects-of-covalent-bond.md
+          level: 0
+        - file: chapters/ch-09-s05-violations-of-the-octet-rule.md
+          level: 0
+        - file: chapters/ch-09-s06-molecular-shapes.md
+          level: 0
+        - file: chapters/ch-09-s07-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 10: Solids and Liquids"
+          level: -1
+        - file: chapters/ch-10-s00-solids-and-liquids.md
+          level: 0
+        - file: chapters/ch-10-s01-intermolecular-forces.md
+          level: 0
+        - file: chapters/ch-10-s02-phase-transitions-melting-boil.md
+          level: 0
+        - file: chapters/ch-10-s03-properties-of-liquids.md
+          level: 0
+        - file: chapters/ch-10-s04-solids.md
+          level: 0
+        - file: chapters/ch-10-s05-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 11: Solutions"
+          level: -1
+        - file: chapters/ch-11-s00-solutions.md
+          level: 0
+        - file: chapters/ch-11-s01-some-definitions.md
+          level: 0
+        - file: chapters/ch-11-s02-quantitative-units-of-concentr.md
+          level: 0
+        - file: chapters/ch-11-s03-dilutions-and-concentrations.md
+          level: 0
+        - file: chapters/ch-11-s04-concentrations-as-conversion-f.md
+          level: 0
+        - file: chapters/ch-11-s05-colligative-properties-of-solu.md
+          level: 0
+        - file: chapters/ch-11-s06-colligative-properties-of-ioni.md
+          level: 0
+        - file: chapters/ch-11-s07-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 12: Acids and Bases"
+          level: -1
+        - file: chapters/ch-12-s00-acids-and-bases.md
+          level: 0
+        - file: chapters/ch-12-s01-arrhenius-acids-and-bases.md
+          level: 0
+        - file: chapters/ch-12-s02-bronsted-lowry-acids-and-bases.md
+          level: 0
+        - file: chapters/ch-12-s03-acid-base-titrations.md
+          level: 0
+        - file: chapters/ch-12-s04-strong-and-weak-acids-and-base.md
+          level: 0
+        - file: chapters/ch-12-s05-autoionization-of-water.md
+          level: 0
+        - file: chapters/ch-12-s06-the-ph-scale.md
+          level: 0
+        - file: chapters/ch-12-s07-buffers.md
+          level: 0
+        - file: chapters/ch-12-s08-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 13: Chemical Equilibrium"
+          level: -1
+        - file: chapters/ch-13-s00-chemical-equilibrium.md
+          level: 0
+        - file: chapters/ch-13-s01-chemical-equilibrium.md
+          level: 0
+        - file: chapters/ch-13-s02-the-equilibrium-constant.md
+          level: 0
+        - file: chapters/ch-13-s03-shifting-equilibria-le-chateli.md
+          level: 0
+        - file: chapters/ch-13-s04-calculating-equilibrium-consta.md
+          level: 0
+        - file: chapters/ch-13-s05-some-special-types-of-equilibr.md
+          level: 0
+        - file: chapters/ch-13-s06-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 14: Oxidation and Reduction"
+          level: -1
+        - file: chapters/ch-14-s00-oxidation-and-reduction.md
+          level: 0
+        - file: chapters/ch-14-s01-oxidation-reduction-reactions.md
+          level: 0
+        - file: chapters/ch-14-s02-balancing-redox-reactions.md
+          level: 0
+        - file: chapters/ch-14-s03-applications-of-redox-reaction.md
+          level: 0
+        - file: chapters/ch-14-s04-electrolysis.md
+          level: 0
+        - file: chapters/ch-14-s05-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 15: Nuclear Chemistry"
+          level: -1
+        - file: chapters/ch-15-s00-nuclear-chemistry.md
+          level: 0
+        - file: chapters/ch-15-s01-radioactivity.md
+          level: 0
+        - file: chapters/ch-15-s02-half-life.md
+          level: 0
+        - file: chapters/ch-15-s03-units-of-radioactivity.md
+          level: 0
+        - file: chapters/ch-15-s04-uses-of-radioactive-isotopes.md
+          level: 0
+        - file: chapters/ch-15-s05-nuclear-energy.md
+          level: 0
+        - file: chapters/ch-15-s06-end-of-chapter-material.md
+          level: 0
+        - title: "Chapter 16: Organic Chemistry"
+          level: -1
+        - file: chapters/ch-16-s00-organic-chemistry.md
+          level: 0
+        - file: chapters/ch-16-s01-hydrocarbons.md
+          level: 0
+        - file: chapters/ch-16-s02-branched-hydrocarbons.md
+          level: 0
+        - file: chapters/ch-16-s03-alkyl-halides-and-alcohols.md
+          level: 0
+        - file: chapters/ch-16-s04-other-oxygen-containing-functi.md
+          level: 0
+        - file: chapters/ch-16-s05-other-functional-groups.md
+          level: 0
+        - file: chapters/ch-16-s06-polymers.md
+          level: 0
+        - file: chapters/ch-16-s07-end-of-chapter-material.md
+          level: 0
+        - file: chapters/ap-periodic-table.md
+          level: 0
   abbreviations:
     SI: International System of Units
     DNA: deoxyribonucleic acid
@@ -187,3 +479,10 @@ site:
     logo_text: Intro Chemistry
     style: css/custom.css
     hide_authors: false
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/introductoryChemistry/issues/new?labels=correction

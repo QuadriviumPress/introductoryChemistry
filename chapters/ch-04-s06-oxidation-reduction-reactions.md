@@ -100,7 +100,7 @@ Consider the reactants. Because both reactants are the elemental forms of their 
 
 (fig:fwk:ball:eq04:001)=
 
-![4.6 Oxidation-Reduction Reactions](../images/figures/84a74b593111b0d78d7d42d793b6f55e.jpg)
+![4.6 Oxidation-Reduction Reactions](../images/figures/84a74b593111b0d78d7d42d793b6f55e.avif)
 
 *4.6 Oxidation-Reduction Reactions*
 
@@ -108,7 +108,7 @@ We note that the sodium is increasing its oxidation number from 0 to +1, so it i
 
 (fig:fwk:ball:eq04:002)=
 
-![4.6 Oxidation-Reduction Reactions](../images/figures/cf1273241904d001d639f3a0d34230a9.jpg)
+![4.6 Oxidation-Reduction Reactions](../images/figures/cf1273241904d001d639f3a0d34230a9.avif)
 
 *4.6 Oxidation-Reduction Reactions*
 
@@ -134,7 +134,7 @@ C is being oxidized from 0 to +4; O is being reduced from 0 to −2.
 
 In this introduction to oxidation-reduction reactions, we are using straightforward examples. However, oxidation reactions can become quite complex; the following equation represents a redox reaction:
 
-```{figure} ../images/figures/81f2e1f047c59a2a88c58426a2ed3784.jpg
+```{figure} ../images/figures/81f2e1f047c59a2a88c58426a2ed3784.avif
 :label: fig:fwk:ball:eq04:003
 :alt: "4.6 Oxidation-Reduction Reactions"
 :align: center
@@ -179,7 +179,7 @@ Many foods and beverages contain acids. Acids impart a sour note to the taste of
 
 (fig:ch04:s06:f01)=
 
-![This cola can clearly shows that an acid (phosphoric acid) is an ingredient.](../images/figures/6809bf3ed709254f253d3ef9cbb567d7.jpg)
+![This cola can clearly shows that an acid (phosphoric acid) is an ingredient.](../images/figures/6809bf3ed709254f253d3ef9cbb567d7.avif)
 
 *This cola can clearly shows that an acid (phosphoric acid) is an ingredient.*
 ```

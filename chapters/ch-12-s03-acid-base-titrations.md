@@ -19,7 +19,7 @@ The reaction of an acid with a base to make a salt and water is a common reactio
 
 In a titration, one reagent has a known concentration or amount, while the other reagent has an unknown concentration or amount. Typically, the known reagent (the **titrant** (*The reagent of known concentration.*)) is added to the unknown quantity and is dissolved in solution. The unknown amount of substance (the **analyte** (*The reagent of unknown concentration.*)) may or may not be dissolved in solution (but usually is). The titrant is added to the analyte using a precisely calibrated volumetric delivery tube called a burette (also spelled buret; see {ref}`Figure 12.1 "Equipment for Titrations" <fig:ch12:s03:f01>`). The burette has markings to determine how much volume of solution has been added to the analyte. When the reaction is complete, it is said to be at the **equivalence point** (*The point of the reaction when all the analyte has been reacted with the titrant.*); the number of moles of titrant can be calculated from the concentration and the volume, and the balanced chemical equation can be used to determine the number of moles (and then concentration or mass) of the unknown reactant.
 
-```{figure} ../images/figures/d87d24c5f10162019d7a20e34154a48e.jpg
+```{figure} ../images/figures/d87d24c5f10162019d7a20e34154a48e.avif
 :label: fig:ch12:s03:f01
 :alt: "Equipment for Titrations. A burette is a type of liquid dispensing system that can accurately indicate the volume of liquid dispensed."
 :align: center

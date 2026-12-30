@@ -21,7 +21,7 @@ Oxygen is also a product of photosynthesis. Most forms of animal life (including
 The net reaction for photosynthesis is misleadingly simple. A series of reactions, called light-dependent reactions, start by the absorption of light by pigments (not just chlorophyll, as commonly misunderstood) in plant cells. This is followed by a series of light-independent reactions, so named not because they happen in the dark but because they do not directly involve light; however, they involve the products of reactions stimulated by light, so they ultimately depend on light. The whole series of reactions involves many chemicals, enzymes, breaking and making chemical bonds, the transfer of electrons and H<sup>+</sup> ions, and other chemical processes. The elucidation of the actual steps of photosynthesis—a process still unduplicated artificially—is a major achievement of modern chemistry.
 ```
 
-```{figure} ../images/restored/wheat-field.jpg
+```{figure} ../images/restored/wheat-field.avif
 :label: fig:ch16:wheat-field
 :enumerated: false
 :alt: A field of green wheat growing beneath a cloudy sky.

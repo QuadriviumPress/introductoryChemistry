@@ -193,7 +193,7 @@ $$
 
 It is not uncommon to see this unit used on commercial products ({ref}`Figure 11.1 "Concentration in Commercial Applications" <fig:ch11:s02:f01>`).
 
-```{figure} ../images/restored/fig-11-1.jpg
+```{figure} ../images/restored/fig-11-1.avif
 :label: fig:ch11:s02:f01
 :enumerator: 11.1
 :alt: A brown hydrogen peroxide bottle labeled solution 3%.

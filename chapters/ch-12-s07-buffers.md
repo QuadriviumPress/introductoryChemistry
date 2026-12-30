@@ -34,7 +34,7 @@ $$
 
 Rather than changing the pH dramatically and making the solution acidic, the added H<sup>+</sup> ions react to make molecules of a weak acid. {ref}`Figure 12.2 "The Actions of Buffers" <fig:ch12:s07:f01>` illustrates both actions of a buffer.
 
-```{figure} ../images/figures/b4906b38ce48617dd31b42a4c0ba440c.jpg
+```{figure} ../images/figures/b4906b38ce48617dd31b42a4c0ba440c.avif
 :label: fig:ch12:s07:f01
 :alt: "The Actions of Buffers. Buffers can react with both strong acids (top) and strong bases (side) to minimize large changes in pH."
 :align: center
@@ -113,7 +113,7 @@ The structure of aspirin is shown in the accompanying figure. The acid part is c
 
 (fig:ch12:s07:f02)=
 
-![The Molecular Structure of Aspirin. The circled atoms are the acid part of the molecule.](../images/figures/b6345594a226df11e0cb84f4acecde7c.jpg)
+![The Molecular Structure of Aspirin. The circled atoms are the acid part of the molecule.](../images/figures/b6345594a226df11e0cb84f4acecde7c.avif)
 
 *The Molecular Structure of Aspirin. The circled atoms are the acid part of the molecule.*
 

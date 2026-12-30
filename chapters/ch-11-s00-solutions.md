@@ -36,7 +36,7 @@ Most ions are more abundant in seawater than they are in blood, with some notabl
 Gold is present in seawater—but only a tiny amount. A current estimate of the amount of gold is about 1 part per every 1 × 10<sup>13</sup> parts of seawater, which makes the extraction of gold from seawater unfeasible. However, it does mean that there are about 1.4 × 10<sup>11</sup> g of gold in the world’s oceans!
 ```
 
-```{figure} ../images/restored/ocean.jpg
+```{figure} ../images/restored/ocean.avif
 :label: fig:ch11:seawater
 :enumerated: false
 :alt: Ocean waves breaking on a beach near San Francisco.

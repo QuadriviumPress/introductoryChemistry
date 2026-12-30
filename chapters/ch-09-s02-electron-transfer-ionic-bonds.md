@@ -21,25 +21,25 @@ It is not impossible to violate the octet rule. Consider sodium: in its elementa
 
 Now consider an Na atom in the presence of a Cl atom. The two atoms have these Lewis electron dot diagrams and electron configurations:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/48a0f8a09f15815ec08bfebc5cd9fb95.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/48a0f8a09f15815ec08bfebc5cd9fb95.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
 For the Na atom to obtain an octet, it must lose an electron; for the Cl atom to gain an octet, it must gain an electron. An electron transfers from the Na atom to the Cl atom:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/959024f33dd0e065b5def725d323c763.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/959024f33dd0e065b5def725d323c763.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
 resulting in two ions—the Na<sup>+</sup> ion and the Cl<sup>−</sup> ion:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/07c4d4252146cecdeb0508ef679b993a.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/07c4d4252146cecdeb0508ef679b993a.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
 Both species now have complete octets, and the electron shells are energetically stable. From basic physics, we know that opposite charges attract. This is what happens to the Na<sup>+</sup> and Cl<sup>−</sup> ions:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/8042db9df1a151ecf621a642d1d66c55.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/8042db9df1a151ecf621a642d1d66c55.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
@@ -47,13 +47,13 @@ where we have written the final formula (the formula for sodium chloride) as per
 
 In electron transfer, the number of electrons lost must equal the number of electrons gained. We saw this in the formation of NaCl. A similar process occurs between Mg atoms and O atoms, except in this case two electrons are transferred:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/e6d8794799ce3792113a9f4de4a682f6.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/e6d8794799ce3792113a9f4de4a682f6.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
 The two ions each have octets as their valence shell, and the two oppositely charged particles attract, making an ionic bond:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/c41ba9c91782e7093d07af79b4971214.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/c41ba9c91782e7093d07af79b4971214.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
@@ -61,13 +61,13 @@ Remember, in the final formula for the ionic compound, we do not write the charg
 
 What about when an Na atom interacts with an O atom? The O atom needs two electrons to complete its valence octet, but the Na atom supplies only one electron:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/bd79cf13e45a4e2af5f1f2ddbfe7c09f.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/bd79cf13e45a4e2af5f1f2ddbfe7c09f.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
 The O atom still does not have an octet of electrons. What we need is a second Na atom to donate a second electron to the O atom:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/adfbf03706a63dce97dca01856fd6e60.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/adfbf03706a63dce97dca01856fd6e60.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
@@ -87,7 +87,7 @@ With arrows, illustrate the transfer of electrons to form calcium chloride from 
 
 A Ca atom has two valence electrons, while a Cl atom has seven electrons. A Cl atom needs only one more to complete its octet, while Ca atoms have two electrons to lose. Thus we need two Cl atoms to accept the two electrons from one Ca atom. The transfer process looks as follows:
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/691ec09941f2cae3a9e8bf95252641bc.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/691ec09941f2cae3a9e8bf95252641bc.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 
@@ -106,7 +106,7 @@ With arrows, illustrate the transfer of electrons to form potassium sulfide from
 :label: sol:ball-ch09-s02-n02-ty2
 :class: dropdown
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/e93e2b232d3f7f6c0917be036305272b.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/e93e2b232d3f7f6c0917be036305272b.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 ```
@@ -135,7 +135,7 @@ Salt is necessary for life. Na<sup>+</sup> ions are one of the main ions in the 
 
 Excess sodium intake raises blood pressure and increases the risk of cardiovascular disease. The World Health Organization recommends reducing sodium intake and gives an adult population guideline of less than 2,000 mg of sodium per day, equivalent to less than 5 g of salt.[^fwk-ball-fn09001] This distinction matters: sodium and sodium chloride have different masses. Low blood sodium, called *hyponatremia*, is a disorder of sodium and water balance with several possible causes, including some illnesses, medications, and excessive water intake. It cannot be explained simply by how much salt someone eats. See [MedlinePlus: sodium blood test](https://medlineplus.gov/lab-tests/sodium-blood-test/).
 
-```{figure} ../images/restored/sodium.jpg
+```{figure} ../images/restored/sodium.avif
 :label: fig:ch09:s02:f01
 :enumerator: 9.1
 :alt: Pieces of sodium metal stored under protective liquid in a sealed container.
@@ -144,9 +144,9 @@ Excess sodium intake raises blood pressure and increases the risk of cardiovascu
 
 **Sodium + Chlorine = Sodium Chloride.** (a) Sodium metal stored under a protective liquid. (b) Chlorine gas in a sealed vessel. (c) A sodium chloride crystal. The properties of the ionic compound differ greatly from those of its constituent elements.
 
-![Yellow-green chlorine gas in a sealed glass vessel.](../images/restored/chlorine.jpg)
+![Yellow-green chlorine gas in a sealed glass vessel.](../images/restored/chlorine.avif)
 
-![A magnified sodium chloride crystal with angular surface features.](../images/restored/fig-3-5.jpg)
+![A magnified sodium chloride crystal with angular surface features.](../images/restored/fig-3-5.avif)
 
 Credits: [Sodium — Greenhorn1](https://commons.wikimedia.org/wiki/File:Sodium.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Chlorine-sample — Ben Mills (Benjah-bmm27)](https://commons.wikimedia.org/wiki/File:Chlorine-sample.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Table Salt (NaCl) Crystal — JJ Harrison ( https://www.jjharrison.com.au/ )](https://commons.wikimedia.org/wiki/File:Table_Salt_(NaCl)_Crystal.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Images resized for the web.
 ```
@@ -246,7 +246,7 @@ With arrows, illustrate the transfer of electrons to form potassium chloride fro
 :label: sol:ball-ch09-s02-qs01-qd01-qa07
 :class: dropdown
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/a95eae3eeb1ce28efc326d994f6e24bf.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/a95eae3eeb1ce28efc326d994f6e24bf.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 ```
@@ -271,7 +271,7 @@ With arrows, illustrate the transfer of electrons to form scandium fluoride from
 :label: sol:ball-ch09-s02-qs01-qd01-qa09
 :class: dropdown
 
-![9.2 Electron Transfer: Ionic Bonds](../images/figures/d55643d3c011bdd321b03030380c9d1a.jpg)
+![9.2 Electron Transfer: Ionic Bonds](../images/figures/d55643d3c011bdd321b03030380c9d1a.avif)
 
 *9.2 Electron Transfer: Ionic Bonds*
 ```

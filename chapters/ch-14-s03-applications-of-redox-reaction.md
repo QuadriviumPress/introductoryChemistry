@@ -25,7 +25,7 @@ If you were to mix zinc metal and copper ions in a container, this reaction woul
 
 Suppose, however, we set up this reaction in a way depicted in {ref}`Figure 14.1 "A Redox Reaction in Which the Two Half Reactions Are Physically Separated" <fig:ch14:s03:f01>`. Zinc and zinc ions are on one side of the system, while copper and copper ions are on the other side of the system. The two parts are connected with a wire.
 
-```{figure} ../images/figures/0f90af47ee6326fc3965267f4502e25a.jpg
+```{figure} ../images/figures/0f90af47ee6326fc3965267f4502e25a.avif
 :label: fig:ch14:s03:f01
 :alt: "A Redox Reaction in Which the Two Half Reactions Are Physically Separated. One application of redox reactions requires that they be physically separated."
 :align: center
@@ -181,7 +181,7 @@ $$
 
 A dry cell has a voltage of about 1.56 V. While common and useful, dry cells have relatively short lifetimes and contain acidic components. They also cannot be recharged, so they are one-use only. Batteries that can be used only once are called **primary batteries** (*A battery that cannot be recharged.*).
 
-```{figure} ../images/figures/95c32065c787dc1d744e5603d3c89e4d.jpg
+```{figure} ../images/figures/95c32065c787dc1d744e5603d3c89e4d.avif
 :label: fig:ch14:s03:f02
 :alt: "Dry Cells. The Leclanché dry cell is a common type of battery."
 :align: center
@@ -200,7 +200,7 @@ Alkaline batteries have the advantage of being longer lasting and holding their 
 
 A common type of battery, especially with the increased popularity of personal electronic devices, is the button battery ({ref}`Figure 14.3 "Button Batteries" <fig:ch14:s03:f03>`). A button battery is a small battery that can power small electronic devices; the batteries can be as small as 5 mm across. Two popular redox reactions used for button batteries are the alkaline dry-cell reaction and a silver oxide-based reaction:
 
-```{figure} ../images/restored/fig-14-3.jpg
+```{figure} ../images/restored/fig-14-3.avif
 :label: fig:ch14:s03:f03
 :enumerator: 14.3
 :alt: Several round button-cell batteries of different diameters.
@@ -226,7 +226,7 @@ The actual redox reaction depends on the composition of the cathode and is varia
 
 An important secondary battery is the lead storage battery, shown in {ref}`Figure 14.4 "Lead Storage Batteries" <fig:ch14:s03:f04>`. The lead storage battery is based on this redox reaction:
 
-```{figure} ../images/restored/fig-14-4.jpg
+```{figure} ../images/restored/fig-14-4.avif
 :label: fig:ch14:s03:f04
 :enumerator: 14.4
 :alt: A labeled cutaway of an automotive lead-acid battery showing plates, separators, and connections.
@@ -248,7 +248,7 @@ The redox reaction produces about 2 V, but it is typical to tie several individu
 
 A *fuel cell* is a type of battery in which reactants flow continuously into a specialized reaction chamber, and products flow out continuously while electrons are extracted from the reaction. Because all reactions in a fuel cell consist of a fuel and an oxidizer undergoing a redox reaction, an introduction of fuel cells is at home in a discussion of redox chemistry.
 
-![This fuel cell uses H2 as the fuel and O2 as the oxidizer.](../images/figures/3c27582d0a945abef820d6486ff476db.jpg)
+![This fuel cell uses H2 as the fuel and O2 as the oxidizer.](../images/figures/3c27582d0a945abef820d6486ff476db.avif)
 
 *This fuel cell uses H<sub>2</sub> as the fuel and O<sub>2</sub> as the oxidizer.*
 
@@ -262,7 +262,7 @@ Hydrogen-based fuel cells were and are used to provide electricity for manned sp
 
 Several current barriers to fuel cell use in electric cars include capacity, cost, and overall energy efficiency. The 2008 Honda FCX, the first production model of a vehicle powered with a fuel cell, can hold 4.1 kg (just under 9 lb) of highly pressured H<sub>2</sub> gas and has a range of 450 km (280 mi). It costs about \$120,000–\$140,000 to build, making the vehicle beyond the ability of most people to own. Finally, it always requires more energy to produce elemental hydrogen as a fuel than can be extracted from hydrogen as a fuel. As such, hydrogen is described as an energy carrier (like electricity) rather than an energy source (like oil and gas). This distinction points out a fundamental argument against fuel cells as a “better” power source.
 
-![The 2008 Honda FCX was the first production car to use a fuel cell as a power source. Nonetheless, the car is in very limited service because of its need for relatively large quantities of elemental hydrogen as fuel.](../images/figures/b545146bd5ed18b21d769f893eabe915.jpg)
+![The 2008 Honda FCX was the first production car to use a fuel cell as a power source. Nonetheless, the car is in very limited service because of its need for relatively large quantities of elemental hydrogen as fuel.](../images/figures/b545146bd5ed18b21d769f893eabe915.avif)
 
 *The 2008 Honda FCX was the first production car to use a fuel cell as a power source. Nonetheless, the car is in very limited service because of its need for relatively large quantities of elemental hydrogen as fuel.*
 
@@ -296,7 +296,7 @@ $\text{Zn + 2Ag}^{+}\text{ }\rightarrow{}\text{ Zn}^{2+}\text{ + 2Ag}$
 :label: sol:ball-ch14-s03-qs01-qd01-qa01
 :class: dropdown
 
-![14.3 Applications of Redox Reactions: Voltaic Cells](../images/figures/d632b16763c59e271c4ac1ddef64e528.jpg)
+![14.3 Applications of Redox Reactions: Voltaic Cells](../images/figures/d632b16763c59e271c4ac1ddef64e528.avif)
 
 *14.3 Applications of Redox Reactions: Voltaic Cells*
 ```

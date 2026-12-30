@@ -21,7 +21,7 @@ Also, the bonds are moderately strong. There are stronger interactions known, bu
 There are other substances that have similar bonding arrangements as diamond does. Silicon dioxide and boron nitride have some similarities, but neither of them comes close to the ultimate hardness of diamond.
 ```
 
-```{figure} ../images/restored/diamond.jpg
+```{figure} ../images/restored/diamond.avif
 :label: fig:ch09:diamond
 :enumerated: false
 :alt: Several transparent, faceted diamonds.

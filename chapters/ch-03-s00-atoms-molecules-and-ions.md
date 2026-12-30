@@ -16,7 +16,7 @@ The angstrom unit is named after Anders Jonas Ångström, a nineteenth-century S
 
 (fig:ch03:f01)=
 
-![Anders Jonas Ångström, a Swedish physicist, studied the light coming from the sun. His contributions to science were sufficient to have a tiny unit of length named after him, the angstrom, which is one ten-billionth of a meter.](../images/figures/b77dcc9be691fbabc58e1a8b37db44cb.jpg)
+![Anders Jonas Ångström, a Swedish physicist, studied the light coming from the sun. His contributions to science were sufficient to have a tiny unit of length named after him, the angstrom, which is one ten-billionth of a meter.](../images/figures/b77dcc9be691fbabc58e1a8b37db44cb.avif)
 
 *Anders Jonas Ångström, a Swedish physicist, studied the light coming from the sun. His contributions to science were sufficient to have a tiny unit of length named after him, the angstrom, which is one ten-billionth of a meter.*
 ```

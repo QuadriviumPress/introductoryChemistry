@@ -446,7 +446,7 @@ What are [Mg<sup>2+</sup>] and [OH<sup>−</sup>] in a saturated solution of Mg(
 
 People who drink wine from bottles (as opposed to boxes) will occasionally notice some insoluble materials in the wine, either crusting the bottle, stuck to the cork, or suspended in the liquid wine itself. The accompanying figure shows a cork encrusted with colored crystals. What are these crystals?
 
-![The red crystals on the top of the wine cork are from insoluble compounds that are not soluble in the wine.](../images/figures/8757231b711c8174aa8380833286d22c.jpg)
+![The red crystals on the top of the wine cork are from insoluble compounds that are not soluble in the wine.](../images/figures/8757231b711c8174aa8380833286d22c.avif)
 
 *The red crystals on the top of the wine cork are from insoluble compounds that are not soluble in the wine.*
 

@@ -73,7 +73,7 @@ What does it mean if the Δ*H* of a process is positive? It means that the syste
 
 An opposite situation exists for an exothermic process, as shown in part (b) in {ref}`Figure 7.3 "Reaction Energy" <fig:ch07:s03:f01>`. If the enthalpy change of a reaction is negative, the system is losing energy, so the products have less energy than the reactants, and the products are lower on the vertical energy scale than the reactants are. Exothermic, then, implies that the system *loses*, or gives off, energy.
 
-```{figure} ../images/figures/607be9e5d31c6e1ed07ee11758948935.jpg
+```{figure} ../images/figures/607be9e5d31c6e1ed07ee11758948935.avif
 :label: fig:ch07:s03:f01
 :alt: "Reaction Energy. (a) In an endothermic reaction, the energy of the system increases (i.e., moves higher on the vertical scale of energy). (b) In an exothermic reaction, the energy of the system decreases (i.e., moves lower on the vertical scale of energy)."
 :align: center
@@ -130,7 +130,7 @@ $$
 
 We premeasure the mass of the chemicals in a system. Then we let the chemical reaction occur and measure the change in temperature (Δ*T*) of the system. If we know the specific heat of the materials in the system (typically, we do), we can calculate *q*. That value of *q* is numerically equal to the Δ*H* of the process, which we can scale up to a molar scale. The container in which the system resides is typically insulated, so any energy change goes into changing the temperature of the system, rather than being leaked from the system. The container is referred to as a **calorimeter** (*A container used to measure the heat of a chemical reaction.*), and the process of measuring changes in enthalpy is called **calorimetry** (*The process of measuring enthalpy changes for chemical reactions.*).
 
-```{figure} ../images/figures/e89704a09c2c08d4053d9fa493253f31.jpg
+```{figure} ../images/figures/e89704a09c2c08d4053d9fa493253f31.avif
 :label: fig:ch07:s03:f02
 :alt: "Calorimeters. A simple calorimeter can be constructed from some nested foam coffee cups, a cover, a thermometer, and a stirrer."
 :align: center
@@ -382,7 +382,7 @@ Draw an energy level diagram for the chemical reaction in Exercise 8. (See {ref}
 :label: sol:ball-ch07-s03-qs01-qd01-qa11
 :class: dropdown
 
-![7.3 Enthalpy and Chemical Reactions](../images/figures/24a579b3adc94daf38046e1799d5217a.jpg)
+![7.3 Enthalpy and Chemical Reactions](../images/figures/24a579b3adc94daf38046e1799d5217a.avif)
 
 *7.3 Enthalpy and Chemical Reactions*
 ```

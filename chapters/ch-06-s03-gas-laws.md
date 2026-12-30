@@ -37,7 +37,7 @@ $$
 
 This equation is an example of a gas law. A **gas law** (*A simple mathematical formula that allows one to model, or predict, the behavior of a gas.*) is a simple mathematical formula that allows you to model, or predict, the behavior of a gas. This particular gas law is called **Boyle’s law** (*A gas law that relates pressure and volume at constant temperature and amount.*), after the English scientist Robert Boyle, who first announced it in 1662. {ref}`Figure 6.2 "Boyle’s Law" <fig:ch06:s03:f01>` shows two representations of how Boyle’s law works.
 
-```{figure} ../images/figures/72ab7ad8a1fdc1f4fdadd93d52db9294.jpg
+```{figure} ../images/figures/72ab7ad8a1fdc1f4fdadd93d52db9294.avif
 :label: fig:ch06:s03:f01
 :alt: "Boyle’s Law. A piston having a certain pressure and volume (left piston) will have half the volume when its pressure is twice as much (right piston). One can also plot *P* versus *V* for a given amount of gas at a certain temperature; such a plot will look like the graph on the right."
 :align: center
@@ -189,7 +189,7 @@ where K represents the temperature in kelvins, and °C represents the temperatur
 
 {ref}`Figure 6.3 "Charles’s Law" <fig:ch06:s03:f02>` shows two representations of how Charles’s law works.
 
-```{figure} ../images/figures/47356453c6e8c28b4aef25ea63139f7b.jpg
+```{figure} ../images/figures/47356453c6e8c28b4aef25ea63139f7b.avif
 :label: fig:ch06:s03:f02
 :alt: "Charles’s Law. A piston having a certain volume and temperature (left piston) will have twice the volume when its temperature is twice as much (right piston). One can also plot *V* versus *T* for a given amount of gas at a certain pressure; such a plot will look like the graph on the right."
 :align: center

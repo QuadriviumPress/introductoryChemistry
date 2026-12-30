@@ -231,7 +231,7 @@ Convert 0.203 m/min to meters/second.
 0.00338 m/s or 3.38 × 10<sup>−3</sup> m/s
 ```
 
-```{figure} ../images/restored/snail.jpg
+```{figure} ../images/restored/snail.avif
 :label: fig:ch02:s04:f01
 :enumerator: 2.8
 :alt: A garden snail with a brown spiral shell on the ground.
@@ -355,7 +355,7 @@ On July 23, 1983, an Air Canada Boeing 767 jet had to glide to an emergency land
 
 (fig:ch02:s04:f02)=
 
-![The Gimli Glider is the Boeing 767 that ran out of fuel and glided to safety at Gimli Airport. The aircraft ran out of fuel because of confusion over the units used to express the amount of fuel.](../images/figures/0f7101ae04a77cfd8e935edff18e3e21.jpg)
+![The Gimli Glider is the Boeing 767 that ran out of fuel and glided to safety at Gimli Airport. The aircraft ran out of fuel because of confusion over the units used to express the amount of fuel.](../images/figures/0f7101ae04a77cfd8e935edff18e3e21.avif)
 
 *The Gimli Glider is the Boeing 767 that ran out of fuel and glided to safety at Gimli Airport. The aircraft ran out of fuel because of confusion over the units used to express the amount of fuel.*
 

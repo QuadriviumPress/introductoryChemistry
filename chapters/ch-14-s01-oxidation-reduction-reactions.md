@@ -106,7 +106,7 @@ Sodium is increasing its oxidation number from 0 to +1, so it is being oxidized;
 
 (fig:fwk:ball:eq14:001)=
 
-![14.1 Oxidation-Reduction Reactions](../images/figures/d3a0149d8a260aa389936e170b6303e6.jpg)
+![14.1 Oxidation-Reduction Reactions](../images/figures/d3a0149d8a260aa389936e170b6303e6.avif)
 
 *14.1 Oxidation-Reduction Reactions*
 
@@ -142,7 +142,7 @@ To demonstrate that this is a redox reaction, the oxidation numbers of the speci
 
 Iron is an essential mineral in our diet; iron-containing compounds like the heme protein in hemoglobin could not function without it. Most biological iron has the form of the Fe<sup>2+</sup> ion; iron with other oxidation numbers is almost inconsequential in human biology (although the body does contain an enzyme to reduce Fe<sup>3+</sup> to Fe<sup>2+</sup>, so Fe<sup>3+</sup> must have some biological significance, albeit minor). To ensure that we ingest enough iron, many foods are enriched with iron. Although Fe<sup>2+</sup> compounds are the most logical substances to use, some foods—bread and breakfast cereals are the most well-known examples—use “reduced iron” as an ingredient. Reduced iron is simply iron metal; iron is added as a fine metallic powder. The metallic iron is oxidized to Fe<sup>2+</sup> in the digestive system and then absorbed by the body, but the question remains: Why are we ingesting metallic iron? Why not just use Fe<sup>2+</sup> salts as an additive?
 
-![Many prepared foods list reduced iron in their ingredients list.](../images/figures/cbc2cdaac549d922f899bb86f746cfdf.jpg)
+![Many prepared foods list reduced iron in their ingredients list.](../images/figures/cbc2cdaac549d922f899bb86f746cfdf.avif)
 
 *Many prepared foods list reduced iron in their ingredients list.*
 

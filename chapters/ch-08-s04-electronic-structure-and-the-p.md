@@ -16,7 +16,7 @@ title: "8.4 Electronic Structure and the Periodic Table"
 
 In {ref}`Chapter 3 "Atoms, Molecules, and Ions" <ch:ch03>`, we introduced the periodic table as a tool for organizing the known chemical elements. A periodic table is shown in {ref}`Figure 8.8 "The Periodic Table" <fig:ch08:s04:f01>`. The elements are listed by atomic number (the number of protons in the nucleus), and elements with similar chemical properties are grouped together in columns.
 
-```{figure} ../images/figures/fe644dce114e2a628ae27755aec9b182.jpg
+```{figure} ../images/figures/fe644dce114e2a628ae27755aec9b182.avif
 :label: fig:ch08:s04:f01
 :alt: "The Periodic Table"
 :align: center
@@ -29,7 +29,7 @@ Why does the periodic table have the structure it does? The answer is rather sim
 
 Let us start with H and He. Their electron configurations are 1*s*<sup>1</sup> and 1*s*<sup>2</sup>, respectively; with He, the *n* = 1 shell is filled. These two elements make up the first row of the periodic table (see {ref}`Figure 8.9 "The 1" <fig:ch08:s04:f02>`).
 
-```{figure} ../images/figures/ce8434dfc519dd7f2c534e101766a297.jpg
+```{figure} ../images/figures/ce8434dfc519dd7f2c534e101766a297.avif
 :label: fig:ch08:s04:f02
 :alt: "The 1 s Subshell. H and He represent the filling of the 1*s* subshell."
 :align: center
@@ -40,7 +40,7 @@ The 1 s Subshell. H and He represent the filling of the 1*s* subshell.
 
 The next two electrons, for Li and Be, would go into the 2*s* subshell. {ref}`Figure 8.10 "The 2" <fig:ch08:s04:f03>` shows that these two elements are adjacent on the periodic table.
 
-```{figure} ../images/figures/d15a61b103de2933bf92d07374e023a5.jpg
+```{figure} ../images/figures/d15a61b103de2933bf92d07374e023a5.avif
 :label: fig:ch08:s04:f03
 :alt: "The 2 s Subshell. In Li and Be, the 2*s* subshell is being filled."
 :align: center
@@ -51,7 +51,7 @@ The 2 s Subshell. In Li and Be, the 2*s* subshell is being filled.
 
 For the next six elements, the 2*p* subshell is being occupied with electrons. On the right side of the periodic table, these six elements (B through Ne) are grouped together ({ref}`Figure 8.11 "The 2" <fig:ch08:s04:f04>`).
 
-```{figure} ../images/figures/c63f9945a6560928f4e2c9c54304d847.jpg
+```{figure} ../images/figures/c63f9945a6560928f4e2c9c54304d847.avif
 :label: fig:ch08:s04:f04
 :alt: "The 2 p Subshell. For B through Ne, the 2*p* subshell is being occupied."
 :align: center
@@ -62,7 +62,7 @@ The 2 p Subshell. For B through Ne, the 2*p* subshell is being occupied.
 
 The next subshell to be filled is the 3*s* subshell. The elements when this subshell is being filled, Na and Mg, are back on the left side of the periodic table ({ref}`Figure 8.12 "The 3" <fig:ch08:s04:f05>`).
 
-```{figure} ../images/figures/14c6f86101f2d7722d58ffeb289a990f.jpg
+```{figure} ../images/figures/14c6f86101f2d7722d58ffeb289a990f.avif
 :label: fig:ch08:s04:f05
 :alt: "The 3 s Subshell. Now the 3*s* subshell is being occupied."
 :align: center
@@ -73,7 +73,7 @@ The 3 s Subshell. Now the 3*s* subshell is being occupied.
 
 Next, the 3*p* subshell is filled with the next six elements ({ref}`Figure 8.13 "The 3" <fig:ch08:s04:f06>`).
 
-```{figure} ../images/figures/5ff2b8f39b1a06f25d1d7e3dddd9a0e4.jpg
+```{figure} ../images/figures/5ff2b8f39b1a06f25d1d7e3dddd9a0e4.avif
 :label: fig:ch08:s04:f06
 :alt: "The 3 p Subshell. Next, the 3*p* subshell is filled with electrons."
 :align: center
@@ -84,7 +84,7 @@ The 3 p Subshell. Next, the 3*p* subshell is filled with electrons.
 
 Instead of filling the 3*d* subshell next, electrons go into the 4*s* subshell ({ref}`Figure 8.14 "The 4" <fig:ch08:s04:f07>`).
 
-```{figure} ../images/figures/b808b6e6b835217c538d79d1ee54b695.jpg
+```{figure} ../images/figures/b808b6e6b835217c538d79d1ee54b695.avif
 :label: fig:ch08:s04:f07
 :alt: "The 4 s Subshell. The 4*s* subshell is filled before the 3*d* subshell. This is reflected in the structure of the periodic table."
 :align: center
@@ -95,7 +95,7 @@ The 4 s Subshell. The 4*s* subshell is filled before the 3*d* subshell. This is 
 
 After the 4*s* subshell is filled, the 3*d* subshell is filled with up to 10 electrons. This explains the section of 10 elements in the middle of the periodic table ({ref}`Figure 8.15 "The 3" <fig:ch08:s04:f08>`).
 
-```{figure} ../images/figures/aa1722932956e2a3dc6f88e60781fd44.jpg
+```{figure} ../images/figures/aa1722932956e2a3dc6f88e60781fd44.avif
 :label: fig:ch08:s04:f08
 :alt: "The 3 d Subshell. The 3*d* subshell is filled in the middle section of the periodic table."
 :align: center
@@ -108,7 +108,7 @@ And so forth. As we go across the rows of the periodic table, the overall shape 
 
 The first two columns on the left side of the periodic table are where the *s* subshells are being occupied. Because of this, the first two rows of the periodic table are labeled the ***s* block** (*The columns of the periodic table in which $s$ subshells are being occupied.*). Similarly, the ***p* block** (*The columns of the periodic table in which $p$ subshells are being occupied.*) are the right-most six columns of the periodic table, the ***d* block** (*The columns of the periodic table in which $d$ subshells are being occupied.*) is the middle 10 columns of the periodic table, while the ***f* block** (*The columns of the periodic table in which $f$ subshells are being occupied.*) is the 14-column section that is normally depicted as detached from the main body of the periodic table. It could be part of the main body, but then the periodic table would be rather long and cumbersome. {ref}`Figure 8.16 "Blocks on the Periodic Table" <fig:ch08:s04:f09>` shows the blocks of the periodic table.
 
-```{figure} ../images/figures/3664f2b618a8b888a7447825efdcb6b1.jpg
+```{figure} ../images/figures/3664f2b618a8b888a7447825efdcb6b1.avif
 :label: fig:ch08:s04:f09
 :alt: "Blocks on the Periodic Table. The periodic table is separated into blocks depending on which subshell is being filled for the atoms that belong in that section."
 :align: center
@@ -133,7 +133,7 @@ The same concept applies to the other columns of the periodic table. Elements in
 
 Similarity of valence shell electron configuration implies that we can determine the electron configuration of an atom solely by its position on the periodic table. Consider Se, as shown in {ref}`Figure 8.17 "Selenium on the Periodic Table" <fig:ch08:s04:f10>`. It is in the fourth column of the *p* block. This means that its electron configuration should end in a *p*<sup>4</sup> electron configuration. Indeed, the electron configuration of Se is [Ar]4*s*<sup>2</sup>3*d*<sup>10</sup>4*p*<sup>4</sup>, as expected.
 
-```{figure} ../images/figures/2567947a447a15600d37fb0df5ba51d8.jpg
+```{figure} ../images/figures/2567947a447a15600d37fb0df5ba51d8.avif
 :label: fig:ch08:s04:f10
 :alt: "Selenium on the Periodic Table"
 :align: center
@@ -181,7 +181,7 @@ From the element’s position on the periodic table, predict the valence shell e
 
 (fig:ch08:s04:f11)=
 
-![Various Elements on the Periodic Table](../images/figures/cabcd24df9fe5d31439ee8f83cf28c89.jpg)
+![Various Elements on the Periodic Table](../images/figures/cabcd24df9fe5d31439ee8f83cf28c89.avif)
 
 *Various Elements on the Periodic Table*
 ```
@@ -208,7 +208,7 @@ These dyes are large molecules that strongly absorb certain wavelengths of visib
 
 (fig:ch08:s04:f12)=
 
-![Artificial food colorings are found in a variety of food products, such as processed foods, candies, and egg dyes. Even pet foods have artificial food coloring in them, although it’s likely that the animal doesn’t care!](../images/figures/4dc87de3a69d3cef7b935d9d3baa044b.jpg)
+![Artificial food colorings are found in a variety of food products, such as processed foods, candies, and egg dyes. Even pet foods have artificial food coloring in them, although it’s likely that the animal doesn’t care!](../images/figures/4dc87de3a69d3cef7b935d9d3baa044b.avif)
 
 *Artificial food colorings are found in a variety of food products, such as processed foods, candies, and egg dyes. Even pet foods have artificial food coloring in them, although it’s likely that the animal doesn’t care!*
 ```

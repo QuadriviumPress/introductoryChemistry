@@ -266,7 +266,7 @@ $\text{C}_{6}\text{H}_{12}\text{O}_{6}\text{(aq) }\rightarrow{}\text{ 2C}_{2}\te
 When this process occurs in a closed container, the CO<sub>2</sub> produced dissolves in the liquid, only to be released from solution when the container is opened. Most fine sparkling wines and champagnes are turned into carbonated beverages this way. Less-expensive sparkling wines are made like sodas and beer, with exposure to high pressures of CO<sub>2</sub> gas.
 ```
 
-```{figure} ../images/restored/soda-fountain.jpg
+```{figure} ../images/restored/soda-fountain.avif
 :label: fig:ch06:carbon-dioxide-release
 :enumerated: false
 :alt: Foam spraying upward from a bottle of Diet Coke after Mentos are added.

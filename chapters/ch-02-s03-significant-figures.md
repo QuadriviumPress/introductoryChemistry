@@ -25,7 +25,7 @@ and so on for many more digits. Although this answer is correct, it is somewhat 
 
 Consider using a ruler to measure the width of an object, as shown in {ref}`Figure 2.6 "Expressing Width" <fig:ch02:s03:f01>`. The object is definitely more than 1 cm long, so we know that the first digit in our measurement is 1. We see by counting the tick marks on the ruler that the object is at least three ticks after the 1. If each tick represents 0.1 cm, then we know the object is at least 1.3 cm wide. But our ruler does not have any more ticks between the 0.3 and the 0.4 marks, so we can’t know exactly how much the next decimal place is. But with a practiced eye we can estimate it. Let us estimate it as about six-tenths of the way between the third and fourth tick marks, which estimates our hundredths place as 6, so we identify a measurement of 1.36 cm for the width of the object.
 
-```{figure} ../images/figures/eb7d58a9777dbb124396d7c8bcb75793.jpg
+```{figure} ../images/figures/eb7d58a9777dbb124396d7c8bcb75793.avif
 :label: fig:ch02:s03:f01
 :alt: "Expressing Width. What is the proper way to express the width of this object?"
 :align: center
@@ -47,12 +47,12 @@ Use each diagram to report a measurement to the proper number of significant fig
 
 1. (fig:ch02:s03:f02)=
 
-   ![2.3 Significant Figures](../images/figures/151d73b2e1318e4386f1be7579009b82.jpg)
+   ![2.3 Significant Figures](../images/figures/151d73b2e1318e4386f1be7579009b82.avif)
 
    *2.3 Significant Figures*
 2. (fig:ch02:s03:f03)=
 
-   ![2.3 Significant Figures](../images/figures/798cdb8470615426a8cfa54bc66d8092.jpg)
+   ![2.3 Significant Figures](../images/figures/798cdb8470615426a8cfa54bc66d8092.avif)
 
    *2.3 Significant Figures*
 ```
@@ -74,7 +74,7 @@ What would be the reported width of this rectangle?
 
 (fig:ch02:s03:f04)=
 
-![2.3 Significant Figures](../images/figures/876c28e2e2ee883eaa4a2171d85af837.jpg)
+![2.3 Significant Figures](../images/figures/876c28e2e2ee883eaa4a2171d85af837.avif)
 
 *2.3 Significant Figures*
 ```
@@ -97,7 +97,7 @@ The following conventions dictate which numbers in a reported measurement are si
 
 So, by these rules, the population figure of the United States has only three significant figures: the 3, the 6, and the zero between them. The remaining six zeros simply put the 306 in the millions position. (See {ref}`Figure 2.7 "Significant Figures" <fig:ch02:s03:f05>` for another example.)
 
-```{figure} ../images/restored/fig-2-7.jpg
+```{figure} ../images/restored/fig-2-7.avif
 :label: fig:ch02:s03:f05
 :enumerator: 2.7
 :alt: A digital automobile odometer reading 173386.2 miles.
@@ -153,7 +153,7 @@ Give the number of significant figures in each measurement.
 
 How are significant figures handled in calculations? It depends on what type of calculation is being performed. If the calculation is an addition or a subtraction, the rule is as follows: limit the reported answer to the rightmost column in which all numbers have significant figures in common. For example, if you were to add 1.2 and 4.71, we note that the first number stops its significant figures in the tenths column, while the second number stops its significant figures in the hundredths column. We therefore limit our answer to the tenths column.
 
-```{figure} ../images/figures/529440a4e2f4b43906813b22eda127f6.jpg
+```{figure} ../images/figures/529440a4e2f4b43906813b22eda127f6.avif
 :label: fig:fwk:ball:eq02:001
 :alt: "2.3 Significant Figures"
 :align: center
@@ -166,7 +166,7 @@ We drop the last digit—the 1—because it is not significant to the final answ
 
 The dropping of positions in sums and differences brings up the topic of rounding. Although there are several conventions, in this text we will adopt the following rule: the final answer should be rounded up if the first dropped digit is 5 or greater and rounded down if the first dropped digit is less than 5.
 
-```{figure} ../images/figures/ab6a79e359c62e701d09064f4ef21621.jpg
+```{figure} ../images/figures/ab6a79e359c62e701d09064f4ef21621.avif
 :label: fig:fwk:ball:eq02:002
 :alt: "2.3 Significant Figures"
 :align: center
@@ -280,12 +280,12 @@ Express each measurement to the correct number of significant figures.
 
 a. (fig:ch02:s03:qs01:f1)=
 
-   ![2.3 Significant Figures](../images/figures/f85b7d0b1d3f3563a5b973ef04349df3.jpg)
+   ![2.3 Significant Figures](../images/figures/f85b7d0b1d3f3563a5b973ef04349df3.avif)
 
    *2.3 Significant Figures*
 b. (fig:ch02:s03:qs01:f2)=
 
-   ![2.3 Significant Figures](../images/figures/ce52d85e441b7cc5bc8c68096a904f46.jpg)
+   ![2.3 Significant Figures](../images/figures/ce52d85e441b7cc5bc8c68096a904f46.avif)
 
    *2.3 Significant Figures*
 ```
@@ -307,12 +307,12 @@ Express each measurement to the correct number of significant figures.
 
 a. (fig:ch02:s03:qs01:f3)=
 
-   ![2.3 Significant Figures](../images/figures/06979677f6f13c11ea559e495ebcbf85.jpg)
+   ![2.3 Significant Figures](../images/figures/06979677f6f13c11ea559e495ebcbf85.avif)
 
    *2.3 Significant Figures*
 b. (fig:ch02:s03:qs01:f4)=
 
-   ![2.3 Significant Figures](../images/figures/36169b3148f387439c917454f0a846b1.jpg)
+   ![2.3 Significant Figures](../images/figures/36169b3148f387439c917454f0a846b1.avif)
 
    *2.3 Significant Figures*
 ```

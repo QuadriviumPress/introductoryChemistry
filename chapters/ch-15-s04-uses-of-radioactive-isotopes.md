@@ -27,7 +27,7 @@ Radioactive isotopes are useful for establishing the ages of various objects. Th
 
 One isotope, carbon-14, is particularly useful in determining the age of once-living artifacts. A tiny amount of carbon-14 is produced naturally in the upper reaches of the atmosphere, and living things incorporate some of it into their tissues, building up to a constant, albeit very low, level. Once a living thing dies, it no longer acquires carbon-14; as time passes the carbon-14 that was in the tissues decays. (The half-life of carbon-14 is 5,730 y.) If a once-living artifact is discovered and analyzed many years after its death and the remaining carbon-14 is compared to the known constant level, an approximate age of the artifact can be determined. Using such methods, scientists determined that the age of the Shroud of Turin ({ref}`Figure 15.3 "Shroud of Turin" <fig:ch15:s04:s01:f01>`; purported by some to be the burial cloth of Jesus Christ and composed of flax fibers, a type of plant) is about 600–700 y, not 2,000 y as claimed by some. Scientists were also able to use radiocarbon dating to show that the age of a mummified body found in the ice of the Alps was 5,300 y.
 
-```{figure} ../images/figures/3ff2ce6f48a6daf926b31bb062b7db53.jpg
+```{figure} ../images/figures/3ff2ce6f48a6daf926b31bb062b7db53.avif
 :label: fig:ch15:s04:s01:f01
 :alt: "Shroud of Turin. In 1989, several groups of scientists used carbon-14 dating to demonstrate that the Shroud of Turin was only 600–700 y. Many people still cling to a different notion, despite the scientific evidence."
 :align: center
@@ -48,7 +48,7 @@ The radiation emitted by some radioactive substances can be used to kill microor
 
 Radioactive isotopes have numerous medical applications—diagnosing and treating illness and diseases. One example of a diagnostic application is using radioactive iodine-131 to test for thyroid activity ({ref}`Figure 15.4 "Medical Diagnostics" <fig:ch15:s04:s03:f01>`). The thyroid gland in the neck is one of the few places in the body with a significant concentration of iodine. To evaluate thyroid activity, a measured dose of <sup>131</sup>I is administered to a patient, and the next day a scanner is used to measure the amount of radioactivity in the thyroid gland. The amount of radioactive iodine that collects there is directly related to the activity of the thyroid, allowing trained physicians to diagnose both hyperthyroidism and hypothyroidism. Iodine-131 has a half-life of only 8 d, so the potential for damage due to exposure is minimal. Technetium-99 can also be used to test thyroid function. Bones, the heart, the brain, the liver, the lungs, and many other organs can be imaged in similar ways by using the appropriate radioactive isotope.
 
-```{figure} ../images/figures/ff3cfa54fe37a7472170f1cc7868691e.jpg
+```{figure} ../images/figures/ff3cfa54fe37a7472170f1cc7868691e.avif
 :label: fig:ch15:s04:s03:f01
 :alt: "Medical Diagnostics. Radioactive iodine can be used to image the thyroid gland for diagnostic purposes."
 :align: center
@@ -81,7 +81,7 @@ In addition to the direct application of radioactive isotopes to diseased tissue
 
 Wine lovers put some stock in *vintages*, or the years in which the wine grapes were grown before they were turned into wine. Wine can differ in quality depending on the vintage. Some wine lovers willingly pay much more for a bottle of wine with a certain vintage. But how does one verify that a bottle of wine was in fact part of a certain vintage? Is the label a fake? Is that stash of wine found in the basement of a French chateau really from the 1940s, or was it made decades later?
 
-![This wine label from a bottle of wine claims a vintage of 1991. Is the wine really from this vintage, or is it a fake? Radioactivity can help determine the answer.](../images/figures/67dc5a55857a29d502ca8afd5865befb.jpg)
+![This wine label from a bottle of wine claims a vintage of 1991. Is the wine really from this vintage, or is it a fake? Radioactivity can help determine the answer.](../images/figures/67dc5a55857a29d502ca8afd5865befb.avif)
 
 *This wine label from a bottle of wine claims a vintage of 1991. Is the wine really from this vintage, or is it a fake? Radioactivity can help determine the answer.*
 

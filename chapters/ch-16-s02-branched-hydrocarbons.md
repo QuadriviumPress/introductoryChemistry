@@ -20,13 +20,13 @@ There are a series of rules for naming branched alkanes (and, ultimately, for al
 
 First, given the structure of an alkane, identify the longest continuous chain of C atoms. Note that the longest chain may not be drawn in a straight line. The longest chain determines the parent name of the hydrocarbon. For example, in the molecule
 
-![16.2 Branched Hydrocarbons](../images/figures/e19a234466d4738618441f82356b2ce7.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/e19a234466d4738618441f82356b2ce7.avif)
 
 *16.2 Branched Hydrocarbons*
 
 the longest chain of carbons has six C atoms. Therefore, it will be named as a hexane. However, in the molecule
 
-![16.2 Branched Hydrocarbons](../images/figures/716fa02324ef858dea0a3a8b7325062d.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/716fa02324ef858dea0a3a8b7325062d.avif)
 
 *16.2 Branched Hydrocarbons*
 
@@ -49,7 +49,7 @@ The next step is to identify the branches, or **substituents** (*A branch off a 
 
 In naming the branched hydrocarbon, the name of the substituent is combined with the parent name of the hydrocarbon without spaces. However, there is likely one more step. The longest chain of the hydrocarbon must be numbered, and the numerical position of the substituent must be included to account for possible isomers. As with double and triple bonds, the main chain is numbered to give the substituent the lowest possible number. For example, in this alkane
 
-![16.2 Branched Hydrocarbons](../images/figures/2c79889b61864470b608ad83f309531b.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/2c79889b61864470b608ad83f309531b.avif)
 
 *16.2 Branched Hydrocarbons*
 
@@ -57,7 +57,7 @@ the longest chain is five C atoms long, so it is a pentane. There is a one-carbo
 
 It is common to write the structural formula of a hydrocarbon without the H atoms, for clarity. So we can also represent 3-methylpentane as
 
-![16.2 Branched Hydrocarbons](../images/figures/765a99d8d65b88ef2a5eead503a73aa5.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/765a99d8d65b88ef2a5eead503a73aa5.avif)
 
 *16.2 Branched Hydrocarbons*
 
@@ -70,7 +70,7 @@ where it is understood that any unwritten covalent bonds are bonds with H atoms.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/8d40e49d241da19afd0f34b48d6d3365.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/8d40e49d241da19afd0f34b48d6d3365.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -89,7 +89,7 @@ The longest continuous carbon chain has seven C atoms, so this molecule will be 
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/b32cb0b42281af45a525bf46b9a8d153.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/b32cb0b42281af45a525bf46b9a8d153.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -103,7 +103,7 @@ Name this molecule.
 
 Branched hydrocarbons may have more than one substituent. If the substituents are different, then give each substituent a number (using the smallest possible numbers) and list the substituents in alphabetical order, with the numbers separated by hyphens and with no spaces in the name. So the molecule
 
-![16.2 Branched Hydrocarbons](../images/figures/e8ecde3835affb5451a5e8f221ddb4f3.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/e8ecde3835affb5451a5e8f221ddb4f3.avif)
 
 *16.2 Branched Hydrocarbons*
 
@@ -125,7 +125,7 @@ If the substituents are the same, then use the name of the substituent only once
 
 Consider this molecule:
 
-![16.2 Branched Hydrocarbons](../images/figures/76e486ad47a594a7b05bbb5450a33a55.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/76e486ad47a594a7b05bbb5450a33a55.avif)
 
 *16.2 Branched Hydrocarbons*
 
@@ -138,7 +138,7 @@ The longest chain has four C atoms, so it is a butane. There are two substituent
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/6fe8e3d558419dadd53831af2525161a.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/6fe8e3d558419dadd53831af2525161a.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -157,7 +157,7 @@ The longest chain has seven C atoms, so we name this molecule as a heptane. We f
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/a1381274add63cf25e5aed6898aca8d5.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/a1381274add63cf25e5aed6898aca8d5.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -171,7 +171,7 @@ Name this molecule.
 
 Alkenes and alkynes are named in a similar fashion. The biggest difference is that when identifying the longest carbon chain, it *must* contain the C–C double or triple bond. Furthermore, when numbering the main chain, the double or triple bond gets the lowest possible number. This means that there may be longer or higher-numbered substituents than may be allowed if the molecule were an alkane. For example, this molecule
 
-![16.2 Branched Hydrocarbons](../images/figures/d4f5eb488d3b0d62ebfe7e80e34e6bdf.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/d4f5eb488d3b0d62ebfe7e80e34e6bdf.avif)
 
 *16.2 Branched Hydrocarbons*
 
@@ -184,7 +184,7 @@ is 2,4-dimethyl-3-heptene (note the number and the hyphens that indicate the pos
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/d91886aacdb476e5f6cc1578ab768746.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/d91886aacdb476e5f6cc1578ab768746.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -203,7 +203,7 @@ The longest chain that contains the C–C triple bond has six C atoms, so this i
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/df9a35a85feb333fdcb3416bc8a2dfc0.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/df9a35a85feb333fdcb3416bc8a2dfc0.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -217,19 +217,19 @@ Name this molecule.
 
 Once you master naming hydrocarbons from their given structures, it is rather easy to draw a structure from a given name. Just draw the parent chain with the correct number of C atoms (putting the double or triple bond in the right position, as necessary) and add the substituents in the proper positions. If you start by drawing the C atom backbone, you can go back and complete the structure by adding H atoms to give each C atom four covalent bonds. From the name 2,3-dimethyl-4-propyl-2-heptene, we start by drawing the seven-carbon parent chain with a double bond starting at the third carbon:
 
-![16.2 Branched Hydrocarbons](../images/figures/4e9fac72fceeca984d466092f188e398.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/4e9fac72fceeca984d466092f188e398.avif)
 
 *16.2 Branched Hydrocarbons*
 
 We add to this structure two one-carbon substituents on the second and third C atoms:
 
-![16.2 Branched Hydrocarbons](../images/figures/308b222194b30a0aeb95aff1290c5e67.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/308b222194b30a0aeb95aff1290c5e67.avif)
 
 *16.2 Branched Hydrocarbons*
 
 We finish the carbon backbone by adding a three-carbon propyl group to the fourth C atom in the parent chain:
 
-![16.2 Branched Hydrocarbons](../images/figures/2543f2c3e69cc64e5cddf1c383c21f8c.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/2543f2c3e69cc64e5cddf1c383c21f8c.avif)
 
 *16.2 Branched Hydrocarbons*
 
@@ -249,13 +249,13 @@ Draw the carbon backbone for 2,3,4-trimethylpentane.
 
 First, we draw the five-carbon backbone that represents the pentane chain:
 
-![16.2 Branched Hydrocarbons](../images/figures/abf53f35bbc5a53baf8695a74c192d01.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/abf53f35bbc5a53baf8695a74c192d01.avif)
 
 *16.2 Branched Hydrocarbons*
 
 According to the name, there are three one-carbon methyl groups attached to the second, the third, and the fourth C atoms in the chain. We finish the carbon backbone by putting the three methyl groups on the pentane main chain:
 
-![16.2 Branched Hydrocarbons](../images/figures/e7174093ff0a165ed8af4eac803e6b2c.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/e7174093ff0a165ed8af4eac803e6b2c.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -272,26 +272,26 @@ Draw the carbon backbone for 3-ethyl-6,7-dimethyl-2-octene.
 :label: sol:ball-ch16-s02-n05-ty2
 :class: dropdown
 
-![16.2 Branched Hydrocarbons](../images/figures/d8e083f063cde8013cb0259351611a3d.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/d8e083f063cde8013cb0259351611a3d.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
 
 Naming substituted benzene molecules is straightforward. If there is only one substituent, the substituent is named as a side chain on a benzene molecule, like this:
 
-![16.2 Branched Hydrocarbons](../images/figures/c52c5e7851a5d56e2d7b3d8f93a5403f.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/c52c5e7851a5d56e2d7b3d8f93a5403f.avif)
 
 *16.2 Branched Hydrocarbons*
 
 If there are two or more substituents on a benzene molecule, the relative positions must be numbered, just as an aliphatic chain of C atoms is numbered. The substituent that is first alphabetically is assigned position 1, and the ring is numbered in a circle to give the other substituents the lowest possible number(s).
 
-![16.2 Branched Hydrocarbons](../images/figures/5f5867a1830cb36aefa1c2d93478efa3.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/5f5867a1830cb36aefa1c2d93478efa3.avif)
 
 *16.2 Branched Hydrocarbons*
 
 If a benzene ring is treated as a substituent, it is given the name *phenyl*-. The following molecule is 3-phenylpentane:
 
-![16.2 Branched Hydrocarbons](../images/figures/1728f2f194fae3914cbd60f580788dcd.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/1728f2f194fae3914cbd60f580788dcd.avif)
 
 *16.2 Branched Hydrocarbons*
 
@@ -339,7 +339,7 @@ How does a substituent get its unique name?
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/4b67700822311825aa3ebd4509d3969f.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/4b67700822311825aa3ebd4509d3969f.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -358,7 +358,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/95c04f800ec605d04dfa2b14660d037a.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/95c04f800ec605d04dfa2b14660d037a.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -370,7 +370,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/450b10379af224e8a3803652a729b1f9.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/450b10379af224e8a3803652a729b1f9.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -389,7 +389,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/5cdcaa2691089a8b55a5e0076faca383.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/5cdcaa2691089a8b55a5e0076faca383.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -401,7 +401,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/c5f35964c2cb6495b81901d7794a6c46.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/c5f35964c2cb6495b81901d7794a6c46.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -420,7 +420,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/ff0305f87f2e63e1827efdfef4fa4d4e.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/ff0305f87f2e63e1827efdfef4fa4d4e.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -432,7 +432,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/02a07aad9bda4be63e6f71b2c88a27da.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/02a07aad9bda4be63e6f71b2c88a27da.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -451,7 +451,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/631af16afccc1b4815f66a52271d692b.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/631af16afccc1b4815f66a52271d692b.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -463,7 +463,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/ce2f9135707bb975e9a22d044a805305.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/ce2f9135707bb975e9a22d044a805305.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -482,7 +482,7 @@ Name this molecule.
 
 Name this molecule.
 
-![16.2 Branched Hydrocarbons](../images/figures/d9077f4a62be2fc47af30aa83be3bd33.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/d9077f4a62be2fc47af30aa83be3bd33.avif)
 
 *16.2 Branched Hydrocarbons*
 ```
@@ -502,10 +502,10 @@ b. 2,2-dimethyl-4-propylnonane
 :label: sol:ball-ch16-s02-qs01-qd01-qa13
 :class: dropdown
 
-a. ![16.2 Branched Hydrocarbons](../images/figures/ca2aefea5217fbe6c809da6a4589f6b4.jpg)
+a. ![16.2 Branched Hydrocarbons](../images/figures/ca2aefea5217fbe6c809da6a4589f6b4.avif)
 
    *16.2 Branched Hydrocarbons*
-b. ![16.2 Branched Hydrocarbons](../images/figures/dfef5e40e2cd466444d5af79e6c084b9.jpg)
+b. ![16.2 Branched Hydrocarbons](../images/figures/dfef5e40e2cd466444d5af79e6c084b9.avif)
 
    *16.2 Branched Hydrocarbons*
 ```
@@ -536,10 +536,10 @@ b. 5-butyl-2,2-dimethyldecane
 :label: sol:ball-ch16-s02-qs01-qd01-qa15
 :class: dropdown
 
-a. ![16.2 Branched Hydrocarbons](../images/figures/a6959a73f3af610d56facfed192eb439.jpg)
+a. ![16.2 Branched Hydrocarbons](../images/figures/a6959a73f3af610d56facfed192eb439.avif)
 
    *16.2 Branched Hydrocarbons*
-b. ![16.2 Branched Hydrocarbons](../images/figures/c4e5e57be267e8b3a06818e02e0b296b.jpg)
+b. ![16.2 Branched Hydrocarbons](../images/figures/c4e5e57be267e8b3a06818e02e0b296b.avif)
 
    *16.2 Branched Hydrocarbons*
 ```
@@ -567,7 +567,7 @@ The name 2-ethylhexane is incorrect. Draw the carbon backbone and write the corr
 :label: sol:ball-ch16-s02-qs01-qd01-qa17
 :class: dropdown
 
-![16.2 Branched Hydrocarbons](../images/figures/e7f8664fc0b765372789ab712f09e5b0.jpg)
+![16.2 Branched Hydrocarbons](../images/figures/e7f8664fc0b765372789ab712f09e5b0.avif)
 
 *16.2 Branched Hydrocarbons*
 ```

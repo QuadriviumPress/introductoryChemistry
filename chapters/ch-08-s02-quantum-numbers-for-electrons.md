@@ -18,7 +18,7 @@ There are two fundamental ways of generating light: either heat an object up so 
 
 A hot object gives off a continuum of light. We notice this when the visible portion of the electromagnetic spectrum is passed through a prism: the prism separates light into its constituent colors, and all colors are present in a continuous rainbow (part (a) in {ref}`Figure 8.3 "Prisms and Light" <fig:ch08:s02:f01>`). This image is known as a **continuous spectrum** (*An image that contains all colors of light.*). However, when electricity is passed through a gas and light is emitted and this light is passed through a prism, we see only certain lines of light in the image (part (b) in {ref}`Figure 8.3 "Prisms and Light" <fig:ch08:s02:f01>`). This image is called a **line spectrum** (*An image that contains only certain colors of light.*). It turns out that every element has its own unique, characteristic line spectrum.
 
-```{figure} ../images/figures/9c60df4eeccfbc9fc4e843a1fc87f4d3.jpg
+```{figure} ../images/figures/9c60df4eeccfbc9fc4e843a1fc87f4d3.avif
 :label: fig:ch08:s02:f01
 :alt: "Prisms and Light. (a) A glowing object gives off a full rainbow of colors, which are noticed only when light is passed through a prism to make a continuous spectrum. (b) However, when electricity is passed through a gas, only certain colors of light are emitted. Here are the colors of light in the line spectrum of Hg."
 :align: center
@@ -35,7 +35,7 @@ $$
 
 where *n* = 3, 4, 5, 6,…, but they could not explain why this was so.
 
-```{figure} ../images/figures/f03590f7a67fdd879656f65209eb567c.jpg
+```{figure} ../images/figures/f03590f7a67fdd879656f65209eb567c.avif
 :label: fig:ch08:s02:f02
 :alt: "Hydrogen Spectrum. The spectrum of hydrogen was particularly simple and could be predicted by a simple mathematical expression."
 :align: center
@@ -52,7 +52,7 @@ $$
 
 This means that only certain frequencies (and thus, certain wavelengths) of light are emitted. {ref}`Figure 8.5 "Bohr’s Model of the Hydrogen Atom" <fig:ch08:s02:f03>` shows a model of the hydrogen atom based on Bohr’s ideas.
 
-```{figure} ../images/figures/acbd34ad86d3cb0bb27da14ddb1a43e8.jpg
+```{figure} ../images/figures/acbd34ad86d3cb0bb27da14ddb1a43e8.avif
 :label: fig:ch08:s02:f03
 :alt: "Bohr’s Model of the Hydrogen Atom. Bohr’s description of the hydrogen atom had specific orbits for the electron, which had quantized energies."
 :align: center
@@ -114,7 +114,7 @@ The particular value of *m*<sub>ℓ</sub> dictates the orientation of an electro
 
 The ℓ quantum number dictates the general shape of electron distribution in space ({ref}`Figure 8.6 "Electron Orbitals" <fig:ch08:s02:f04>`). Any *s* orbital is spherically symmetric (part (a) in {ref}`Figure 8.6 "Electron Orbitals" <fig:ch08:s02:f04>`), and there is only one orbital in any *s* subshell. Any *p* orbital has a two-lobed, dumbbell-like shape (part (b) in {ref}`Figure 8.6 "Electron Orbitals" <fig:ch08:s02:f04>`); because there are three of them, we normally represent them as pointing along the *x*-, *y*-, and *z*-axes of Cartesian space. The *d* orbitals are four-lobed rosettes (part (c) in {ref}`Figure 8.6 "Electron Orbitals" <fig:ch08:s02:f04>`); they are oriented differently in space (the one labeled ${d}_{{z}^{2}}$ has two lobes and a torus instead of four lobes, but it is equivalent to the other orbitals). When there is more than one possible value of *m*<sub>ℓ</sub>, each orbital is labeled with one of the possible values. It should be noted that the diagrams in {ref}`Figure 8.6 "Electron Orbitals" <fig:ch08:s02:f04>` are estimates of the electron distribution in space, not surfaces electrons are fixed on.
 
-```{figure} ../images/figures/b89ffad445776641a493a18b3200d2f1.jpg
+```{figure} ../images/figures/b89ffad445776641a493a18b3200d2f1.avif
 :label: fig:ch08:s02:f04
 :alt: "Electron Orbitals. (a) The lone s orbital is spherical in distribution. (b) The three p orbitals are shaped like dumbbells, and each one points in a different direction. (c) The five d orbitals are rosette in shape, except for the d_z² orbital, which is a “dumbbell + torus” combination. They are all oriented in different directions."
 :align: center
@@ -172,7 +172,7 @@ A neon light is basically an electrified tube with a small amount of gas in it. 
 Although we know now that a gas discharge gives off only certain colors of light, without a prism or other component to separate the individual light colors, we see a composite of all the colors emitted. It is not unusual for a certain color to predominate. True neon lights, with neon gas in them, have a reddish-orange light due to the large amount of red-, orange-, and yellow-colored light emitted. However, if you use krypton instead of neon, you get a whitish light, while using argon yields a blue-purple light. A light filled with nitrogen gas glows purple, as does a helium lamp. Other gases—and mixtures of gases—emit other colors of light. Ironically, despite its importance in the development of modern electronic theory, hydrogen lamps emit little visible light and are rarely used for illumination purposes.
 ```
 
-```{figure} ../images/restored/neon-sign.jpg
+```{figure} ../images/restored/neon-sign.avif
 :label: fig:ch08:neon-sign
 :enumerated: false
 :alt: A red-orange illuminated neon sign at the Boulevard Hotel.

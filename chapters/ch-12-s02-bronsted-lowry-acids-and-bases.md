@@ -40,7 +40,7 @@ Thus H<sup>+</sup> is an acid by both definitions, and OH<sup>−</sup> is a bas
 
 Ammonia (NH<sub>3</sub>) is a base even though it does not contain OH<sup>−</sup> ions in its formula. Instead, it generates OH<sup>−</sup> ions as the product of a proton-transfer reaction with H<sub>2</sub>O molecules; NH<sub>3</sub> acts like a Brønsted-Lowry base, and H<sub>2</sub>O acts like a Brønsted-Lowry acid:
 
-```{figure} ../images/figures/fe587563b5bf2cc22e014ffeb1c3ac8c.jpg
+```{figure} ../images/figures/fe587563b5bf2cc22e014ffeb1c3ac8c.avif
 :label: fig:fwk:ball:eq12:001
 :alt: "12.2 Brønsted-Lowry Acids and Bases"
 :align: center
@@ -95,7 +95,7 @@ Brønsted-Lowry acid: Al(H<sub>2</sub>O)<sub>6</sub><sup>3+</sup>; Brønsted-Low
 
 In the reaction between NH<sub>3</sub> and H<sub>2</sub>O,
 
-```{figure} ../images/figures/7331d1cf4d1fd47f1ce9323fcdfcb2f4.jpg
+```{figure} ../images/figures/7331d1cf4d1fd47f1ce9323fcdfcb2f4.avif
 :label: fig:fwk:ball:eq12:002
 :alt: "12.2 Brønsted-Lowry Acids and Bases"
 :align: center
@@ -106,7 +106,7 @@ In the reaction between NH<sub>3</sub> and H<sub>2</sub>O,
 
 the chemical reaction does not go to completion; rather, the reverse process occurs as well, and eventually the two processes cancel out any additional change. At this point, we say the chemical reaction is at *equilibrium*. Both processes still occur, but any net change by one process is countered by the same net change by the other process; it is a *dynamic*, rather than a *static*, equilibrium. Because both reactions are occurring, it makes sense to use a double arrow instead of a single arrow:
 
-```{figure} ../images/figures/a17c44af6b17de2f54385c9a7486500c.jpg
+```{figure} ../images/figures/a17c44af6b17de2f54385c9a7486500c.avif
 :label: fig:fwk:ball:eq12:003
 :alt: "12.2 Brønsted-Lowry Acids and Bases"
 :align: center
@@ -117,7 +117,7 @@ the chemical reaction does not go to completion; rather, the reverse process occ
 
 What do you notice about the reverse reaction? The NH<sub>4</sub><sup>+</sup> ion is donating a proton to the OH<sup>−</sup> ion, which is accepting it. This means that the NH<sub>4</sub><sup>+</sup> ion is acting as the proton donor, or Brønsted-Lowry acid, while OH<sup>−</sup> ion, the proton acceptor, is acting as a Brønsted-Lowry base. The reverse reaction is also a Brønsted-Lowry acid base reaction:
 
-```{figure} ../images/figures/3765cabac9591a0fb3dd5878f56075e2.jpg
+```{figure} ../images/figures/3765cabac9591a0fb3dd5878f56075e2.avif
 :label: fig:fwk:ball:eq12:004
 :alt: "12.2 Brønsted-Lowry Acids and Bases"
 :align: center
@@ -128,7 +128,7 @@ What do you notice about the reverse reaction? The NH<sub>4</sub><sup>+</sup> io
 
 This means that both reactions are acid-base reactions by the Brønsted-Lowry definition. If you consider the species in this chemical reaction, two sets of similar species exist on both sides. Within each set, the two species differ by a proton in their formulas, and one member of the set is a Brønsted-Lowry acid, while the other member is a Brønsted-Lowry base. These sets are marked here:
 
-```{figure} ../images/figures/0e94b769adfd910bc0655f23121b0cf6.jpg
+```{figure} ../images/figures/0e94b769adfd910bc0655f23121b0cf6.avif
 :label: fig:fwk:ball:eq12:005
 :alt: "12.2 Brønsted-Lowry Acids and Bases"
 :align: center
@@ -189,7 +189,7 @@ Many soaps are also slightly basic because they contain compounds that act as Br
 
 Perhaps the most dangerous household chemical is the lye-based drain cleaner. Lye is a common name for NaOH, although it is also used as a synonym for KOH. Lye is an extremely caustic chemical that can react with grease, hair, food particles, and other substances that may build up and clog a water pipe. Unfortunately, lye can also attack body tissues and other substances in our bodies. Thus when we use lye-based drain cleaners, we must be very careful not to touch any of the solid drain cleaner or spill the water it was poured into. Safer, nonlye drain cleaners (like the one in the accompanying figure) use peroxide compounds to react on the materials in the clog and clear the drain.
 
-![Drain cleaners can be made from a reactive material that is less caustic than a base.](../images/figures/ca8034813ab0ea4f75da0e7b37d7e31c.jpg)
+![Drain cleaners can be made from a reactive material that is less caustic than a base.](../images/figures/ca8034813ab0ea4f75da0e7b37d7e31c.avif)
 
 *Drain cleaners can be made from a reactive material that is less caustic than a base.*
 ```

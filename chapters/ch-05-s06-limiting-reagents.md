@@ -19,7 +19,7 @@ One additional assumption we have made about chemical reactions—in addition to
 
 Consider {ref}`Figure 5.2 "Making Water" <fig:ch05:s06:f01>`. Here we are taking hydrogen atoms and oxygen atoms (left) to make water molecules (right). However, there are not enough oxygen atoms to use up all the hydrogen atoms. We run out of oxygen atoms and cannot make any more water molecules, so the process stops when we run out of oxygen atoms.
 
-```{figure} ../images/figures/1721bb04befb1e95d44d0297bc20ad8b.jpg
+```{figure} ../images/figures/1721bb04befb1e95d44d0297bc20ad8b.avif
 :label: fig:ch05:s06:f01
 :alt: "Making Water. In this scenario for making water molecules, we run out of O atoms before we use up all the H atoms. Similar situations exist for many chemical reactions when one reactant runs out before the other."
 :align: center
@@ -147,7 +147,7 @@ H<sub>2</sub>S is the limiting reagent; 1.5 g of MgO are left over.
 
 The box below shows a group of nitrogen and hydrogen molecules that will react to produce ammonia, NH<sub>3</sub>. What is the limiting reagent?
 
-![5.6 Limiting Reagents](../images/figures/fd7328fb16474b58c06ff92939b7ac6b.jpg)
+![5.6 Limiting Reagents](../images/figures/fd7328fb16474b58c06ff92939b7ac6b.avif)
 
 *5.6 Limiting Reagents*
 ```
@@ -166,7 +166,7 @@ Nitrogen is the limiting reagent.
 
 The box below shows a group of hydrogen and oxygen molecules that will react to produce water, H<sub>2</sub>O. What is the limiting reagent?
 
-![5.6 Limiting Reagents](../images/figures/645673b48c231f3e81cff0337bc94a41.jpg)
+![5.6 Limiting Reagents](../images/figures/645673b48c231f3e81cff0337bc94a41.avif)
 
 *5.6 Limiting Reagents*
 ```

@@ -21,7 +21,7 @@ So although hydrogen is an obvious choice, it is also a dangerous choice.
 Helium gas is also lighter than air and has 92% of the lifting power of hydrogen. Why, then, was helium not used in the *Hindenburg*? In the 1930s, helium was much more expensive. In addition, the best source of helium at the time was the United States, which banned helium exports to pre–World War II Germany. Today all airships use helium, a legacy of the *Hindenburg* disaster.
 ```
 
-```{figure} ../images/restored/hindenburg-flight.jpg
+```{figure} ../images/restored/hindenburg-flight.avif
 :label: fig:ch06:hindenburg
 :enumerated: false
 :alt: The Hindenburg airship at Lakehurst before the disaster.
@@ -30,7 +30,7 @@ Helium gas is also lighter than air and has 92% of the lifting power of hydrogen
 
 **Hydrogen and the Hindenburg.** The Hindenburg at Lakehurst and during the 1937 disaster. Hydrogen provided lift but also burned readily in air. Modern airships generally use nonflammable helium.
 
-![The Hindenburg airship engulfed in flames beside its mooring mast.](../images/restored/hindenburg-fire.jpg)
+![The Hindenburg airship engulfed in flames beside its mooring mast.](../images/restored/hindenburg-fire.avif)
 
 Credits: [Hindenburg at Lakehurst — U.S. Navy, Bureau of Aeronautics](https://commons.wikimedia.org/wiki/File:Hindenburg_at_lakehurst.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Hindenburg disaster — Sam Shere](https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Images resized for the web.
 ```

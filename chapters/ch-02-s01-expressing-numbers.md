@@ -52,7 +52,7 @@ $$
 
 Typically, the extra zero digits at the end or the beginning of a number are not included. (See {ref}`Figure 2.1 "Using Scientific Notation" <fig:ch02:s01:f01>`.)
 
-```{figure} ../images/restored/fig-2-1.jpg
+```{figure} ../images/restored/fig-2-1.avif
 :label: fig:ch02:s01:f01
 :enumerator: 2.1
 :alt: A calculator display showing 9.7965837 multiplied by ten to the negative fifth power.
@@ -116,7 +116,7 @@ $$
 
 Many quantities in chemistry are expressed in scientific notation. When performing calculations, you may have to enter a number in scientific notation into a calculator. Be sure you know how to correctly enter a number in scientific notation into your calculator. Different models of calculators require different actions for properly entering scientific notation. If in doubt, consult your instructor immediately. (See {ref}`Figure 2.2 "Scientific Notation on a Calculator" <fig:ch02:s01:f02>`.)
 
-```{figure} ../images/restored/fig-2-2.jpg
+```{figure} ../images/restored/fig-2-2.avif
 :label: fig:ch02:s01:f02
 :enumerator: 2.2
 :alt: A Casio fx-991EX scientific calculator with a multiplication-by-ten-to-a-power key.

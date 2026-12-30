@@ -274,7 +274,7 @@ What is the freezing point of a 3.05 *m* solution of CBr<sub>4</sub> in C<sub>10
 
 Freezing point depression is one colligative property we use in everyday life. Many antifreezes used in automobile radiators use solutions that have a lower freezing point than normal so that automobile engines can operate at subfreezing temperatures. We also take advantage of freezing point depression when we sprinkle various compounds on ice to thaw it in the winter for safety ({ref}`Figure 11.2 "Salt and Safety" <fig:ch11:s05:f01>`). The compounds make solutions that have a lower freezing point, so rather than forming slippery ice, any ice is liquefied and runs off, leaving a safer pavement behind.
 
-```{figure} ../images/restored/fig-11-2.jpg
+```{figure} ../images/restored/fig-11-2.avif
 :label: fig:ch11:s05:f01
 :enumerator: 11.2
 :alt: Road-salt trucks inside a storage building containing piles of salt.
@@ -290,7 +290,7 @@ Before we introduce the final colligative property, we need to present a new con
 
 Consider the system in {ref}`Figure 11.3 "Osmosis" <fig:ch11:s05:f02>`a. A semipermeable membrane separates two solutions having the different concentrations marked. Curiously, this situation is not stable; there is a tendency for water molecules to move from the dilute side (on the left) to the concentrated side (on the right) until the concentrations are equalized, as in {ref}`Figure 11.3 "Osmosis" <fig:ch11:s05:f02>`b. This tendency is called **osmosis** (*The tendency of solvent molecules to pass through a semipermeable membrane due to concentration differences.*). In osmosis, the solute remains in its original side of the system; only solvent molecules move through the semipermeable membrane. In the end, the two sides of the system will have different volumes. Because a column of liquid exerts a pressure, there is a pressure difference Π on the two sides of the system that is proportional to the height of the taller column. This pressure difference is called the **osmotic pressure** (*The tendency of a solution to pass solvent through a semipermeable membrane due to concentration differences.*), which is a colligative property.
 
-```{figure} ../images/figures/85800bd703d1b92193b00029117c372c.jpg
+```{figure} ../images/figures/85800bd703d1b92193b00029117c372c.avif
 :label: fig:ch11:s05:f02
 :alt: "Osmosis. (a) Two solutions of differing concentrations are placed on either side of a semipermeable membrane. (b) When osmosis occurs, solvent molecules selectively pass through the membrane from the dilute solution to the concentrated solution, diluting it until the two concentrations are the same. The pressure exerted by the different height of the solution on the right is called the osmotic pressure."
 :align: center
@@ -359,7 +359,7 @@ What is the osmotic pressure of a 0.0522 M solution of C<sub>12</sub>H<sub>22</s
 
 Osmotic pressure is important in biological systems because cell walls are semipermeable membranes. In particular, when a person is receiving intravenous (IV) fluids, the osmotic pressure of the fluid needs to be approximately the same as blood serum; otherwise bad things can happen. {ref}`Figure 11.4 "Osmotic Pressure and Red Blood Cells" <fig:ch11:s05:f03>` shows three red blood cells: {ref}`Figure 11.4 "Osmotic Pressure and Red Blood Cells" <fig:ch11:s05:f03>`a shows a healthy red blood cell. {ref}`Figure 11.4 "Osmotic Pressure and Red Blood Cells" <fig:ch11:s05:f03>`b shows a red blood cell that has been exposed to a lower concentration than normal blood serum (a so-called *hypotonic* solution); the cell has plumped up as solvent moves into the cell to dilute the solutes inside. {ref}`Figure 11.4 "Osmotic Pressure and Red Blood Cells" <fig:ch11:s05:f03>`c shows a red blood cell exposed to a higher concentration than normal blood serum (*hypertonic*); water leaves the red blood cell, so it collapses onto itself. Only when the solutions inside and outside the cell are the same (*isotonic*) will the red blood cell be able to do its job.
 
-```{figure} ../images/figures/14b809148313969eaab10590b166ea70.jpg
+```{figure} ../images/figures/14b809148313969eaab10590b166ea70.avif
 :label: fig:ch11:s05:f03
 :alt: "Osmotic Pressure and Red Blood Cells. (a) This is what a normal red blood cell looks like. (b) When a red blood cell is exposed to a hypotonic solution, solvent goes through the cell membrane and dilutes the inside of the cell. (c) When a red blood cell is exposed to a hypertonic solution, solvent goes from the cell to the surrounding solution, diluting the hypertonic solution and collapsing the cell. Neither of these last two cases is desirable, so IV solutions must be isotonic with blood serum to not cause deleterious effects."
 :align: center

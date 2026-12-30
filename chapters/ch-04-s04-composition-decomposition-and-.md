@@ -127,7 +127,7 @@ Complete and balance each combustion equation.
    $\text{4NH}_{3}\text{ + 3O}_{2}\text{ }\rightarrow{}\text{ 2N}_{2}\text{ + 6H}_{2}\text{O}$
 ```
 
-```{figure} ../images/restored/propane.jpg
+```{figure} ../images/restored/propane.avif
 :label: fig:ch04:propane-tank
 :enumerated: false
 :alt: A horizontal propane storage tank beside a house.

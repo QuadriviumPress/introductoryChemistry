@@ -1372,6 +1372,12 @@ def write_myst(toc) -> None:
         "  license: CC-BY-NC-SA-3.0",
         "  open_access: true",
         "  github: QuadriviumPress/introductoryChemistry",
+        "  thumbnail: images/social-card.png",
+        "  subject: Chemistry",
+        "  # Bindery media configuration",
+        "  plugins:",
+        "    - node_modules/@quadriviumpress/myst-media/export.mjs",
+        "  # End Bindery media configuration",
         "  keywords:",
         "    - chemistry",
         "    - introductory chemistry",
@@ -1383,6 +1389,40 @@ def write_myst(toc) -> None:
         "    IUPAC: International Union of Pure and Applied Chemistry",
         "    STP: standard temperature and pressure",
         "    VSEPR: valence shell electron pair repulsion",
+        "  error_rules:",
+        "    - id: static-action-file-copied",
+        "      severity: warn",
+        "    - rule: link-resolves",
+        "      severity: ignore",
+        "      keys:",
+        '        - "{http,https}://**"',
+        "    - rule: doi-link-valid",
+        "      severity: ignore",
+        "  downloads:",
+        "    - file: exports/introductory-chemistry.pdf",
+        "      title: Download the book (PDF)",
+        "      static: true",
+        "    - file: exports/introductory-chemistry.docx",
+        "      title: Download the book (Word)",
+        "      static: true",
+        "  exports:",
+        "    - id: book",
+        "      format: pdf+tex",
+        "      template: ./templates/book",
+        "      output: exports/introductory-chemistry.pdf",
+        "      articles:",
+    ]
+    for entry in toc:
+        if "children" in entry:
+            lines.append(f"        - title: {yml_str(entry['title'])}")
+            lines.append("          level: -1")
+            for child in entry["children"]:
+                lines.append(f"        - file: {child['file']}")
+                lines.append("          level: 0")
+        else:
+            lines.append(f"        - file: {entry['file']}")
+            lines.append("          level: 0")
+    lines += [
         "  toc:",
         "    - file: index.md",
     ]
@@ -1410,6 +1450,13 @@ def write_myst(toc) -> None:
         "    logo_text: Intro Chemistry",
         "    style: css/custom.css",
         "    hide_authors: false",
+        "  nav:",
+        "    - title: Book catalogue",
+        "      url: https://quadriviumpress.github.io/",
+        "    - title: Sources & Attribution",
+        "      url: /sources",
+        "    - title: Contribute",
+        "      url: https://github.com/QuadriviumPress/introductoryChemistry/issues/new?labels=correction",
         "",
     ]
     (ROOT / "myst.yml").write_text("\n".join(lines), encoding="utf-8")

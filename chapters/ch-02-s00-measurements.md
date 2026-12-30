@@ -14,7 +14,7 @@ Data suggest that a male child will weigh 50% of his adult weight at about 11 ye
 
 (fig:ch02:f01)=
 
-![Chapter 2 Measurements](../images/figures/a509dbea05e7bed2b19e0fdfe715a31d.jpg)
+![Chapter 2 Measurements](../images/figures/a509dbea05e7bed2b19e0fdfe715a31d.avif)
 
 *Chapter 2 Measurements*
 ```

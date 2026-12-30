@@ -21,19 +21,19 @@ There are two types of **electron groups** (*A covalent bond of any type or a lo
 
 Any molecule with only two atoms is linear. A molecule whose central atom contains only two electron groups orients those two groups as far apart from each other as possible—180° apart. When the two electron groups are 180° apart, the atoms attached to those electron groups are also 180° apart, so the overall molecular shape is linear. Examples include BeH<sub>2</sub> and CO<sub>2</sub>:
 
-![9.6 Molecular Shapes](../images/figures/401778f7294c5a37e7266cb22dde7172.jpg)
+![9.6 Molecular Shapes](../images/figures/401778f7294c5a37e7266cb22dde7172.avif)
 
 *9.6 Molecular Shapes*
 
 A molecule with three electron groups orients the three groups as far apart as possible. They adopt the positions of an equilateral triangle—120° apart and in a plane. The shape of such molecules is *trigonal planar*. An example is BF<sub>3</sub>:
 
-![9.6 Molecular Shapes](../images/figures/f6921a8b27b3424a026e7a18b7fc153a.jpg)
+![9.6 Molecular Shapes](../images/figures/f6921a8b27b3424a026e7a18b7fc153a.avif)
 
 *9.6 Molecular Shapes*
 
 Some substances have a trigonal planar electron group distribution but have atoms bonded to only two of the three electron groups. An example is GeF<sub>2</sub>:
 
-![9.6 Molecular Shapes](../images/figures/5d01d79635f500312860c8ed7cc21922.jpg)
+![9.6 Molecular Shapes](../images/figures/5d01d79635f500312860c8ed7cc21922.avif)
 
 *9.6 Molecular Shapes*
 
@@ -41,7 +41,7 @@ From an electron group geometry perspective, GeF<sub>2</sub> has a trigonal plan
 
 A molecule with four electron groups about the central atom orients the four groups in the direction of a tetrahedron, as shown in {ref}`Figure 9.3 "Tetrahedral Geometry" <fig:ch09:s06:f01>`. If there are four atoms attached to these electron groups, then the molecular shape is also *tetrahedral*. Methane (CH<sub>4</sub>) is an example.
 
-```{figure} ../images/figures/1a58d04da30a1850ffae4737d79bab7d.jpg
+```{figure} ../images/figures/1a58d04da30a1850ffae4737d79bab7d.avif
 :label: fig:ch09:s06:f01
 :alt: "Tetrahedral Geometry. Four electron groups orient themselves in the shape of a tetrahedron."
 :align: center
@@ -50,7 +50,7 @@ A molecule with four electron groups about the central atom orients the four gro
 Tetrahedral Geometry. Four electron groups orient themselves in the shape of a tetrahedron.
 ```
 
-![9.6 Molecular Shapes](../images/figures/5d2974d64f5e4b377ccba661db288677.jpg)
+![9.6 Molecular Shapes](../images/figures/5d2974d64f5e4b377ccba661db288677.avif)
 
 *9.6 Molecular Shapes*
 
@@ -58,7 +58,7 @@ This diagram of CH<sub>4</sub> illustrates the standard convention of displaying
 
 NH<sub>3</sub> is an example of a molecule whose central atom has four electron groups but only three of them are bonded to surrounding atoms.
 
-![9.6 Molecular Shapes](../images/figures/60a1203be8b3265ce9f92930a1fbca45.jpg)
+![9.6 Molecular Shapes](../images/figures/60a1203be8b3265ce9f92930a1fbca45.avif)
 
 *9.6 Molecular Shapes*
 
@@ -66,7 +66,7 @@ Although the electron groups are oriented in the shape of a tetrahedron, from a 
 
 H<sub>2</sub>O is an example of a molecule whose central atom has four electron groups but only two of them are bonded to surrounding atoms.
 
-![9.6 Molecular Shapes](../images/figures/fd4814a00933b7a5d8c53cab01af43ea.jpg)
+![9.6 Molecular Shapes](../images/figures/fd4814a00933b7a5d8c53cab01af43ea.avif)
 
 *9.6 Molecular Shapes*
 
@@ -74,13 +74,13 @@ Although the electron groups are oriented in the shape of a tetrahedron, the sha
 
 Double or triple bonds count as a single electron group. CH<sub>2</sub>O has the following Lewis electron dot diagram.
 
-![9.6 Molecular Shapes](../images/figures/965e4726356b8b9edda090c70ec43b9c.jpg)
+![9.6 Molecular Shapes](../images/figures/965e4726356b8b9edda090c70ec43b9c.avif)
 
 *9.6 Molecular Shapes*
 
 The central C atom has three electron groups around it because the double bond counts as one electron group. The three electron groups repel each other to adopt a trigonal planar shape:
 
-![9.6 Molecular Shapes](../images/figures/dde9debc301d172518a103f258c9ce50.jpg)
+![9.6 Molecular Shapes](../images/figures/dde9debc301d172518a103f258c9ce50.avif)
 
 *9.6 Molecular Shapes*
 
@@ -105,14 +105,14 @@ The first step is to draw the Lewis electron dot diagram of the molecule.
 
 1. For PCl<sub>3</sub>, the electron dot diagram is as follows:
 
-   ![9.6 Molecular Shapes](../images/figures/62b78f94f11d322762368e87c1401c77.jpg)
+   ![9.6 Molecular Shapes](../images/figures/62b78f94f11d322762368e87c1401c77.avif)
 
    *9.6 Molecular Shapes*
 
    The lone electron pairs on the Cl atoms are omitted for clarity. The P atom has four electron groups with three of them bonded to surrounding atoms, so the molecular shape is trigonal pyramidal.
 2. The electron dot diagram for NOF is as follows:
 
-   ![9.6 Molecular Shapes](../images/figures/782b09203e0006e14caebf88594797da.jpg)
+   ![9.6 Molecular Shapes](../images/figures/782b09203e0006e14caebf88594797da.avif)
 
    *9.6 Molecular Shapes*
 

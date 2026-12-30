@@ -98,7 +98,7 @@ Of course, the addition of the stock solution affects the total volume of the di
 Medical and pharmaceutical personnel are constantly dealing with dosages that require concentration measurements and dilutions. It is an important responsibility: calculating the *wrong* dose can be useless, harmful, or even fatal!
 ```
 
-```{figure} ../images/restored/iv-preparation.jpg
+```{figure} ../images/restored/iv-preparation.avif
 :label: fig:ch11:iv-preparation
 :enumerated: false
 :alt: A pharmacist preparing an intravenous solution in a protective cabinet aboard a hospital ship.

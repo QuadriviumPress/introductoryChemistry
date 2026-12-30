@@ -59,7 +59,7 @@ Which of the following is matter and which is not matter?
 
 To understand matter and how it changes, we need to be able to describe matter. There are two basic ways to describe matter: physical properties and chemical properties. **Physical properties** (*A characteristic that describes matter as it exists.*) are characteristics that describe matter as it exists. Some of many physical characteristics of matter are shape, color, size, and temperature. An important physical property is the **phase** (or **state**) of matter. The three fundamental phases of matter are solid, liquid, and gas (see {ref}`Figure 1.1 "The Phases of Matter" <fig:ch01:s01:f01>`).
 
-```{figure} ../images/restored/fig-1-1a.jpg
+```{figure} ../images/restored/fig-1-1a.avif
 :label: fig:ch01:s01:f01
 :enumerator: 1.1
 :alt: Ice cubes floating in liquid water in drinking glasses.
@@ -68,16 +68,16 @@ To understand matter and how it changes, we need to be able to describe matter. 
 
 **The Phases of Matter.** Ice and liquid water in glasses, a glass of water, and a steaming kettle illustrate the solid, liquid, and gas phases of water. Water vapor itself is invisible; the visible mist near a kettle consists of tiny liquid droplets.
 
-![A glass containing liquid water.](../images/restored/fig-1-1b.jpg)
+![A glass containing liquid water.](../images/restored/fig-1-1b.avif)
 
-![A kettle emitting a visible cloud of condensed water droplets.](../images/restored/fig-1-1c.jpg)
+![A kettle emitting a visible cloud of condensed water droplets.](../images/restored/fig-1-1c.avif)
 
 Credits: [Ice cubes on water — Cleiton Andrade from Alfenas, Brasil](https://commons.wikimedia.org/wiki/File:Ice_cubes_on_water.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en); [Glass of water — deavmi](https://commons.wikimedia.org/wiki/File:Glass_of_water.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Steaming Kettle - Boston, MA — Daderot](https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Images resized for the web.
 ```
 
 **Chemical properties** (*A characteristic that describes how matter changes form in the presence of other matter.*) are characteristics of matter that describe how matter changes form in the presence of other matter. Does a sample of matter burn? Burning is a chemical property. Does it behave violently when put in water? This reaction is a chemical property as well ({ref}`Figure 1.2 "Chemical Properties" <fig:ch01:s01:f02>`). In the following chapters, we will see how descriptions of physical and chemical properties are important aspects of chemistry.
 
-```{figure} ../images/restored/fig-1-2.jpg
+```{figure} ../images/restored/fig-1-2.avif
 :label: fig:ch01:s01:f02
 :enumerator: 1.2
 :alt: A wooden match burning with a bright flame.
@@ -153,7 +153,7 @@ A **compound** (*A substance made of two or more elements chemically joined in f
 
 Elements and compounds are not the only ways in which matter can be present. We frequently encounter objects that are physical combinations of more than one element or compound. Physical combinations of more than one substance are called **mixtures** (*A physical combination of more than one substance.*). There are two types of mixtures. A **heterogeneous mixture** (*A mixture composed of two or more substances.*) is a mixture composed of two or more substances. It is easy to tell, sometimes by the naked eye, that more than one substance is present. A **homogeneous mixture** (*A combination of two or more substances that is so intimately mixed that the mixture behaves as a single substance.*) is a combination of two or more substances that is so intimately mixed that the mixture behaves as a single substance. Another word for a homogeneous mixture is **solution** (*Another name for a homogeneous mixture.*). Thus, a combination of salt and steel wool is a heterogeneous mixture because it is easy to see which particles of the matter are salt crystals and which are steel wool. On the other hand, if you take salt crystals and dissolve them in water, it is very difficult to tell that you have more than one substance present just by looking—even if you use a powerful microscope. The salt dissolved in water is a homogeneous mixture, or a solution ({ref}`Figure 1.4 "Types of Mixtures" <fig:ch01:s01:f04>`).
 
-```{figure} ../images/restored/fig-1-4a.jpg
+```{figure} ../images/restored/fig-1-4a.avif
 :label: fig:ch01:s01:f04
 :enumerator: 1.4
 :alt: A mixture of nuts and dried fruit with visibly different components.
@@ -162,7 +162,7 @@ Elements and compounds are not the only ways in which matter can be present. We 
 
 **Types of Mixtures.** The nuts and dried fruit in trail mix remain visibly distinct, making it a heterogeneous mixture. In the saline solution shown below, sodium chloride is dissolved uniformly in water. Its dissolved ions cannot be distinguished by looking at the liquid.
 
-![A bottle labeled NaCl 0.9 percent containing a clear saline solution.](../images/restored/saline-solution.jpg)
+![A bottle labeled NaCl 0.9 percent containing a clear saline solution.](../images/restored/saline-solution.avif)
 
 Credits: [Studentenfutter 01 — Thogru](https://commons.wikimedia.org/wiki/File:Studentenfutter_01.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [Saline solution — Pythones](https://commons.wikimedia.org/wiki/File:Saline_solution.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Images resized for the web.
 ```
@@ -207,7 +207,7 @@ Are the following combinations homogeneous mixtures or heterogeneous mixtures?
 
 There are other descriptors that we can use to describe matter, especially elements. We can usually divide elements into metals and nonmetals, and each set shares certain (but not always all) properties. A **metal** (*An element that conducts electricity and heat well and is shiny, silvery, solid, ductile, and malleable.*) is an element that is solid at room temperature (although mercury is a well-known exception), is shiny and silvery, conducts electricity and heat well, can be pounded into thin sheets (a property called *malleability*), and can be drawn into thin wires (a property called *ductility*). A **nonmetal** (*An element that exists in various colors and phases, is brittle, and does not conduct electricity or heat well.*) is an element that is brittle when solid, does not conduct electricity or heat very well, and cannot be made into thin sheets or wires ({ref}`Figure 1.5 "Semimetals" <fig:ch01:s01:f05>`). Nonmetals also exist in a variety of phases and colors at room temperature. Some elements have properties of both metals and nonmetals and are called **semimetals (or metalloids)** (*An element that has properties of both metals and nonmetals.*). We will see later how these descriptions can be assigned rather easily to various elements.
 
-```{figure} ../images/restored/fig-1-5.jpg
+```{figure} ../images/restored/fig-1-5.avif
 :label: fig:ch01:s01:f05
 :enumerator: 1.5
 :alt: A shiny, irregular piece of crystalline silicon.
@@ -221,7 +221,7 @@ Credits: [SiliconCroda — Enricoros at English Wikipedia](https://commons.wikim
 
 {ref}`Figure 1.6 "Describing Matter" <fig:ch01:s01:f06>` is a flowchart of the relationships among the different ways of describing matter.
 
-```{figure} ../images/figures/c8130947fc1b8985141d902e0b80ed6c.jpg
+```{figure} ../images/figures/c8130947fc1b8985141d902e0b80ed6c.avif
 :label: fig:ch01:s01:f06
 :alt: "Flowchart. Matter branches into element and compound. These join and branch again into one substance and more than one substance. More than one substance branches into heterogeneous mixture and homogeneous mixture."
 :align: center
@@ -243,7 +243,7 @@ Most people have a morning ritual, a process that they go through every morning 
 These are just a few examples of how chemistry impacts your everyday life. And we haven’t even made it to lunch yet!
 ```
 
-```{figure} ../images/restored/shampoo.jpg
+```{figure} ../images/restored/shampoo.avif
 :label: fig:ch01:s01:f07
 :enumerator: 1.7
 :alt: A green shampoo bottle with a pump dispenser.
@@ -252,9 +252,9 @@ These are just a few examples of how chemistry impacts your everyday life. And w
 
 **Chemistry in Real Life.** Hygiene products, cooked food, and motor vehicles illustrate chemistry in everyday life. Cleaning, cooking, and fuel combustion involve the properties and transformations of matter.
 
-![A cooked breakfast including eggs, beans, toast, and sausages.](../images/restored/breakfast.jpg)
+![A cooked breakfast including eggs, beans, toast, and sausages.](../images/restored/breakfast.avif)
 
-![Cars queued on a highway.](../images/restored/traffic.jpg)
+![Cars queued on a highway.](../images/restored/traffic.avif)
 
 Credits: [Green shampoo bottle — Mezoneni](https://commons.wikimedia.org/wiki/File:Green_shampoo_bottle.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [English breakfast from the Blue Lion Pub — RandomKatze](https://commons.wikimedia.org/wiki/File:English_breakfast_from_the_Blue_Lion_Pub.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en); [Malaysia Federal Highway Traffic Jam — Countryball mys123](https://commons.wikimedia.org/wiki/File:Malaysia_Federal_Highway_Traffic_Jam.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Images resized for the web.
 ```

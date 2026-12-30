@@ -152,7 +152,7 @@ The molar mass in grams of each species is given for each particle. What is the 
 
 A **nuclear reactor** (*An apparatus designed to carefully control the progress of a nuclear reaction and extract the resulting energy for useful purposes.*) is an apparatus designed to carefully control the progress of a nuclear reaction and extract the resulting energy for useful purposes. {ref}`Figure 15.5 "A Diagram of a Nuclear Power Plant for Generating Electricity" <fig:ch15:s05:f01>` shows a simplified diagram of a nuclear reactor. The energy from the controlled nuclear reaction converts water into high-pressure steam, which is used to run turbines that generate electricity.
 
-```{figure} ../images/figures/f8478a077b5e7b45e783a97352a36254.jpg
+```{figure} ../images/figures/f8478a077b5e7b45e783a97352a36254.avif
 :label: fig:ch15:s05:f01
 :alt: "A Diagram of a Nuclear Power Plant for Generating Electricity. The two main components of the power plant are the nuclear reactor itself and the steam-driven turbine and electricity generator."
 :align: center

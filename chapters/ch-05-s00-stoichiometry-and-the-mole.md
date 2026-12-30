@@ -18,7 +18,7 @@ How many laser printers did the administration have to buy? It is rather simple 
 
 (fig:ch05:f01)=
 
-![Outfitting a New Building. In filling a new office building with furniture and equipment, managers do calculations similar to those performed by scientists doing chemical reactions.](../images/figures/564dceb3f67977aab61de147577f23da.jpg)
+![Outfitting a New Building. In filling a new office building with furniture and equipment, managers do calculations similar to those performed by scientists doing chemical reactions.](../images/figures/564dceb3f67977aab61de147577f23da.avif)
 
 *Outfitting a New Building. In filling a new office building with furniture and equipment, managers do calculations similar to those performed by scientists doing chemical reactions.*
 ```

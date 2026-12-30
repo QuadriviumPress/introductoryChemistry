@@ -18,19 +18,19 @@ Among other applications, organic chemistry has had a huge impact on the develop
 
 Consider a molecule with a double bond, such as ethylene:
 
-![16.6 Polymers](../images/figures/aaa0c3c2407028ae1b458659783bcc98.jpg)
+![16.6 Polymers](../images/figures/aaa0c3c2407028ae1b458659783bcc98.avif)
 
 *16.6 Polymers*
 
 Imagine the bond between the carbons opening up and attacking another ethylene molecule:
 
-![16.6 Polymers](../images/figures/0aa3ebf2e768270929bb98fa5d97a56c.jpg)
+![16.6 Polymers](../images/figures/0aa3ebf2e768270929bb98fa5d97a56c.avif)
 
 *16.6 Polymers*
 
 Now imagine further that the second ethylene molecule’s double bond opens up and attacks a third ethylene molecule, which also opens up its double bond and attacks a fourth ethylene molecule, and so forth. The end result is long, virtually endless molecule:
 
-![16.6 Polymers](../images/figures/d2b9f33f0c73b176f2b6686ecaa7d8a1.jpg)
+![16.6 Polymers](../images/figures/d2b9f33f0c73b176f2b6686ecaa7d8a1.avif)
 
 *16.6 Polymers*
 
@@ -38,7 +38,7 @@ This long, almost nonstop molecule is called a **polymer** (*A long molecule mad
 
 Simple polymers are named after their monomers; the ethylene polymer is formally called poly(ethylene), although in common use, the names are used without parentheses: polyethylene. Because adding one monomer to another forms this polymer, polyethylene is an example of a type of polymer called *addition polymers*. {ref}`Figure 16.5 "Some Monomers and Their Addition Polymers" <fig:ch16:s06:f01>` lists some addition polymers and their monomers. One of them, poly(ethylene oxide), results not from the opening of a double bond but the opening of a ring in the monomer; the concept of bonding with other monomers, however, is the same.
 
-```{figure} ../images/figures/4e1bf4492c1bab44aaa486fd7c72a745.jpg
+```{figure} ../images/figures/4e1bf4492c1bab44aaa486fd7c72a745.avif
 :label: fig:ch16:s06:f01
 :alt: "Some Monomers and Their Addition Polymers"
 :align: center
@@ -54,7 +54,7 @@ Some Monomers and Their Addition Polymers
 
 Draw the polymer that results from the polymerization of tetrafluoroethylene.
 
-![16.6 Polymers](../images/figures/4b9fd985782f6eb1b2b561baf7bb3a0d.jpg)
+![16.6 Polymers](../images/figures/4b9fd985782f6eb1b2b561baf7bb3a0d.avif)
 
 *16.6 Polymers*
 ```
@@ -65,7 +65,7 @@ Draw the polymer that results from the polymerization of tetrafluoroethylene.
 
 In the case of this monomer, the double bond opens up and joins to other monomers, just as with ethylene. The polymer that is made has this structure:
 
-![16.6 Polymers](../images/figures/51cfbe9b7f732a5ee8644b5992311d14.jpg)
+![16.6 Polymers](../images/figures/51cfbe9b7f732a5ee8644b5992311d14.avif)
 
 *16.6 Polymers*
 ```
@@ -77,7 +77,7 @@ In the case of this monomer, the double bond opens up and joins to other monomer
 
 Draw the polymer that results from the polymerization of vinyl chloride.
 
-![16.6 Polymers](../images/figures/6273a490571e077f4c5ee835c053d76f.jpg)
+![16.6 Polymers](../images/figures/6273a490571e077f4c5ee835c053d76f.avif)
 
 *16.6 Polymers*
 ```
@@ -86,14 +86,14 @@ Draw the polymer that results from the polymerization of vinyl chloride.
 :label: sol:ball-ch16-s06-n02-ty2
 :class: dropdown
 
-![16.6 Polymers](../images/figures/1d15fed115c103ce78ffb62ad3d73ae5.jpg)
+![16.6 Polymers](../images/figures/1d15fed115c103ce78ffb62ad3d73ae5.avif)
 
 *16.6 Polymers*
 ```
 
 Another type of polymer is the *condensation polymer*, which is a polymer made when two different monomers react together and release some other small molecule as a product. We have already seen an example of this, in the formation of an amide bond:
 
-![16.6 Polymers](../images/figures/2c8947ae4982a916b48bf0fdb5f9a928.jpg)
+![16.6 Polymers](../images/figures/2c8947ae4982a916b48bf0fdb5f9a928.avif)
 
 *16.6 Polymers*
 
@@ -101,7 +101,7 @@ Here, H<sub>2</sub>O is released when the ends of the molecules react to form a 
 
 Related to condensation polymers are the *copolymers*, polymers made from more than one type of monomer. For example, ethylene and propylene can be combined into a polymer that is a mixture of the two monomers. A common form of synthetic rubber called styrene butadiene rubber (SBR) is made from two monomers: styrene and butadiene:
 
-![16.6 Polymers](../images/figures/2419fa8a57836a16208ef631975e5e3b.jpg)
+![16.6 Polymers](../images/figures/2419fa8a57836a16208ef631975e5e3b.avif)
 
 *16.6 Polymers*
 
@@ -111,7 +111,7 @@ The uses of polymers are almost too numerous to consider. Anything that you migh
 
 All the polymers we have considered so far are based on a backbone of (largely) carbon. There is another class of polymers based on a backbone of Si and O atoms; these polymers are called **silicones** (*A polymer based on a silicon and oxygen backbone.*). The Si atoms have organic groups attached to them, so these polymers are still organic. One example of a silicone is as follows:
 
-![16.6 Polymers](../images/figures/14dddd938074257c1b4c3e4676b9ed9e.jpg)
+![16.6 Polymers](../images/figures/14dddd938074257c1b4c3e4676b9ed9e.avif)
 
 *16.6 Polymers*
 
@@ -119,7 +119,7 @@ Silicones are used to make oils and lubricants; they are used as sealants for gl
 
 Some very important biological materials are polymers. Of the three major food groups, polymers are represented in two: proteins and carbohydrates. Proteins are polymers of amino acids, which are monomers that have an amine functional group and a carboxylic acid functional group. These two groups react to make a condensation polymer, forming an amide bond:
 
-![16.6 Polymers](../images/figures/5668ca5db5983520982ccfcc459cfe9a.jpg)
+![16.6 Polymers](../images/figures/5668ca5db5983520982ccfcc459cfe9a.avif)
 
 *16.6 Polymers*
 
@@ -127,19 +127,19 @@ Proteins are formed when hundreds or even thousands of amino acids form amide bo
 
 A *carbohydrate* is a compound that has the general formula C<sub>*n*</sub>(H<sub>2</sub>O)<sub>*n*</sub>. Many carbohydrates are relatively small molecules, such as glucose:
 
-![16.6 Polymers](../images/figures/c9cb949e57232a296c9163dffbb0d677.jpg)
+![16.6 Polymers](../images/figures/c9cb949e57232a296c9163dffbb0d677.avif)
 
 *16.6 Polymers*
 
 Linking hundreds of glucose molecules together makes a relatively common material known as *starch*:
 
-![16.6 Polymers](../images/figures/49053cc2908a2820756fa131fe4aff1b.jpg)
+![16.6 Polymers](../images/figures/49053cc2908a2820756fa131fe4aff1b.avif)
 
 *16.6 Polymers*
 
 Starch is an important source of energy in the human diet. Note how individual glucose units are joined together. They can also be joined together in another way, like this:
 
-![16.6 Polymers](../images/figures/db9f0be096ce8489d41d304f3d2a84cf.jpg)
+![16.6 Polymers](../images/figures/db9f0be096ce8489d41d304f3d2a84cf.avif)
 
 *16.6 Polymers*
 
@@ -201,7 +201,7 @@ Must a monomer have a double bond to make a polymer? Give an example to illustra
 
 Draw the polymer made from this monomer.
 
-![16.6 Polymers](../images/figures/520373a2224c001a3462ed1c54f17aba.jpg)
+![16.6 Polymers](../images/figures/520373a2224c001a3462ed1c54f17aba.avif)
 
 *16.6 Polymers*
 ```
@@ -210,7 +210,7 @@ Draw the polymer made from this monomer.
 :label: sol:ball-ch16-s06-qs01-qd01-qa03
 :class: dropdown
 
-![16.6 Polymers](../images/figures/ebedeeae466249c0f6d840cf0e09d669.jpg)
+![16.6 Polymers](../images/figures/ebedeeae466249c0f6d840cf0e09d669.avif)
 
 *16.6 Polymers*
 ```
@@ -222,7 +222,7 @@ Draw the polymer made from this monomer.
 
 Draw the polymer made from this monomer.
 
-![16.6 Polymers](../images/figures/69dafbbfd6a91bbdb7ead3b717c28fa1.jpg)
+![16.6 Polymers](../images/figures/69dafbbfd6a91bbdb7ead3b717c28fa1.avif)
 
 *16.6 Polymers*
 ```
@@ -280,7 +280,7 @@ List three uses of polymers.
 
 Draw the silicone made from this monomer.
 
-![16.6 Polymers](../images/figures/02a74b8db7e08089362ddd41a78970aa.jpg)
+![16.6 Polymers](../images/figures/02a74b8db7e08089362ddd41a78970aa.avif)
 
 *16.6 Polymers*
 ```
@@ -289,7 +289,7 @@ Draw the silicone made from this monomer.
 :label: sol:ball-ch16-s06-qs01-qd01-qa09
 :class: dropdown
 
-![16.6 Polymers](../images/figures/f005c11868fa4fb705524c6712592f5e.jpg)
+![16.6 Polymers](../images/figures/f005c11868fa4fb705524c6712592f5e.avif)
 
 *16.6 Polymers*
 ```
@@ -301,7 +301,7 @@ Draw the silicone made from this monomer.
 
 Draw the silicone made from this monomer.
 
-![16.6 Polymers](../images/figures/6dcd78e6d43bac056b6e322d8099b00a.jpg)
+![16.6 Polymers](../images/figures/6dcd78e6d43bac056b6e322d8099b00a.avif)
 
 *16.6 Polymers*
 ```

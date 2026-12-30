@@ -21,31 +21,31 @@ There are some common—and important—functional groups that contain elements 
 
 An **amine** (*An organic derivative of ammonia.*) is an organic derivative of ammonia (NH<sub>3</sub>). In amines, one or more of the H atoms in NH<sub>3</sub> is substituted with an organic group. A *primary* amine has one H atom substituted with an R group:
 
-![16.5 Other Functional Groups](../images/figures/0273fc5dc059885d1b59200bd38133e6.jpg)
+![16.5 Other Functional Groups](../images/figures/0273fc5dc059885d1b59200bd38133e6.avif)
 
 *16.5 Other Functional Groups*
 
 A *secondary* amine has two H atoms substituted with R groups:
 
-![16.5 Other Functional Groups](../images/figures/884933274b16760897385d1eb4867795.jpg)
+![16.5 Other Functional Groups](../images/figures/884933274b16760897385d1eb4867795.avif)
 
 *16.5 Other Functional Groups*
 
 A *tertiary* amine has all three H atoms substituted with R group:
 
-![16.5 Other Functional Groups](../images/figures/80f6622721db5299c7e965ef2ccaf6ea.jpg)
+![16.5 Other Functional Groups](../images/figures/80f6622721db5299c7e965ef2ccaf6ea.avif)
 
 *16.5 Other Functional Groups*
 
 Naming simple amines is straightforward: name the R groups as substituents and then add the suffix -*amine*, using numerical suffixes on the substituent names as necessary. This amine
 
-![16.5 Other Functional Groups](../images/figures/adae724460b07411b7bb12927f84f420.jpg)
+![16.5 Other Functional Groups](../images/figures/adae724460b07411b7bb12927f84f420.avif)
 
 *16.5 Other Functional Groups*
 
 is diethylamine (the H atoms on the C atoms are omitted for clarity), while this amine
 
-![16.5 Other Functional Groups](../images/figures/02e03778ad8928022cb2e0d022a68cfc.jpg)
+![16.5 Other Functional Groups](../images/figures/02e03778ad8928022cb2e0d022a68cfc.avif)
 
 *16.5 Other Functional Groups*
 
@@ -58,7 +58,7 @@ is ethyldipropylamine.
 
 Name this amine.
 
-![16.5 Other Functional Groups](../images/figures/23a98f465368722ce52ab454e07ba4dc.jpg)
+![16.5 Other Functional Groups](../images/figures/23a98f465368722ce52ab454e07ba4dc.avif)
 
 *16.5 Other Functional Groups*
 ```
@@ -77,7 +77,7 @@ This amine has a methyl group, an ethyl group, and a propyl group. Listing the n
 
 Name this amine.
 
-![16.5 Other Functional Groups](../images/figures/b47301e1dabb977636dec6f857261e26.jpg)
+![16.5 Other Functional Groups](../images/figures/b47301e1dabb977636dec6f857261e26.avif)
 
 *16.5 Other Functional Groups*
 ```
@@ -91,7 +91,7 @@ triethylamine
 
 As with NH<sub>3</sub>, the N atom in amines can accept a proton onto the lone electron pair on the N atom. That is, amines act as Brønsted-Lowry bases (i.e., proton acceptors):
 
-![16.5 Other Functional Groups](../images/figures/d11b9767344a26c007cfc12cdbb6ebf1.jpg)
+![16.5 Other Functional Groups](../images/figures/d11b9767344a26c007cfc12cdbb6ebf1.avif)
 
 *16.5 Other Functional Groups*
 
@@ -99,7 +99,7 @@ As with NH<sub>3</sub>, the N atom in amines can accept a proton onto the lone e
 
 Because no amine is presented in {ref}`Table 12.2 "Strong Acids and Bases" <tbl:ch12:s04:t01>`, all amines are weak bases. The weakness of amines is about as the same as that for carboxylic acids. N-containing organic compounds are very common in nature, and they all act as weak bases. Some of these compounds have rather complicated structures. {ref}`Figure 16.4 "Some Naturally Occurring N-Containing Compounds" <fig:ch16:s05:s01:f01>` shows some N-containing substances that you may recognize.
 
-```{figure} ../images/figures/132b9426635c7730e64bfee28b5eae2a.jpg
+```{figure} ../images/figures/132b9426635c7730e64bfee28b5eae2a.avif
 :label: fig:ch16:s05:s01:f01
 :alt: "Some Naturally Occurring N-Containing Compounds. Nitrogen-containing compounds occur frequently in nature. Here are some that you might encounter in the course of your everyday life."
 :align: center
@@ -110,13 +110,13 @@ Some Naturally Occurring N-Containing Compounds. Nitrogen-containing compounds o
 
 An **amide** (*A functional group that is the combination of the amine and carbonyl functional groups.*) functional group is a combination of an amine group and a carbonyl group:
 
-![16.5 Other Functional Groups](../images/figures/327421deedf09623f4c6424f6a4fa0c5.jpg)
+![16.5 Other Functional Groups](../images/figures/327421deedf09623f4c6424f6a4fa0c5.avif)
 
 *16.5 Other Functional Groups*
 
 Amides are actually formed by bringing together an amine-containing molecule and a carboxylic acid-containing molecule. A molecule of H<sub>2</sub>O is lost, much like when an ester forms:
 
-![16.5 Other Functional Groups](../images/figures/95df3a13df814053cc895e3a51c766e1.jpg)
+![16.5 Other Functional Groups](../images/figures/95df3a13df814053cc895e3a51c766e1.avif)
 
 *16.5 Other Functional Groups*
 
@@ -136,13 +136,13 @@ Draw the structure of the amide formed by the combination of ethylamine and buta
 
 The structures of ethylamine and butanoic acid are as follows:
 
-![16.5 Other Functional Groups](../images/figures/b3904aebb7cb98a9fc049e68604b52bc.jpg)
+![16.5 Other Functional Groups](../images/figures/b3904aebb7cb98a9fc049e68604b52bc.avif)
 
 *16.5 Other Functional Groups*
 
 When they come together to make an amide, an H<sub>2</sub>O molecule is lost, and the N of the amine group bonds to the C of the carboxyl group. The resulting molecule is as follows:
 
-![16.5 Other Functional Groups](../images/figures/ff23d432016a4911f55e52c8a9195ba2.jpg)
+![16.5 Other Functional Groups](../images/figures/ff23d432016a4911f55e52c8a9195ba2.avif)
 
 *16.5 Other Functional Groups*
 ```
@@ -159,7 +159,7 @@ Draw the structure of the amide formed by the combination of methylamine and for
 :label: sol:ball-ch16-s05-s01-n02-ty2
 :class: dropdown
 
-![16.5 Other Functional Groups](../images/figures/44f897c7a1f6a7fdf9ca2780db16e612.jpg)
+![16.5 Other Functional Groups](../images/figures/44f897c7a1f6a7fdf9ca2780db16e612.avif)
 
 *16.5 Other Functional Groups*
 ```
@@ -176,25 +176,25 @@ $$
 
 The sulfur analog of an alcohol is called a **thiol** (*The sulfur analog of an alcohol.*). The formal way of naming a thiol is similar to that of alcohols, except that instead of using the suffix -*ol*, you use -*thiol* as the suffix. The following illustrates thiol nomenclature:
 
-![16.5 Other Functional Groups](../images/figures/1f52be01877da74c804ae0013330c63e.jpg)
+![16.5 Other Functional Groups](../images/figures/1f52be01877da74c804ae0013330c63e.avif)
 
 *16.5 Other Functional Groups*
 
 An older system uses the word *mercaptan* in naming simple thiols, much like the word *alcohol* is used with small alcohols. These thiols can also be named like this:
 
-![16.5 Other Functional Groups](../images/figures/b001223ca1355c4496378150e2514b8d.jpg)
+![16.5 Other Functional Groups](../images/figures/b001223ca1355c4496378150e2514b8d.avif)
 
 *16.5 Other Functional Groups*
 
 Many thiols have strong, objectionable odors; indeed, the spray from skunks is composed of thiols and is detectable by the human nose at concentrations less than 10 ppb. Because natural gas is odorless, thiols are intentionally added to natural gas—at very low levels, of course—so that gas leaks can be more easily detected. Not all thiols have objectionable odors; this thiol is responsible for the odor of grapefruit:
 
-![16.5 Other Functional Groups](../images/figures/d906b955f9a0e90eba1deb719c82d45c.jpg)
+![16.5 Other Functional Groups](../images/figures/d906b955f9a0e90eba1deb719c82d45c.avif)
 
 *16.5 Other Functional Groups*
 
 One amino acid that is a thiol is cysteine:
 
-![16.5 Other Functional Groups](../images/figures/e1d545fdea322f4580aa1ede6360d07a.jpg)
+![16.5 Other Functional Groups](../images/figures/e1d545fdea322f4580aa1ede6360d07a.avif)
 
 *16.5 Other Functional Groups*
 
@@ -256,13 +256,13 @@ What are the structure and name of the smallest thiol?
 
 Identify each compound as a primary, secondary, or tertiary amine.
 
-a. ![16.5 Other Functional Groups](../images/figures/352cc7cc23efde39d9e327b280d30c7d.jpg)
+a. ![16.5 Other Functional Groups](../images/figures/352cc7cc23efde39d9e327b280d30c7d.avif)
 
    *16.5 Other Functional Groups*
-b. ![16.5 Other Functional Groups](../images/figures/98a247a0959e4744de86b71e5003692f.jpg)
+b. ![16.5 Other Functional Groups](../images/figures/98a247a0959e4744de86b71e5003692f.avif)
 
    *16.5 Other Functional Groups*
-c. ![16.5 Other Functional Groups](../images/figures/06c864d4bba15d3e5fc0758190c4cdb7.jpg)
+c. ![16.5 Other Functional Groups](../images/figures/06c864d4bba15d3e5fc0758190c4cdb7.avif)
 
    *16.5 Other Functional Groups*
 ```
@@ -283,13 +283,13 @@ c. secondary
 
 Identify each compound as a primary, secondary, or tertiary amine.
 
-a. ![16.5 Other Functional Groups](../images/figures/733851a7ddc349e1b5b20b8be73174f5.jpg)
+a. ![16.5 Other Functional Groups](../images/figures/733851a7ddc349e1b5b20b8be73174f5.avif)
 
    *16.5 Other Functional Groups*
-b. ![16.5 Other Functional Groups](../images/figures/cf8a50371cf06d190f29034aaf2ade5f.jpg)
+b. ![16.5 Other Functional Groups](../images/figures/cf8a50371cf06d190f29034aaf2ade5f.avif)
 
    *16.5 Other Functional Groups*
-c. ![16.5 Other Functional Groups](../images/figures/61303391269e24a031b5755f3097a8eb.jpg)
+c. ![16.5 Other Functional Groups](../images/figures/61303391269e24a031b5755f3097a8eb.avif)
 
    *16.5 Other Functional Groups*
 ```
@@ -326,10 +326,10 @@ Write the chemical reaction between each amine in Exercise 4 and HNO<sub>3</sub>
 
 Name each amine.
 
-a. ![16.5 Other Functional Groups](../images/figures/5bde190572b56c49ece777bfbd3991f1.jpg)
+a. ![16.5 Other Functional Groups](../images/figures/5bde190572b56c49ece777bfbd3991f1.avif)
 
    *16.5 Other Functional Groups*
-b. ![16.5 Other Functional Groups](../images/figures/df5d31f172cfbdf5744dae89fb4e262d.jpg)
+b. ![16.5 Other Functional Groups](../images/figures/df5d31f172cfbdf5744dae89fb4e262d.avif)
 
    *16.5 Other Functional Groups*
 ```
@@ -349,10 +349,10 @@ b. phenylamine
 
 Name each amine.
 
-a. ![16.5 Other Functional Groups](../images/figures/589561095ee3cf38adebf1cc02b3bb26.jpg)
+a. ![16.5 Other Functional Groups](../images/figures/589561095ee3cf38adebf1cc02b3bb26.avif)
 
    *16.5 Other Functional Groups*
-b. ![16.5 Other Functional Groups](../images/figures/053255084b92d137a525aa35c68d5b73.jpg)
+b. ![16.5 Other Functional Groups](../images/figures/053255084b92d137a525aa35c68d5b73.avif)
 
    *16.5 Other Functional Groups*
 ```
@@ -364,7 +364,7 @@ b. ![16.5 Other Functional Groups](../images/figures/053255084b92d137a525aa35c68
 
 A *peptide* is a short chain of amino acids connected by amide bonds. How many amide bonds are present in this peptide?
 
-![16.5 Other Functional Groups](../images/figures/70d91956cea4785adde4e9cf5fa1a0c0.jpg)
+![16.5 Other Functional Groups](../images/figures/70d91956cea4785adde4e9cf5fa1a0c0.avif)
 
 *16.5 Other Functional Groups*
 ```
@@ -383,7 +383,7 @@ two
 
 How many amide bonds are present in this peptide? (See Exercise 9 for the definition of a peptide.)
 
-![16.5 Other Functional Groups](../images/figures/70b1a52ab0edfa090434054a6b2b4ed7.jpg)
+![16.5 Other Functional Groups](../images/figures/70b1a52ab0edfa090434054a6b2b4ed7.avif)
 
 *16.5 Other Functional Groups*
 ```
@@ -400,7 +400,7 @@ Draw the backbone structure of the amide formed by reacting propylamine with pro
 :label: sol:ball-ch16-s05-qs01-qd01-qa11
 :class: dropdown
 
-![16.5 Other Functional Groups](../images/figures/f09421d18f49f6a83fb00c212aaeeb45.jpg)
+![16.5 Other Functional Groups](../images/figures/f09421d18f49f6a83fb00c212aaeeb45.avif)
 
 *16.5 Other Functional Groups*
 ```
@@ -420,7 +420,7 @@ Draw the backbone structure of the amide formed by reacting hexylamine with etha
 
 Name each thiol using the -*thiol* suffix.
 
-a. ![16.5 Other Functional Groups](../images/figures/b342237d14f880ad24dac03ada291fb5.jpg)
+a. ![16.5 Other Functional Groups](../images/figures/b342237d14f880ad24dac03ada291fb5.avif)
 
    *16.5 Other Functional Groups*
 b. C<sub>4</sub>H<sub>9</sub>–SH
@@ -454,7 +454,7 @@ One component of skunk spray is 3-methyl-1-butanethiol. Draw its structure. (The
 :label: sol:ball-ch16-s05-qs01-qd01-qa15
 :class: dropdown
 
-![16.5 Other Functional Groups](../images/figures/e54605d896522fb5718e91f76536bd70.jpg)
+![16.5 Other Functional Groups](../images/figures/e54605d896522fb5718e91f76536bd70.avif)
 
 *16.5 Other Functional Groups*
 ```

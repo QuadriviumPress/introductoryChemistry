@@ -19,7 +19,7 @@ Having said that, it has been estimated that as much as 5% of expenditures in th
 Corrosion is an example of the type of chemical reaction discussed in this chapter. Although we usually think of corrosion as bad, the reaction it typifies can actually be put to good use.
 ```
 
-```{figure} ../images/restored/rusted-bridge.jpg
+```{figure} ../images/restored/rusted-bridge.avif
 :label: fig:ch14:rusted-bridge
 :enumerated: false
 :alt: A railway bridge with rust-colored steel girders above a road.

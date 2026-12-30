@@ -20,7 +20,7 @@ The solid phase has several characteristics. First, solids maintain their shape.
 
 Solids may also demonstrate a variety of properties. For example, many metals can be beaten into thin sheets or drawn into wires, while compounds such as NaCl will shatter if they are struck. Some metals, such as sodium and potassium, are rather soft, while some solids, such as diamond, are very hard and can easily scratch other substances. Appearances differ as well: most metals are shiny and silvery, but sulfur (a nonmetal) is yellow, and ionic compounds can take on a rainbow of colors. Solid metals conduct electricity and heat, while ionic solids do not. Many solids are opaque, but some are transparent. Some dissolve in water, but some do not. {ref}`Figure 10.13 "Properties of Solids" <fig:ch10:s04:f01>` shows two solids that exemplify the similar and dissimilar properties of solids.
 
-```{figure} ../images/figures/bcb1653087c7a917e9e7176e915d1461.jpg
+```{figure} ../images/figures/bcb1653087c7a917e9e7176e915d1461.avif
 :label: fig:ch10:s04:f01
 :alt: "Properties of Solids. (a) Sodium metal is silvery, soft, and opaque and conducts electricity and heat well. (b) NaCl is transparent, hard, and colorless and does not conduct electricity or heat well in the solid state. These two substances illustrate the range of properties that solids can have."
 :align: center
@@ -37,7 +37,7 @@ There is only one type of amorphous solid. However, there are several different 
 
 An **ionic solid** (*A crystalline solid composed of ions.*) is a crystalline solid composed of ions (even if the ions are polyatomic). NaCl is an example of an ionic solid ({ref}`Figure 10.14 "An Ionic Solid" <fig:ch10:s04:f02>`). The Na<sup>+</sup> ions and Cl<sup>−</sup> ions alternate in three dimensions, repeating a pattern that goes on throughout the sample. The ions are held together by the attraction of opposite charges—a very strong force. Hence most ionic solids have relatively high melting points; for example, the melting point of NaCl is 801°C. Ionic solids are typically very brittle. To break them, the very strong ionic attractions need to be broken; a displacement of only about 1 × 10<sup>−10</sup> m will move ions next to ions of the same charge, which results in repulsion. Ionic solids do not conduct electricity in their solid state; however, in the liquid state and when dissolved in some solvent, they do conduct electricity. This fact originally promoted the idea that some substances exist as ionic particles.
 
-```{figure} ../images/figures/32228c8ed14cc1fa9655ab90c5b33a19.jpg
+```{figure} ../images/figures/32228c8ed14cc1fa9655ab90c5b33a19.avif
 :label: fig:ch10:s04:f02
 :alt: "An Ionic Solid. NaCl is a solid composed of a three-dimensional array of alternating Na+ ions (green) and Cl− ions (purple) held together by the attraction of opposite charges."
 :align: center
@@ -48,7 +48,7 @@ An Ionic Solid. NaCl is a solid composed of a three-dimensional array of alterna
 
 A **molecular solid** (*A crystalline solid whose components are covalently bonded molecules.*) is a crystalline solid whose components are covalently bonded molecules. Many molecular substances, especially when carefully solidified from the liquid state, form solids where the molecules line up with a regular fashion similar to an ionic crystal, but they are composed of molecules instead of ions. Because the intermolecular forces between molecules are typically less strong than in ionic solids, molecular solids typically melt at lower temperatures and are softer than ionic solids. Ice is an example of a molecular solid. In the solid state, the molecules line up in a regular pattern ({ref}`Figure 10.15 "Molecular Solids" <fig:ch10:s04:f03>`). Some very large molecules, such as biological molecules, will form crystals only if they are very carefully solidified from the liquid state or, more usually, from a dissolved state; otherwise, they will form amorphous solids.
 
-```{figure} ../images/figures/b847b1575c9c606b303a6e840551263f.jpg
+```{figure} ../images/figures/b847b1575c9c606b303a6e840551263f.avif
 :label: fig:ch10:s04:f03
 :alt: "Molecular Solids. Water molecules line up in a regular pattern to form molecular solids. The dotted lines show how the polar O–H covalent bonds in one molecule engage in hydrogen bonding with other molecules. The O atoms are red, and the H atoms are white."
 :align: center
@@ -59,7 +59,7 @@ Molecular Solids. Water molecules line up in a regular pattern to form molecular
 
 Some solids are composed of atoms of one or more elements that are covalently bonded together in a seemingly never-ending fashion. Such solids are called **covalent network solids** (*A crystalline solid composed of atoms of one or more elements that are covalently bonded together in a seemingly never-ending fashion.*). Each piece of the substance is essentially one huge molecule, as the covalent bonding in the crystal extends throughout the entire crystal. The two most commonly known covalent network solids are carbon in its diamond form and silicon dioxide (SiO<sub>2</sub>). {ref}`Figure 10.16 "Covalent Network Solids" <fig:ch10:s04:f04>` shows the bonding in a covalent network solid. Generally, covalent network solids are poor conductors of electricity, although their ability to conduct heat is variable: diamond is one of the most thermally conductive substances known, while SiO<sub>2</sub> is about 100 times less thermally conductive. Most covalent network solids are very hard, as exemplified by diamond, which is the hardest known substance. Covalent network solids have high melting points by virtue of their network of covalent bonds, all of which would have to be broken for them to transform into a liquid. Indeed, covalent network solids are among the highest-melting substances known: the melting point of diamond is over 3,500°C, while the melting point of SiO<sub>2</sub> is around 1,650°C. These characteristics are explained by the network of covalent bonds throughout the sample.
 
-```{figure} ../images/figures/85b4f14eb260170756c885709a9a5bb4.jpg
+```{figure} ../images/figures/85b4f14eb260170756c885709a9a5bb4.avif
 :label: fig:ch10:s04:f04
 :alt: "Covalent Network Solids. Diamond is a covalent network solid, with each C atom making four covalent bonds to four other C atoms. A diamond is essentially one huge molecule."
 :align: center
@@ -121,7 +121,7 @@ The other two rocks we eat are related: sodium bicarbonate (NaHCO<sub>3</sub>) a
 NaHCO<sub>3</sub> is also known as baking soda, which is used in many baked goods. Na<sub>2</sub>CO<sub>3</sub> is used in foods to regulate the acid balance. It is also used in laundry (where it is called washing soda) to interact with other ions in water that tend to reduce detergent efficiency.
 ```
 
-```{figure} ../images/restored/salt-ponds.jpg
+```{figure} ../images/restored/salt-ponds.avif
 :label: fig:ch10:salt-production
 :enumerated: false
 :alt: Salt evaporation ponds near Swakopmund, Namibia.

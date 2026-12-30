@@ -106,7 +106,7 @@ $$
 
 You need to determine how to evaluate the above expression on your calculator. Ask your instructor if you have any questions. The other issue that concerns us here is significant figures. Because the number(s) before the decimal point in a logarithm relate to the power on 10, the number of digits *after* the decimal point is what determines the number of significant figures in the final answer:
 
-![12.6 The pH Scale](../images/figures/fa128b489345bee29deadc0eb3b6fd74.jpg)
+![12.6 The pH Scale](../images/figures/fa128b489345bee29deadc0eb3b6fd74.avif)
 
 *12.6 The pH Scale*
 

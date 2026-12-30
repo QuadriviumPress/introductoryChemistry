@@ -16,7 +16,7 @@ title: "8.1 Light"
 
 What we know as light is more properly called *electromagnetic radiation*. We know from experiments that light acts as a wave. As such, it can be described as having a frequency and a wavelength. The **wavelength** (*The distance between corresponding points in two adjacent light cycles.*) of light is the distance between corresponding points in two adjacent light cycles, and the **frequency** (*The number of cycles of light that pass a given point in one second.*) of light is the number of cycles of light that pass a given point in one second. Wavelength is typically represented by λ, the lowercase Greek letter *lambda*, while frequency is represented by ν, the lowercase Greek letter *nu* (although it looks like a Roman “vee,” it is actually the Greek equivalent of the letter “en”). Wavelength has units of length (meters, centimeters, etc.), while frequency has units of *per second*, written as s<sup>−1</sup> and sometimes called a *hertz* (Hz). {ref}`Figure 8.1 "Characteristics of Light Waves" <fig:ch08:s01:f01>` shows how these two characteristics are defined.
 
-```{figure} ../images/figures/719829945b6fab2fd3871fbffb7189d6.jpg
+```{figure} ../images/figures/719829945b6fab2fd3871fbffb7189d6.avif
 :label: fig:ch08:s01:f01
 :alt: "Characteristics of Light Waves. Light acts as a wave and can be described by a wavelength λ and a frequency ν."
 :align: center
@@ -131,7 +131,7 @@ Because a light wave behaves like a little particle of energy, light waves have 
 
 Wavelengths, frequencies, and energies of light span a wide range; the entire range of possible values for light is called the **electromagnetic spectrum** (*The full span of the possible wavelengths, frequencies, and energies of light.*). We are mostly familiar with visible light, which is light having a wavelength range between about 400 nm and 700 nm. Light can have much longer and much shorter wavelengths than this, with corresponding variations in frequency and energy. {ref}`Figure 8.2 "The Electromagnetic Spectrum" <fig:ch08:s01:f02>` shows the entire electromagnetic spectrum and how certain regions of the spectrum are labeled. You may already be familiar with some of these regions; they are all light—with different frequencies, wavelengths, and energies.
 
-```{figure} ../images/figures/899f109376d5dfc6ee9209e950ded122.jpg
+```{figure} ../images/figures/899f109376d5dfc6ee9209e950ded122.avif
 :label: fig:ch08:s01:f02
 :alt: "The Electromagnetic Spectrum. The electromagnetic spectrum, with its various regions labeled. The borders of each region are approximate."
 :align: center

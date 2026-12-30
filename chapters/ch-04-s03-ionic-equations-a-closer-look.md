@@ -24,7 +24,7 @@ $$
 
 When NaCl dissolves in water, the ions separate and go their own way in solution; the ions are now written with their respective charges, and the (aq) phase label emphasizes that they are dissolved ({ref}`Figure 4.3 "Ionic Solutions" <fig:ch04:s03:f01>`). This process is called **dissociation** (*The process of an ionic compound separating into ions when it dissolves.*); we say that the ions *dissociate*.
 
-```{figure} ../images/figures/6e708713b90a8d80f5be48d8089eecbe.jpg
+```{figure} ../images/figures/6e708713b90a8d80f5be48d8089eecbe.avif
 :label: fig:ch04:s03:f01
 :alt: "Ionic Solutions. When an ionic compound dissociates in water, water molecules surround each ion and separate it from the rest of the solid. Each ion goes its own way in solution."
 :align: center
@@ -212,7 +212,7 @@ One place where solubility is important is in the tank-type water heater found i
 Another place where solubility versus insolubility is an issue is the Grand Canyon. We usually think of rock as insoluble. But it is actually ever so slightly soluble. This means that over a period of about two billion years, the Colorado River carved rock from the surface by slowly dissolving it, eventually generating a spectacular series of gorges and canyons. And all because of solubility!
 ```
 
-```{figure} ../images/restored/water-heater.jpg
+```{figure} ../images/restored/water-heater.avif
 :label: fig:ch04:water-heater
 :enumerated: false
 :alt: A cylindrical domestic water-heater tank installed in a utility closet.
@@ -224,7 +224,7 @@ Another place where solubility versus insolubility is an issue is the Grand Cany
 Credits: [Domestic water heater in Oak Hill, Virginia — Famartin](https://commons.wikimedia.org/wiki/File:2022-05-22_13_31_45_The_water_heater_closet_in_a_house_along_Tranquility_Court_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Images resized for the web.
 ```
 
-```{figure} ../images/restored/grand-canyon.jpg
+```{figure} ../images/restored/grand-canyon.avif
 :label: fig:ch04:grand-canyon
 :enumerated: false
 :alt: The Colorado River winding among the rock layers of the Grand Canyon.

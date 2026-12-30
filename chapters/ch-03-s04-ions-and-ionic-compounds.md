@@ -114,7 +114,7 @@ Chemical formulas for ionic compounds are called **ionic formulas** (*The chemic
 
 For example, consider the ionic compound between Na<sup>+</sup> and Cl<sup>−</sup>. Each ion has a single charge, one positive and one negative, so we need only one ion of each to balance the overall charge. When writing the ionic formula, we follow two additional conventions: (1) write the formula for the cation first and the formula for the anion next, but (2) do not write the charges on the ions. Thus, for the compound between Na<sup>+</sup> and Cl<sup>−</sup>, we have the ionic formula NaCl ({ref}`Figure 3.5 "NaCl = Table Salt" <fig:ch03:s04:f01>`). The formula Na<sub>2</sub>Cl<sub>2</sub> also has balanced charges, but the convention is to use the lowest ratio of ions, which would be one of each. (Remember from our conventions for writing formulas that we don’t write a 1 subscript if there is only one atom of a particular element present.) For the ionic compound between magnesium cations (Mg<sup>2+</sup>) and oxide anions (O<sup>2−</sup>), again we need only one of each ion to balance the charges. By convention, the formula is MgO.
 
-```{figure} ../images/restored/fig-3-5.jpg
+```{figure} ../images/restored/fig-3-5.avif
 :label: fig:ch03:s04:f01
 :enumerator: 3.5
 :alt: A magnified sodium chloride crystal with angular surface features.
@@ -334,7 +334,7 @@ The use of so many sodium compounds in prepared and processed foods has alarmed 
 
 (fig:ch03:s04:f02)=
 
-![Food labels include the amount of sodium per serving. This particular label shows that there are 75 mg of sodium in one serving of this particular food item.](../images/figures/580666c107cbbbe244b866735e556dd7.jpg)
+![Food labels include the amount of sodium per serving. This particular label shows that there are 75 mg of sodium in one serving of this particular food item.](../images/figures/580666c107cbbbe244b866735e556dd7.avif)
 
 *Food labels include the amount of sodium per serving. This particular label shows that there are 75 mg of sodium in one serving of this particular food item.*
 ```

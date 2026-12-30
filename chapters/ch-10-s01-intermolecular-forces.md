@@ -19,7 +19,7 @@ What forces define intermolecular interactions? There are several. A force prese
 
 Molecules with a permanent dipole moment experience **dipole-dipole interactions** (*An intermolecular force caused by molecules with a permanent dipole.*), which are generally stronger than dispersion forces if all other things are equal. The oppositely charged ends of a polar molecule, which have partial charges on them, attract each other ({ref}`Figure 10.1 "Dipole-Dipole Interactions" <fig:ch10:s01:f01>`). Thus a polar molecule such CH<sub>2</sub>Cl<sub>2</sub> has a significantly higher boiling point (313 K, or 40°C) than a nonpolar molecule like CF<sub>4</sub> (145 K, or −128°C), even though it has a lower molar mass (85 g/mol vs. 88 g/mol).
 
-```{figure} ../images/figures/80cbd86b0f980c19c302cac2baf15a84.jpg
+```{figure} ../images/figures/80cbd86b0f980c19c302cac2baf15a84.avif
 :label: fig:ch10:s01:f01
 :alt: "Dipole-Dipole Interactions. Oppositely charged ends of polar molecules attract each other."
 :align: center
@@ -30,7 +30,7 @@ Dipole-Dipole Interactions. Oppositely charged ends of polar molecules attract e
 
 An unusually strong form of dipole-dipole interaction is called **hydrogen bonding** (*The very strong interaction between molecules due to H atoms being bonded to N, O, or F atoms.*). Hydrogen bonding is found in molecules with an H atom bonded to an N atom, an O atom, or an F atom. Such covalent bonds are very polar, and the dipole-dipole interaction between these bonds in two or more molecules is strong enough to create a new category of intermolecular force. Hydrogen bonding is the reason water has unusual properties. For such a small molecule (its molar mass is only 18 g/mol), H<sub>2</sub>O has relatively high melting and boiling points. Its boiling point is 373 K (100°C), while the boiling point of a similar molecule, H<sub>2</sub>S, is 213 K (−60°C). This is because H<sub>2</sub>O molecules experience hydrogen bonding, while H<sub>2</sub>S molecules do not. This strong attraction between H<sub>2</sub>O molecules requires additional energy to separate the molecules in the condensed phase, so its boiling point is higher than would be expected. Hydrogen bonding is also responsible for water’s ability as a solvent, its high heat capacity, and its ability to expand when freezing; the molecules line up in such a way that there is extra space between the molecules, increasing its volume in the solid state ({ref}`Figure 10.2 "Hydrogen Bonding" <fig:ch10:s01:f02>`).
 
-```{figure} ../images/figures/30e252771debb37fad7fc5cbc1c405ae.jpg
+```{figure} ../images/figures/30e252771debb37fad7fc5cbc1c405ae.avif
 :label: fig:ch10:s01:f02
 :alt: "Hydrogen Bonding. When water solidifies, hydrogen bonding between the molecules forces the molecules to line up in a way that creates empty space between the molecules, increasing the overall volume of the solid. This is why ice is less dense than liquid water."
 :align: center
@@ -206,7 +206,7 @@ a. C<sub>10</sub>H<sub>22</sub>
 b. HF
 c. glucose
 
-![10.1 Intermolecular Forces](../images/figures/7f79b1b82a5b1f6fc33306f9463bed73.jpg)
+![10.1 Intermolecular Forces](../images/figures/7f79b1b82a5b1f6fc33306f9463bed73.avif)
 
 *10.1 Intermolecular Forces*
 ```

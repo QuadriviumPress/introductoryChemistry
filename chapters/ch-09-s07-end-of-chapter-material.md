@@ -68,7 +68,7 @@ P<sub>2</sub> is not a stable form of phosphorus, but if it were, what would be 
 
 It would be like N<sub>2</sub>:
 
-![9.7 End-of-Chapter Material](../images/figures/7ea430956f4e5fbfc567ae06549e3789.jpg)
+![9.7 End-of-Chapter Material](../images/figures/7ea430956f4e5fbfc567ae06549e3789.avif)
 
 *9.7 End-of-Chapter Material*
 ```
@@ -93,7 +93,7 @@ What are the Lewis electron dot diagrams of SO<sub>2</sub>, SO<sub>3</sub>, and 
 :label: sol:ball-ch09-s07-qs01-qd01-qa07
 :class: dropdown
 
-![9.7 End-of-Chapter Material](../images/figures/624dd1cc1c5fc7d7cd46932935a4c0d7.jpg)
+![9.7 End-of-Chapter Material](../images/figures/624dd1cc1c5fc7d7cd46932935a4c0d7.avif)
 
 *9.7 End-of-Chapter Material*
 ```

@@ -16,12 +16,12 @@ Having to carry its own fuel puts a lot of mass burden on an engine in space. Th
 
 (fig:ch07:f02)=
 
-![Ion drives have low thrust but high efficiency. They have already been used on several space missions, including NASA’s *Deep Space 1* spacecraft and Japan’s *Hayabusa* asteroid sampling probe.](../images/figures/348869e4508bf80e0850fd94204ea4fd.jpg)
+![Ion drives have low thrust but high efficiency. They have already been used on several space missions, including NASA’s *Deep Space 1* spacecraft and Japan’s *Hayabusa* asteroid sampling probe.](../images/figures/348869e4508bf80e0850fd94204ea4fd.avif)
 
 *Ion drives have low thrust but high efficiency. They have already been used on several space missions, including NASA’s *Deep Space 1* spacecraft and Japan’s *Hayabusa* asteroid sampling probe.*
 ```
 
-```{figure} ../images/restored/saturn-v.jpg
+```{figure} ../images/restored/saturn-v.avif
 :label: fig:ch07:saturn-v
 :enumerated: false
 :alt: A Saturn V rocket launching Apollo 11 with flame and exhaust beneath its engines.

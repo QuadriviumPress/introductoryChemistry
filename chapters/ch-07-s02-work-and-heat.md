@@ -31,7 +31,7 @@ $$
 
 and can be positive or negative, depending on whether *V*<sub>final</sub> is larger (is expanding) or smaller (is contracting) than *V*<sub>initial</sub>. The negative sign in the equation for work is important and implies that as volume expands (Δ*V* is positive), the gas in the system is *losing* energy as work. On the other hand, if the gas is contracting, Δ*V* is negative, and the two negative signs make the work positive, so energy is being added to the system.
 
-```{figure} ../images/figures/efdb6de28bfe8ea6defac3c0c836b602.jpg
+```{figure} ../images/figures/efdb6de28bfe8ea6defac3c0c836b602.avif
 :label: fig:ch07:s02:f01
 :alt: "Volume versus Pressure. When a gas expands against an external pressure, the gas does work."
 :align: center

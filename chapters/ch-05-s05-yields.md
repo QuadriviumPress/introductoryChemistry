@@ -90,7 +90,7 @@ Even purifications of complex molecules into drug-quality purity are subject to 
 That is, only about *one-fourteenth* of the original material was turned into the purified drug. This gives you one reason why some drugs are so expensive; a lot of material is lost in making a high-purity pharmaceutical.
 ```
 
-```{figure} ../images/restored/albuterol-inhaler.jpg
+```{figure} ../images/restored/albuterol-inhaler.avif
 :label: fig:ch05:albuterol
 :enumerated: false
 :alt: An albuterol inhaler and its removable medicine canister.

@@ -19,7 +19,7 @@ When particles of smoke from a fire enter the smoke detector, they interfere wit
 Although radioactive, the americium in a smoke detector is embedded in plastic and is not harmful unless the plastic package is taken apart, which is unlikely. Although many people have an unfounded fear of radioactivity, smoke detectors save thousands of lives every year.
 ```
 
-```{figure} ../images/restored/smoke-alarm.jpg
+```{figure} ../images/restored/smoke-alarm.avif
 :label: fig:ch15:smoke-alarm
 :enumerated: false
 :alt: The interior of an ionization smoke alarm showing its circuit board and battery.

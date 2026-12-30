@@ -156,7 +156,7 @@ A personal dosimeter measures radiation received by its wearer. Film badges prov
 
 Another means of detecting radioactivity is an electrical device called a **Geiger counter** (*An electrical device that detects radioactivity.*) ({ref}`Figure 15.2 "Detecting Radioactivity" <fig:ch15:s03:f01>`). It contains a gas-filled chamber with a thin membrane on one end that allows radiation emitted from radioactive nuclei to enter the chamber and knock electrons off atoms of gas (usually argon). The presence of electrons and positively charged ions causes a small current, which is detected by the Geiger counter and converted to a signal on a meter or, commonly, an audio circuit to produce an audible “click.”
 
-```{figure} ../images/restored/fig-15-2.jpg
+```{figure} ../images/restored/fig-15-2.avif
 :label: fig:ch15:s03:f01
 :enumerator: 15.2
 :alt: A portable Geiger counter with a meter and a connected detector probe.

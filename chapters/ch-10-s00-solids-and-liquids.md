@@ -17,7 +17,7 @@ Liquids flow when a small force is placed on them, even if only very slowly. Sol
 Glass is a solid at room temperature. Don’t let anyone tell you otherwise!
 ```
 
-```{figure} ../images/restored/window-cleaner.jpg
+```{figure} ../images/restored/window-cleaner.avif
 :label: fig:ch10:window-glass
 :enumerated: false
 :alt: A worker using ropes while cleaning glass windows on a building.

@@ -277,7 +277,7 @@ The nonpolar end dominates intermolecular forces when *n* is large.
 
 Glucose has the following structure:
 
-![11.1 Some Definitions](../images/figures/af5597fefc897fbced6a462ad4942053.jpg)
+![11.1 Some Definitions](../images/figures/af5597fefc897fbced6a462ad4942053.avif)
 
 *11.1 Some Definitions*
 

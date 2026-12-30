@@ -38,7 +38,7 @@ Although the word *atom* comes from a Greek word that means “indivisible,” w
 
 How are these particles arranged in atoms? They are not arranged at random. Experiments by Ernest Rutherford in England in the 1910s pointed to a **nuclear model** (*The model of an atom that has the protons and neutrons in a central nucleus with the electrons in orbit about the nucleus.*) of the atom. The relatively massive protons and neutrons are collected in the center of an atom, in a region called the **nucleus** (*The center of an atom that contains protons and neutrons.*) of the atom (plural *nuclei*). The electrons are outside the nucleus and spend their time orbiting in space about the nucleus. (See {ref}`Figure 3.1 "The Structure of the Atom" <fig:ch03:s01:f01>`.)
 
-```{figure} ../images/figures/aa75bfb8bf80d005723102d8be134e17.jpg
+```{figure} ../images/figures/aa75bfb8bf80d005723102d8be134e17.avif
 :label: fig:ch03:s01:f01
 :alt: "The Structure of the Atom. Atoms have protons and neutrons in the center, making the nucleus, while the electrons orbit the nucleus."
 :align: center
@@ -124,7 +124,7 @@ When referring to an atom, we simply use the element’s name: the term *sodium*
 
 The elements are grouped together in a special chart called the **periodic table** (*A chart of all the elements.*). A simple periodic table is shown in {ref}`Figure 3.2 "A Simple Periodic Table" <fig:ch03:s01:f02>`, while a more extensive one is presented in {ref}`Chapter 17 "Appendix: Periodic Table of the Elements" <ch:ch17>`. The elements on the periodic table are listed in order of ascending atomic number. The periodic table has a special shape that will become important to us when we consider the organization of electrons in atoms (see {ref}`Chapter 8 "Electronic Structure" <ch:ch08>`). One immediate use of the periodic table helps us identify metals and nonmetals. Nonmetals are in the upper right corner of the periodic table, on one side of the heavy line splitting the right-hand part of the chart. All other elements are metals.
 
-```{figure} ../images/figures/6225ca2f4d7049043eb82acf02661d77.jpg
+```{figure} ../images/figures/6225ca2f4d7049043eb82acf02661d77.avif
 :label: fig:ch03:s01:f02
 :alt: "A Simple Periodic Table"
 :align: center
@@ -278,7 +278,7 @@ Sketch a diagram of a boron atom, which has five protons and six neutrons in its
 :label: sol:ball-ch03-s01-qs01-qd01-qa07
 :class: dropdown
 
-![3.1 Atomic Theory](../images/figures/dd185d12ea6691b2b43588629b180a41.jpg)
+![3.1 Atomic Theory](../images/figures/dd185d12ea6691b2b43588629b180a41.avif)
 
 *3.1 Atomic Theory*
 ```

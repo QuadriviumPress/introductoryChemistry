@@ -148,7 +148,7 @@ Sulfur hexafluoride is used as a model compound for sarin. SF<sub>6</sub> (a mol
 Sulfur hexafluoride also has another interesting use: a spark suppressant in high-voltage electrical equipment. High-pressure SF<sub>6</sub> gas is used in place of older oils that may have contaminants that are environmentally unfriendly (part (c) of {ref}`Figure 3.4 "Sarin and Sulfur Hexafluoride" <fig:ch03:s03:f01>`).
 ```
 
-```{figure} ../images/restored/hazmat.jpg
+```{figure} ../images/restored/hazmat.avif
 :label: fig:ch03:s03:f01
 :enumerator: 3.4
 :alt: Soldiers participating in a medical decontamination training exercise.
@@ -159,7 +159,7 @@ Sulfur hexafluoride also has another interesting use: a spark suppressant in hig
 
 ![A ball-and-stick model of sulfur hexafluoride with six fluorine atoms around a central sulfur atom.](../images/restored/sf6.png)
 
-![A cutaway display of a sulfur hexafluoride circuit breaker showing its internal contacts.](../images/restored/switchgear.jpg)
+![A cutaway display of a sulfur hexafluoride circuit breaker showing its internal contacts.](../images/restored/switchgear.avif)
 
 Credits: [Medical decontamination exercise (8856731) — U.S. Army National Guard photo by Spc. Israel Fernandez](https://commons.wikimedia.org/wiki/File:Medical_decontamination_exercise_(8856731).jpg), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [Sulfur-hexafluoride-3D-balls — Ben Mills (Benjah-bmm27)](https://commons.wikimedia.org/wiki/File:Sulfur-hexafluoride-3D-balls.png), [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [SF6 Schaltanlage Schnittmodel Leistungsschalter — Photograph: wdwd](https://commons.wikimedia.org/wiki/File:SF6_Schaltanlage_Schnittmodel_Leistungsschalter.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Images resized for the web.
 ```

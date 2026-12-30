@@ -27,7 +27,7 @@ When enough evidence has been collected to establish a general principle of how 
 
 A specific statement that is thought to be never violated by the entire natural universe is called a **law** (*A specific statement that is thought to be never violated by the entire natural universe.*). A law describes what happens, often as an equation, while a theory explains why. A theory does not turn into a law when more evidence is found. For example, the fact that all matter attracts all other matter—the law of gravitation—is one such law. Note that the terms *theory* and *law* used in science have slightly different meanings from those in common usage; theory is often used to mean hypothesis (“I have a theory…”), whereas a law is an arbitrary limitation that can be broken but with potential consequences (such as speed limits). Here again, science uses these terms differently, and it is important to apply their proper definitions when you use these words in science. (See {ref}`Figure 1.8 "Defining a Law" <fig:ch01:s02:f01>`.)
 
-```{figure} ../images/restored/fig-1-8.jpg
+```{figure} ../images/restored/fig-1-8.avif
 :label: fig:ch01:s02:f01
 :enumerator: 1.8
 :alt: A roadside sign specifying a speed limit of 20 miles per hour.
@@ -43,7 +43,7 @@ There is an additional phrase in our definition of science: “the natural unive
 
 Of course, there are other things that concern us. For example, is the English language part of science? Most of us can easily answer no; English is not science. English is certainly worth knowing (at least for people in predominantly English-speaking countries), but why isn’t it science? English, or any human language, isn’t science because ultimately it is *contrived*; it is made up. Think of it: the word spelled b-l-u-e represents a certain color, and we all agree what color that is. But what if we used the word h-a-r-d-n-r-f to describe that color? (See {ref}`Figure 1.9 "English Is Not Science" <fig:ch01:s02:f02>`.) That would be fine—as long as everyone agreed. Anyone who has learned a second language must initially wonder why a certain word is used to describe a certain concept; ultimately, the speakers of that language agreed that a particular word would represent a particular concept. It was contrived.
 
-```{figure} ../images/figures/487778e973016a61719d5aacfc5798fb.jpg
+```{figure} ../images/figures/487778e973016a61719d5aacfc5798fb.avif
 :label: fig:ch01:s02:f02
 :alt: "A square of plain light blue."
 :align: center
@@ -157,7 +157,7 @@ When you open a container of soda or beer, you hear a distinctive *hiss* as the 
 Some sparkling wines are made in the same way—by forcing carbon dioxide into regular wine. Some sparkling wines (including champagne) are made by sealing a bottle of wine with some yeast in it. The yeast *ferments*, a process by which the yeast converts sugars into energy and excess carbon dioxide. The carbon dioxide produced by the yeast dissolves in the wine. Then, when the champagne bottle is opened, the increased pressure of carbon dioxide is released, and the drink bubbles just like an expensive glass of soda.
 ```
 
-```{figure} ../images/restored/carbonated-water.jpg
+```{figure} ../images/restored/carbonated-water.avif
 :label: fig:ch01:carbonated-beverages
 :enumerated: false
 :alt: Bubbles in carbonated water viewed from above through a blue glass.

@@ -20,7 +20,7 @@ The simplest organic compounds are those composed of only two elements: carbon a
 
 The simplest alkanes have their C atoms bonded in a straight chain; these are called *normal* alkanes. They are named according to the number of C atoms in the chain. The smallest alkane is methane:
 
-![16.1 Hydrocarbons](../images/figures/b6224d0e6a193316ccfeafc88a588b82.jpg)
+![16.1 Hydrocarbons](../images/figures/b6224d0e6a193316ccfeafc88a588b82.avif)
 
 *16.1 Hydrocarbons*
 
@@ -40,13 +40,13 @@ Credits: [Methane-3D-balls — Ben Mills (Benjah-bmm27)](https://commons.wikimed
 
 The next-largest alkane has two C atoms that are covalently bonded to each other. For each C atom to make four covalent bonds, each C atom must be bonded to three H atoms. The resulting molecule, whose formula is C<sub>2</sub>H<sub>6</sub>, is ethane:
 
-![16.1 Hydrocarbons](../images/figures/edc8a51df878af32e837628b4c887504.jpg)
+![16.1 Hydrocarbons](../images/figures/edc8a51df878af32e837628b4c887504.avif)
 
 *16.1 Hydrocarbons*
 
 Propane has a backbone of three C atoms surrounded by H atoms. You should be able to verify that the molecular formula for propane is C<sub>3</sub>H<sub>8</sub>:
 
-![16.1 Hydrocarbons](../images/figures/55f7d5c33e2bb31f77f2089e6ff3ace1.jpg)
+![16.1 Hydrocarbons](../images/figures/55f7d5c33e2bb31f77f2089e6ff3ace1.avif)
 
 *16.1 Hydrocarbons*
 
@@ -73,13 +73,13 @@ Because alkanes have the maximum number of H atoms possible according to the rul
 
 Alkenes have a C–C double bond. Because they have less than the maximum number of H atoms possible, they are called **unsaturated hydrocarbons** (*A carbon compound with less than the maximum possible number of H atoms in its formula.*). The smallest alkene—ethene—has two C atoms and is also known by its common name ethylene:
 
-![16.1 Hydrocarbons](../images/figures/7db0cc7f4733118acaa96b0f536e121a.jpg)
+![16.1 Hydrocarbons](../images/figures/7db0cc7f4733118acaa96b0f536e121a.avif)
 
 *16.1 Hydrocarbons*
 
 The next largest alkene—propene—has three C atoms with a C–C double bond between two of the C atoms. It is also known as propylene:
 
-![16.1 Hydrocarbons](../images/figures/67139d74250b5eacb45973e2552219a8.jpg)
+![16.1 Hydrocarbons](../images/figures/67139d74250b5eacb45973e2552219a8.avif)
 
 *16.1 Hydrocarbons*
 
@@ -87,7 +87,7 @@ What do you notice about the names of alkanes and alkenes? The names of alkenes 
 
 With the introduction of the next alkene, butene, we begin to see a major issue with organic molecules: choices. With four C atoms, the C–C double bond can go between the first and second C atoms or between the second and third C atoms:
 
-![16.1 Hydrocarbons](../images/figures/458be001e60041b93fbf97ad66b79785.jpg)
+![16.1 Hydrocarbons](../images/figures/458be001e60041b93fbf97ad66b79785.avif)
 
 *16.1 Hydrocarbons*
 
@@ -102,7 +102,7 @@ The compounds 1-butene and 2-butene have different physical and chemical propert
 
 Based on the names for the butene molecules, propose a name for this molecule.
 
-![16.1 Hydrocarbons](../images/figures/24578d40fcf2945b7b6a568905d63a2c.jpg)
+![16.1 Hydrocarbons](../images/figures/24578d40fcf2945b7b6a568905d63a2c.avif)
 
 *16.1 Hydrocarbons*
 ```
@@ -121,7 +121,7 @@ With five C atoms, we will use the *pent*- stem, and with a C–C double bond, t
 
 Based on the names for the butene molecules, propose a name for this molecule.
 
-![16.1 Hydrocarbons](../images/figures/28be05d05fd308bf21845bc420befdb9.jpg)
+![16.1 Hydrocarbons](../images/figures/28be05d05fd308bf21845bc420befdb9.avif)
 
 *16.1 Hydrocarbons*
 ```
@@ -135,25 +135,25 @@ Based on the names for the butene molecules, propose a name for this molecule.
 
 Alkynes, with a C–C triple bond, are named similarly to alkenes except their names end in -*yne*. The smallest alkyne is ethyne, which is also known as acetylene:
 
-![16.1 Hydrocarbons](../images/figures/e474a9ed084cac8132feb06b317b52c9.jpg)
+![16.1 Hydrocarbons](../images/figures/e474a9ed084cac8132feb06b317b52c9.avif)
 
 *16.1 Hydrocarbons*
 
 Propyne has the structure
 
-![16.1 Hydrocarbons](../images/figures/d064a0caf66ae109e0d0de55d5740b4b.jpg)
+![16.1 Hydrocarbons](../images/figures/d064a0caf66ae109e0d0de55d5740b4b.avif)
 
 *16.1 Hydrocarbons*
 
 With butyne, we need to start numbering the position of the triple bond, just as we did with alkenes:
 
-![16.1 Hydrocarbons](../images/figures/29da5e8866730ea74007b24ca1bdde40.jpg)
+![16.1 Hydrocarbons](../images/figures/29da5e8866730ea74007b24ca1bdde40.avif)
 
 *16.1 Hydrocarbons*
 
 Aromatic compounds contain the benzene unit. Benzene itself is composed of six C atoms in a ring, with alternating single and double C–C bonds:
 
-![16.1 Hydrocarbons](../images/figures/c74111082813b7dba4c3a0d9e905ac90.jpg)
+![16.1 Hydrocarbons](../images/figures/c74111082813b7dba4c3a0d9e905ac90.avif)
 
 *16.1 Hydrocarbons*
 
@@ -169,7 +169,7 @@ $$
 
 Halogens can also react with alkenes and alkynes, but the reaction is different. In these cases, the halogen reacts with the C–C double or triple bond and inserts itself onto each C atom involved in the multiple bonds. This reaction is called an **addition reaction** (*The reaction of a halogen molecule across a C–C double or triple bond.*). One example is
 
-```{figure} ../images/figures/d2dc69b0a0aa0262e6d38f9bae75aa02.jpg
+```{figure} ../images/figures/d2dc69b0a0aa0262e6d38f9bae75aa02.avif
 :label: fig:fwk:ball:eq16:001
 :alt: "16.1 Hydrocarbons"
 :align: center
@@ -188,7 +188,7 @@ $$
 
 By far the most common reaction of hydrocarbons is combustion, which is the combination of a hydrocarbon with O<sub>2</sub> to make CO<sub>2</sub> and H<sub>2</sub>O. The combustion of hydrocarbons is accompanied by a release of energy and is a primary source of energy production in our society ({ref}`Figure 16.2 "Combustion" <fig:ch16:s01:f02>`). The combustion reaction for gasoline, for example, which can be represented by C<sub>8</sub>H<sub>18</sub>, is as follows:
 
-```{figure} ../images/restored/fig-16-2.jpg
+```{figure} ../images/restored/fig-16-2.avif
 :label: fig:ch16:s01:f02
 :enumerator: 16.2
 :alt: Blue flames and a few yellow tips surrounding a gas-stove burner.
@@ -247,13 +247,13 @@ What are the three different types of aliphatic hydrocarbons? How are they defin
 
 Indicate whether each molecule is an aliphatic or an aromatic hydrocarbon; if aliphatic, identify the molecule as an alkane, an alkene, or an alkyne.
 
-a. ![16.1 Hydrocarbons](../images/figures/ff184b364ccc37c705862046e623d8dc.jpg)
+a. ![16.1 Hydrocarbons](../images/figures/ff184b364ccc37c705862046e623d8dc.avif)
 
    *16.1 Hydrocarbons*
-b. ![16.1 Hydrocarbons](../images/figures/bab45d0a7e1d2758f6c99dfd34ad38ee.jpg)
+b. ![16.1 Hydrocarbons](../images/figures/bab45d0a7e1d2758f6c99dfd34ad38ee.avif)
 
    *16.1 Hydrocarbons*
-c. ![16.1 Hydrocarbons](../images/figures/20b3491aaf70a867ab40ae54c5451f22.jpg)
+c. ![16.1 Hydrocarbons](../images/figures/20b3491aaf70a867ab40ae54c5451f22.avif)
 
    *16.1 Hydrocarbons*
 ```
@@ -274,13 +274,13 @@ c. aliphatic; alkene
 
 Indicate whether each molecule is an aliphatic or an aromatic hydrocarbon; if aliphatic, identify the molecule as an alkane, an alkene, or an alkyne.
 
-a. ![16.1 Hydrocarbons](../images/figures/ffc686f94245dc197410724a07de827d.jpg)
+a. ![16.1 Hydrocarbons](../images/figures/ffc686f94245dc197410724a07de827d.avif)
 
    *16.1 Hydrocarbons*
-b. ![16.1 Hydrocarbons](../images/figures/a77edff424af53b046e607fae26d94fc.jpg)
+b. ![16.1 Hydrocarbons](../images/figures/a77edff424af53b046e607fae26d94fc.avif)
 
    *16.1 Hydrocarbons*
-c. ![16.1 Hydrocarbons](../images/figures/2cf8786e70531e493437509ed2c66328.jpg)
+c. ![16.1 Hydrocarbons](../images/figures/2cf8786e70531e493437509ed2c66328.avif)
 
    *16.1 Hydrocarbons*
 ```
@@ -292,13 +292,13 @@ c. ![16.1 Hydrocarbons](../images/figures/2cf8786e70531e493437509ed2c66328.jpg)
 
 Indicate whether each molecule is an aliphatic or an aromatic hydrocarbon; if aliphatic, identify the molecule as an alkane, an alkene, or an alkyne.
 
-a. ![16.1 Hydrocarbons](../images/figures/4eb4654f6bc0684f7c55314629611c46.jpg)
+a. ![16.1 Hydrocarbons](../images/figures/4eb4654f6bc0684f7c55314629611c46.avif)
 
    *16.1 Hydrocarbons*
-b. ![16.1 Hydrocarbons](../images/figures/98fe8008dd89ed06beea7a1f3187dcf5.jpg)
+b. ![16.1 Hydrocarbons](../images/figures/98fe8008dd89ed06beea7a1f3187dcf5.avif)
 
    *16.1 Hydrocarbons*
-c. ![16.1 Hydrocarbons](../images/figures/cd6b0276e02328211b078f5180c593ec.jpg)
+c. ![16.1 Hydrocarbons](../images/figures/cd6b0276e02328211b078f5180c593ec.avif)
 
    *16.1 Hydrocarbons*
 ```
@@ -319,13 +319,13 @@ c. aromatic
 
 Indicate whether each molecule is an aliphatic or an aromatic hydrocarbon; if aliphatic, identify the molecule as an alkane, an alkene, or an alkyne.
 
-a. ![16.1 Hydrocarbons](../images/figures/51a2270ac5a3140bc061ad4afc0b065e.jpg)
+a. ![16.1 Hydrocarbons](../images/figures/51a2270ac5a3140bc061ad4afc0b065e.avif)
 
    *16.1 Hydrocarbons*
-b. ![16.1 Hydrocarbons](../images/figures/deb99814335d4c8ee8b9bbfa74a7c855.jpg)
+b. ![16.1 Hydrocarbons](../images/figures/deb99814335d4c8ee8b9bbfa74a7c855.avif)
 
    *16.1 Hydrocarbons*
-c. ![16.1 Hydrocarbons](../images/figures/98026335a72041bf5c7a014b49fcc79f.jpg)
+c. ![16.1 Hydrocarbons](../images/figures/98026335a72041bf5c7a014b49fcc79f.avif)
 
    *16.1 Hydrocarbons*
 ```
@@ -342,7 +342,7 @@ Name and draw the structural formulas for the four smallest alkanes.
 :label: sol:ball-ch16-s01-qs01-qd01-qa07
 :class: dropdown
 
-![16.1 Hydrocarbons](../images/figures/7f0eedfbd608e6ea99e282b72277b5cd.jpg)
+![16.1 Hydrocarbons](../images/figures/7f0eedfbd608e6ea99e282b72277b5cd.avif)
 
 *16.1 Hydrocarbons*
 ```
@@ -413,7 +413,7 @@ Name and draw the structural formula of each isomer of pentene.
 :label: sol:ball-ch16-s01-qs01-qd01-qa13
 :class: dropdown
 
-![16.1 Hydrocarbons](../images/figures/abfdd003de4b62492c197fea615475ea.jpg)
+![16.1 Hydrocarbons](../images/figures/abfdd003de4b62492c197fea615475ea.avif)
 
 *16.1 Hydrocarbons*
 ```
@@ -461,7 +461,7 @@ Draw the structure of the product of the reaction of bromine with propene.
 :label: sol:ball-ch16-s01-qs01-qd01-qa17
 :class: dropdown
 
-![16.1 Hydrocarbons](../images/figures/705e0910fb63dd6cd8362b45e994db50.jpg)
+![16.1 Hydrocarbons](../images/figures/705e0910fb63dd6cd8362b45e994db50.avif)
 
 *16.1 Hydrocarbons*
 ```
@@ -486,7 +486,7 @@ Draw the structure of the product of the reaction of hydrogen with 1-butene.
 :label: sol:ball-ch16-s01-qs01-qd01-qa19
 :class: dropdown
 
-![16.1 Hydrocarbons](../images/figures/43f47d241ec08272e2487a93ba022dd1.jpg)
+![16.1 Hydrocarbons](../images/figures/43f47d241ec08272e2487a93ba022dd1.avif)
 
 *16.1 Hydrocarbons*
 ```

@@ -32,7 +32,7 @@ Some elements exist naturally as molecules. For example, hydrogen and oxygen exi
 | Iodine |
 ```
 
-```{figure} ../images/figures/fac00a98cce192f9de352eba3772bd51.jpg
+```{figure} ../images/figures/fac00a98cce192f9de352eba3772bd51.avif
 :label: fig:ch03:s02:f01
 :alt: "Molecular Art of S 8 and P 4 Molecules. If each green ball represents a sulfur atom, then the diagram on the left represents an S8 molecule. The molecule on the right shows that one form of elemental phosphorus exists, as a four-atom molecule."
 :align: center

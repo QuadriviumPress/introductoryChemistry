@@ -213,7 +213,7 @@ $$
 
 Note that we have not specified the identity of the gas; we have specified only that the pressure is 1 atm and the temperature is 273 K. This makes for a very useful approximation: *any gas at STP has a volume of 22.4 L per mole of gas*; that is, the molar volume at STP is 22.4 L/mol ({ref}`Figure 6.4 "Molar Volume" <fig:ch06:s05:f01>`). This molar volume makes a useful conversion factor in stoichiometry problems if the conditions are at STP. If the conditions are not at STP, a molar volume of 22.4 L/mol is not applicable. However, if the conditions are not at STP, the combined gas law can be used to calculate what the volume of the gas would be if at STP; then the 22.4 L/mol molar volume can be used.
 
-```{figure} ../images/figures/d08b3d46dd4273db855403297968d347.jpg
+```{figure} ../images/figures/d08b3d46dd4273db855403297968d347.avif
 :label: fig:ch06:s05:f01
 :alt: "Molar Volume. A mole of gas at STP occupies 22.4 L, the volume of a cube that is 28.2 cm on a side."
 :align: center
@@ -370,7 +370,7 @@ Start by considering pressure. We draw air into our lungs because the diaphragm,
 
 (fig:ch06:s05:f02)=
 
-![Breathing Mechanics. Breathing involves pressure differences between the inside of the lungs and the air outside. The pressure differences are only a few torr.](../images/figures/540a39ad6148fc9ec23248d90dbd6b2d.jpg)
+![Breathing Mechanics. Breathing involves pressure differences between the inside of the lungs and the air outside. The pressure differences are only a few torr.](../images/figures/540a39ad6148fc9ec23248d90dbd6b2d.avif)
 
 *Breathing Mechanics. Breathing involves pressure differences between the inside of the lungs and the air outside. The pressure differences are only a few torr.*
 

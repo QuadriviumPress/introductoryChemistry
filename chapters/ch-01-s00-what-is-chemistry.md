@@ -13,7 +13,7 @@ title: "Chapter 1 What Is Chemistry?"
 If you are reading these words, you are likely starting a chemistry course. Get ready for a fantastic journey through a world of wonder, delight, and knowledge. One of the themes of this book is “chemistry is everywhere,” and indeed it is; you would not be alive if it weren’t for chemistry because your body is a big chemical machine. If you don’t believe it, don’t worry. Every chapter in this book contains examples that will show you how chemistry is, in fact, everywhere. So enjoy the ride—and enjoy chemistry.
 ```
 
-```{figure} ../images/restored/volcano.jpg
+```{figure} ../images/restored/volcano.avif
 :label: fig:ch01:opening-photo
 :enumerated: false
 :alt: An orange lava fountain erupting at Kīlauea.

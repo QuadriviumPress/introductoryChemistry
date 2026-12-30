@@ -44,7 +44,7 @@ $$
 
 will not because bromine is below fluorine on the periodic table. This is just one of many ways the periodic table helps us understand chemistry.
 
-```{figure} ../images/figures/32bb10e53b656fd849e12241356c51c2.jpg
+```{figure} ../images/figures/32bb10e53b656fd849e12241356c51c2.avif
 :label: fig:ch04:s02:f01
 :alt: "Halogens on the Periodic Table. The halogens are the elements in the next-to-last column on the periodic table."
 :align: center
@@ -219,7 +219,7 @@ $$
 
 You would expect to see a visual change corresponding to SrSO<sub>4</sub> precipitating out of solution ({ref}`Figure 4.2 "Double-Replacement Reactions" <fig:ch04:s02:f02>`).
 
-```{figure} ../images/figures/4856feea642ad7543b114732b2b5fc1e.jpg
+```{figure} ../images/figures/4856feea642ad7543b114732b2b5fc1e.avif
 :label: fig:ch04:s02:f02
 :alt: "Double-Replacement Reactions. Some double-replacement reactions are obvious because you can see a solid precipitate coming out of solution."
 :align: center
