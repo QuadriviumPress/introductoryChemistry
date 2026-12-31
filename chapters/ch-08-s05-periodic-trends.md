@@ -15,15 +15,15 @@ title: "8.5 Periodic Trends"
 
 One of the reasons the periodic table is so useful is because its structure allows us to qualitatively determine how some properties of the elements vary versus their position on the periodic table. The variation of properties versus position on the periodic table is called **periodic trends** (*Variation of properties versus position on the periodic table.*). There is no other tool in science that allows us to judge relative properties of a class of objects like this, which makes the periodic table a very useful tool. Many periodic trends are general. There may be a few points where an opposite trend is seen, but there is an overall trend when considered across a whole row or down a whole column of the periodic table.
 
-The first periodic trend we will consider atomic radius. The **atomic radius** (*An indication of the size of the atom.*) is an indication of the size of an atom. Although the concept of a definite radius of an atom is a bit fuzzy, atoms behave as if they have a certain radius. Such radii can be estimated from various experimental techniques, such as the x-ray crystallography of crystals.
+The first periodic trend we will consider is atomic radius. The **atomic radius** (*An indication of the size of the atom.*) is an indication of the size of an atom. Although the concept of a definite radius of an atom is a bit fuzzy, atoms behave as if they have a certain radius. Such radii can be estimated from various experimental techniques, such as the x-ray crystallography of crystals.
 
-As you go down a column of the periodic table, the atomic radii increase. This is because the valence electron shell is getting a larger and there is a larger principal quantum number, so the valence shell lies physically farther away from the nucleus. This trend can be summarized as follows:
+As you go down a column of the periodic table, the atomic radii increase. This is because the valence electron shell is getting larger and there is a larger principal quantum number, so the valence shell lies physically farther away from the nucleus. This trend can be summarized as follows:
 
 $$
 \text{as}\downarrow{}\text{PT},\text{ atomic radius}\uparrow{}
 $$
 
-where PT stands for periodic table. Going across a row on the periodic table, left to right, the trend is different. This is because although the valence shell maintains the same principal quantum number, the number of protons—and hence the nuclear charge—is increasing as you go across the row. The increasing positive charge casts a tighter grip on the valence electrons, so as you go across the periodic table, the atomic radii decrease. Again, we can summarize this trend as follows:
+where PT stands for periodic table. Going across a row on the periodic table, left to right, the trend is different. This is because although the valence shell maintains the same principal quantum number, the number of protons—and hence the nuclear charge—is increasing as you go across the row. The increasing positive charge has a tighter grip on the valence electrons, so as you go across the periodic table, the atomic radii decrease. Again, we can summarize this trend as follows:
 
 $$
 \text{as}\rightarrow{}\text{PT},\text{ atomic radius}\downarrow{}

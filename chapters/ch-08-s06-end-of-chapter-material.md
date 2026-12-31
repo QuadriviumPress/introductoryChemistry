@@ -82,7 +82,7 @@ Domestic microwave ovens use microwaves that have a wavelength of 122 mm. What i
 
 **Exercise 7.**
 
-Use the equation for the wavelengths of the lines of light in the H atom spectrum to calculate the wavelength of light emitted when *n* is 7 and 8.
+Use the equation for the wavelengths of the lines of light in the H atom spectrum to calculate the wavelengths of light emitted when *n* is 7 and 8.
 ```
 
 ```{solution} ex:ball-ch08-s06-qs01-qd01-qa07
@@ -135,7 +135,7 @@ Make a table of all the possible values of *m*<sub>ℓ</sub> and *m*<sub>s</sub>
 **Exercise 11.**
 
 a. Predict the electron configurations of Sc through Zn.
-b. From a source of actual electron configurations, determine how many exceptions there are from your predictions in part a.
+b. From a source of actual electron configurations, determine how many exceptions there are to your predictions in part a.
 ```
 
 ```{solution} ex:ball-ch08-s06-qs01-qd01-qa11
@@ -152,7 +152,7 @@ b. Cr and Cu are exceptions.
 **Exercise 12.**
 
 a. Predict the electron configurations of Ga through Kr.
-b. From a source of actual electron configurations, determine how many exceptions there are from your predictions in part a.
+b. From a source of actual electron configurations, determine how many exceptions there are to your predictions in part a.
 ```
 
 ```{exercise}

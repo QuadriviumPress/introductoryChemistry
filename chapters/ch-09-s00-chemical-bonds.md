@@ -18,7 +18,7 @@ In a perfect diamond crystal, each C atom makes four connections—bonds—to fo
 
 Also, the bonds are moderately strong. There are stronger interactions known, but the carbon-carbon connection is fairly strong itself. Not only does a person have to break many connections at once, but also the bonds are strong connections from the start.
 
-There are other substances that have similar bonding arrangements as diamond does. Silicon dioxide and boron nitride have some similarities, but neither of them comes close to the ultimate hardness of diamond.
+There are other substances that have bonding arrangements similar to those of diamond. Silicon dioxide and boron nitride have some similarities, but neither of them comes close to the ultimate hardness of diamond.
 ```
 
 ```{figure} ../images/restored/diamond.avif

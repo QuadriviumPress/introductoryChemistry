@@ -57,8 +57,8 @@ dioxide figures, the height of Mount Everest, image descriptions and three
 small slips. One image description in Section 8.2 was cleaned of markup. All
 are recorded in `scripts/reference_updates.json`.
 
-Chapters 1–7 and Sections 8.1–8.3 were then proofread. Besides grammar and spelling, the corrections
-cover the rounding rule in Section 2.3, the height of a mole of pennies
+Chapters 1–8 and Sections 9.1–9.2 were then proofread. Besides grammar and
+spelling, the corrections cover the rounding rule in Section 2.3, the height of a mole of pennies
 (Section 5.2), a total pressure labelled as partial (Section 6.6), the balloon
 descent in Exercise 12 of Section 6.7, specific heat in the Section 7.2 and 7.3
 exercises, and the corollary of Hess’s law cited in Section 7.5. They are

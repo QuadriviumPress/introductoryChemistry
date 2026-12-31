@@ -173,7 +173,7 @@ What is the Lewis electron dot diagram for each ion?
 :label: sol:ball-ch09-s01-n03
 :class: dropdown
 
-1. Having lost its two original valence electrons, the Lewis electron dot diagram is just Ca<sup>2+</sup>.
+1. Because the calcium atom has lost its two original valence electrons, the Lewis electron dot diagram is just Ca<sup>2+</sup>.
 
    $\text{Ca}^{2+}$
 2. The O<sup>2−</sup> ion has gained two electrons in its valence shell, so its Lewis electron dot diagram is as follows:
@@ -206,7 +206,7 @@ The valence electron configuration of thallium, whose symbol is Tl, is 6*s*<sup>
 ```{important} Key Takeaways
 
 - Lewis electron dot diagrams use dots to represent valence electrons around an atomic symbol.
-- Lewis electron dot diagrams for ions have less (for cations) or more (for anions) dots than the corresponding atom.
+- Lewis electron dot diagrams for ions have fewer (for cations) or more (for anions) dots than those for the corresponding atoms.
 ```
 
 (review-09-s01)=

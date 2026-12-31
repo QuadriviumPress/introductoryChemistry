@@ -71,7 +71,7 @@ The O atom still does not have an octet of electrons. What we need is a second N
 
 *9.2 Electron Transfer: Ionic Bonds*
 
-These three ions attract each other to give an overall neutral-charged ionic compound, which we write as Na<sub>2</sub>O. The need for the number of electrons lost being equal to the number of electrons gained explains why ionic compounds have the ratio of cations to anions that they do. This is required by the law of conservation of matter as well.
+These three ions attract each other to give an overall neutral-charged ionic compound, which we write as Na<sub>2</sub>O. The need for the number of electrons lost to be equal to the number of electrons gained explains why ionic compounds have the ratio of cations to anions that they do. This is required by the law of conservation of matter as well.
 
 ```{exercise}
 :label: ex:ball-ch09-s02-n02
@@ -85,7 +85,7 @@ With arrows, illustrate the transfer of electrons to form calcium chloride from 
 :label: sol:ball-ch09-s02-n02
 :class: dropdown
 
-A Ca atom has two valence electrons, while a Cl atom has seven electrons. A Cl atom needs only one more to complete its octet, while Ca atoms have two electrons to lose. Thus we need two Cl atoms to accept the two electrons from one Ca atom. The transfer process looks as follows:
+A Ca atom has two valence electrons, while a Cl atom has seven valence electrons. A Cl atom needs only one more to complete its octet, while Ca atoms have two electrons to lose. Thus we need two Cl atoms to accept the two electrons from one Ca atom. The transfer process looks as follows:
 
 ![9.2 Electron Transfer: Ionic Bonds](../images/figures/691ec09941f2cae3a9e8bf95252641bc.avif)
 

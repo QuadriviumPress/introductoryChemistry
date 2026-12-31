@@ -786,6 +786,78 @@
       "old": "and one shell (3*s*) is partially",
       "new": "and one subshell (3*s*) is partially",
       "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s04-electronic-structure-and-the-p.md",
+      "old": "the first two rows of the periodic table are labeled",
+      "new": "the first two columns of the periodic table are labeled",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s04-electronic-structure-and-the-p.md",
+      "old": "are the right-most six columns of the periodic table, the ***d*",
+      "new": "is the right-most six columns of the periodic table, and the ***d*",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s05-periodic-trends.md",
+      "old": "we will consider atomic radius.",
+      "new": "we will consider is atomic radius.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s05-periodic-trends.md",
+      "old": "is getting a larger and",
+      "new": "is getting larger and",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s05-periodic-trends.md",
+      "old": "casts a tighter grip",
+      "new": "has a tighter grip",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s06-end-of-chapter-material.md",
+      "old": "to calculate the wavelength of light emitted when *n* is 7 and 8",
+      "new": "to calculate the wavelengths of light emitted when *n* is 7 and 8",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-08-s06-end-of-chapter-material.md",
+      "old": "exceptions there are from your",
+      "new": "exceptions there are to your",
+      "count": 2
+    },
+    {
+      "page": "chapters/ch-09-s00-chemical-bonds.md",
+      "old": "have similar bonding arrangements as diamond does.",
+      "new": "have bonding arrangements similar to those of diamond.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-09-s01-lewis-electron-dot-diagrams.md",
+      "old": "Having lost its two original valence electrons, the Lewis",
+      "new": "Because the calcium atom has lost its two original valence electrons, the Lewis",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-09-s01-lewis-electron-dot-diagrams.md",
+      "old": "have less (for cations) or more (for anions) dots than the corresponding atom.",
+      "new": "have fewer (for cations) or more (for anions) dots than those for the corresponding atoms.",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-09-s02-electron-transfer-ionic-bonds.md",
+      "old": "electrons lost being equal to",
+      "new": "electrons lost to be equal to",
+      "count": 1
+    },
+    {
+      "page": "chapters/ch-09-s02-electron-transfer-ionic-bonds.md",
+      "old": "a Cl atom has seven electrons.",
+      "new": "a Cl atom has seven valence electrons.",
+      "count": 1
     }
   ]
 }
