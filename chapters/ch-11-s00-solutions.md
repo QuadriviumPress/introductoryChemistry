@@ -8,6 +8,12 @@ title: "Chapter 11 Solutions"
 
 [Additional exercises](ch-11-s07-end-of-chapter-material.md)
 
+```{admonition} Can a clear solution contain a dissolved solid?
+:class: dropdown qp-review qp-chapter
+
+Yes. Dissolved particles can be too small to scatter visible light appreciably.
+```
+
 ```{note} Opening Essay
 
 More than 70% of the earth’s surface is covered by a very important solution—seawater. It is likely that without seawater, no life would exist on Earth.

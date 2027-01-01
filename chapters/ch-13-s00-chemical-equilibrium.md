@@ -8,6 +8,12 @@ title: "Chapter 13 Chemical Equilibrium"
 
 [Additional exercises](ch-13-s06-end-of-chapter-material.md)
 
+```{admonition} Do reactions stop at dynamic equilibrium?
+:class: dropdown qp-review qp-chapter
+
+Both directions continue at equal rates, so concentrations remain steady.
+```
+
 ```{note} Opening Essay
 
 Imagine you are stranded in a rowboat in the middle of the ocean. Suddenly, your boat springs a small leak, and you need to bail out water. You grab a bucket and begin to bail. After a few minutes, your efforts against the leak keep the water to only about half an inch, but any further bailing doesn’t change the water level; the leak brings in as much water as you bail out.

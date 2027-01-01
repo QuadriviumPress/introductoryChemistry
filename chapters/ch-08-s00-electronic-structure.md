@@ -8,6 +8,12 @@ title: "Chapter 8 Electronic Structure"
 
 [Additional exercises](ch-08-s06-end-of-chapter-material.md)
 
+```{admonition} Does an atom gain or lose energy when it emits a photon?
+:class: dropdown qp-review qp-chapter
+
+It loses energy equal to the photon energy.
+```
+
 ```{note} Opening Essay
 
 Normal light microscopes can magnify objects up to about 1,500 times. Electron microscopes can magnify objects up to 1,000,000 times. Why can electron microscopes magnify images so much?

@@ -8,6 +8,12 @@ title: "Chapter 16 Organic Chemistry"
 
 [Additional exercises](ch-16-s07-end-of-chapter-material.md)
 
+```{admonition} Can two compounds contain the same numbers of each atom yet differ in structure?
+:class: dropdown qp-review qp-chapter
+
+Yes. Structural isomers connect the same inventory of atoms in different ways.
+```
+
 ```{note} Opening Essay
 
 All life on Earth is ultimately based on photosynthesis—the process by which plants absorb CO<sub>2</sub> and H<sub>2</sub>O from their environment and, in the presence of sunlight, convert those substances into a simple sugar (glucose) and ultimately starches and other building blocks of life. The net photosynthesis chemical reaction is as follows:

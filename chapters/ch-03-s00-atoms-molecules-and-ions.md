@@ -8,6 +8,12 @@ title: "Chapter 3 Atoms, Molecules, and Ions"
 
 [Additional exercises](ch-03-s06-end-of-chapter-material.md)
 
+```{admonition} Does a sodium ion have the same number of protons as a sodium atom?
+:class: dropdown qp-review qp-chapter
+
+Yes. Losing an electron changes the charge while leaving all eleven protons in place.
+```
+
 ```{note} Opening Essay
 
 Although not an SI unit, the angstrom (Å) is a useful unit of length. It is one ten-billionth of a meter, or 10<sup>−10</sup> m. Why is it a useful unit? The ultimate particles that compose all matter are about 10<sup>−10</sup> m in size, or about 1 Å. This makes the angstrom a natural—though not approved—unit for describing these particles.

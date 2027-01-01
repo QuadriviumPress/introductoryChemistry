@@ -8,6 +8,12 @@ title: "Chapter 15 Nuclear Chemistry"
 
 [Additional exercises](ch-15-s06-end-of-chapter-material.md)
 
+```{admonition} Does a half-life tell you when one particular nucleus will decay?
+:class: dropdown qp-review qp-chapter
+
+No. It describes the time over which half a large population is expected to decay.
+```
+
 ```{note} Opening Essay
 
 Most of us have at least one device in our homes that guards our safety and, at the same time, depends on radioactivity to operate properly. This device is a smoke detector.

@@ -8,6 +8,12 @@ title: "Chapter 5 Stoichiometry and the Mole"
 
 [Additional exercises](ch-05-s07-end-of-chapter-material.md)
 
+```{admonition} How many moles of oxygen atoms are in two moles of carbon dioxide?
+:class: dropdown qp-review qp-chapter
+
+Each molecule contributes two oxygen atoms. Two moles of molecules supply four moles of oxygen atoms.
+```
+
 ```{note} Opening Essay
 
 At Contrived State University in Anytown, Ohio, a new building was dedicated in March 2010 to house the College of Education. The 100,000-square-foot building has enough office space to accommodate 86 full-time faculty members and 167 full-time staff.

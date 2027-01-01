@@ -8,6 +8,12 @@ title: "Chapter 4 Chemical Reactions and Equations"
 
 [Additional exercises](ch-04-s07-end-of-chapter-material.md)
 
+```{admonition} How many hydrogen atoms are represented by three water molecules?
+:class: dropdown qp-review qp-chapter
+
+Each water molecule has two, so three contain six.
+```
+
 ````{note} Opening Essay
 
 NASA’s Space Shuttle, which [flew from 1981 to 2011](https://www.nasa.gov/space-shuttle/), used chemical reactions to propel itself into space and maneuver in orbit. Its launch propulsion combined two types of engines. The three main engines reacted liquid hydrogen with liquid oxygen to generate water. Two solid rocket boosters used a mixture containing mainly ammonium perchlorate and powdered aluminum. The reaction of these substances produced aluminum oxide, water, nitrogen gas, and hydrogen chloride. The solid rocket boosters provided most of the thrust at liftoff. The shuttle illustrates how chemical reactions release energy and generate the gases that propel a rocket.
