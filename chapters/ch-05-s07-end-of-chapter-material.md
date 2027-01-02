@@ -293,6 +293,27 @@ $$
 $$
 ```
 
+(worked-05)=
+## Scaling a balanced equation
+
+**Quick reference** — Coefficients give mole ratios for a single balanced reaction.
+
+```{admonition} Worked example
+**Problem** — For $2\mathrm{CO}+\mathrm{O_2}\rightarrow2\mathrm{CO_2}$, how much oxygen reacts with 0.60 mol of CO?
+
+**Strategy** — Choose the ratio with CO in the denominator.
+
+**Solution** — Multiply 0.60 mol by $1/2$ to obtain 0.30 mol of oxygen molecules.
+
+**Check** — The reactants supply 1.20 mol of oxygen atoms, just enough for 0.60 mol of carbon dioxide.
+```
+
+```{warning} Common mistake
+A mole of oxygen molecules contains two moles of oxygen atoms. Keep the species attached to each amount.
+```
+
+**Explore further** — See [balancing chemical reactions](https://quadriviumpress.com/generalChemistry/ch-03-chemical-reactions/) in *General Chemistry: Principles, Patterns, and Applications*.
+
 (check-05)=
 ## Before you move on
 

@@ -18,6 +18,8 @@ Each section opens with what you should be able to do, works the idea through ex
 
 The original HTML edition is [Introductory Chemistry](https://saylordotorg.github.io/text_introductory-chemistry/index.html) from Saylor Academy, adapted from David W. Ball and distributed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). Read the [license page](license.md) and [sources](https://github.com/QuadriviumPress/introductoryChemistry/blob/main/SOURCES.md) before reusing the text or figures.
 
+**Worked examples** · [Scaling a balanced equation](chapters/ch-05-s07-end-of-chapter-material.md#worked-05) · [Compressing a gas](chapters/ch-06-s07-end-of-chapter-material.md#worked-06) · [Counting dissolved moles](chapters/ch-11-s07-end-of-chapter-material.md#worked-11)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

@@ -230,6 +230,27 @@ $\text{2NaHCO}_{3}\text{(s) }\rightarrow{}\text{ Na}_{2}\text{CO}_{3}\text{(s) +
 If you start with 100.0 g of NaHCO<sub>3</sub> and collect 10.06 L of CO<sub>2</sub> over water at 20°C and 0.977 atm, what is the percent yield of the decomposition reaction?
 ```
 
+(worked-06)=
+## Compressing a gas
+
+**Quick reference** — At constant temperature and fixed gas amount, an ideal gas obeys $P_1V_1=P_2V_2$.
+
+```{admonition} Worked example
+**Problem** — A gas occupies 3.0 L at 100 kPa absolute. What volume does it occupy at 150 kPa absolute?
+
+**Strategy** — Divide the initial pressure–volume product by the new pressure.
+
+**Solution** — The new volume is $100(3.0)/150=2.0$ L.
+
+**Check** — Both states give 300 kPa L.
+```
+
+```{warning} Common mistake
+Increasing pressure compresses the gas. A larger calculated volume signals an inverted ratio.
+```
+
+**Explore further** — See [gas laws and molecular motion](https://quadriviumpress.com/generalChemistry/ch-10-gases/) in *General Chemistry: Principles, Patterns, and Applications*.
+
 (check-06)=
 ## Before you move on
 

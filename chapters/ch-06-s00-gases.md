@@ -6,7 +6,7 @@ title: "Chapter 6 Gases"
 
 # Chapter 6 Gases
 
-[Additional exercises](ch-06-s07-end-of-chapter-material.md) · [Before you move on](ch-06-s07-end-of-chapter-material.md#check-06)
+[Additional exercises](ch-06-s07-end-of-chapter-material.md) · [Compressing a gas](ch-06-s07-end-of-chapter-material.md#worked-06) · [Before you move on](ch-06-s07-end-of-chapter-material.md#check-06)
 
 ```{admonition} Why does compressing an ideal gas at constant temperature raise its pressure?
 :class: dropdown qp-review qp-chapter

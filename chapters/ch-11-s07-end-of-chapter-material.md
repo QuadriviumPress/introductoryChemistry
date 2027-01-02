@@ -226,6 +226,27 @@ Order these solutions in order of increasing boiling point, assuming an ideal va
 Order these solutions in order of decreasing osmotic pressure, assuming an ideal van’t Hoff factor: 0.1 M HCl, 0.1 M CaCl<sub>2</sub>, 0.05 M MgBr<sub>2</sub>, and 0.07 M Ga(C<sub>2</sub>H<sub>3</sub>O<sub>2</sub>)<sub>3</sub>
 ```
 
+(worked-11)=
+## Counting dissolved moles
+
+**Quick reference** — Molarity is moles of solute per liter of solution, $C=n/V$.
+
+```{admonition} Worked example
+**Problem** — How many moles are in 250 mL of a 0.40 M solution?
+
+**Strategy** — Express the sample volume in liters.
+
+**Solution** — Multiply 0.40 mol/L by 0.250 L to get 0.10 mol.
+
+**Check** — A quarter liter contains a quarter of the amount in one liter.
+```
+
+```{warning} Common mistake
+Using milliliters with mol/L without conversion makes the answer a thousand times too large.
+```
+
+**Explore further** — See [solution composition](https://quadriviumpress.com/generalOrganicBiologicalChemistry/ch-09-solutions/) in *Introduction to Chemistry: General, Organic, and Biological*.
+
 (check-11)=
 ## Before you move on
 
