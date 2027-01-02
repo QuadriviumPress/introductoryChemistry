@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-12.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 12 Acids and Bases"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-14.pdf
+    title: Download chapter PDF
+    static: true
 title: "14.4 Electrolysis"
 ---
 

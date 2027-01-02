@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-12.pdf
+    title: Download chapter PDF
+    static: true
 title: "12.2 Brønsted-Lowry Acids and Bases"
 ---
 

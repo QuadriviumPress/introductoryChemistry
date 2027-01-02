@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 7 Energy and Chemistry"
 ---
 

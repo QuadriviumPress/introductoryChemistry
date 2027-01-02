@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05.pdf
+    title: Download chapter PDF
+    static: true
 title: "5.4 Mole-Mass and Mass-Mass Calculations"
 ---
 

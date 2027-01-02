@@ -47,3 +47,19 @@ npm run convert -- /path/to/text_introductory-chemistry
 | `scripts/restore_figures.py` | Reapply replacement figures after conversion |
 | `scripts/reference_updates.json` | Reviewed reference and definition updates, including dependent answers |
 | `scripts/update_references.py` | Reapply editorial updates after figure restoration |
+
+## Individual chapter PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each chapter keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

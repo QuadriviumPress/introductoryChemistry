@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-15.pdf
+    title: Download chapter PDF
+    static: true
 title: "15.5 Nuclear Energy"
 ---
 

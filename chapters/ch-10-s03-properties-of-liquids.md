@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10.pdf
+    title: Download chapter PDF
+    static: true
 title: "10.3 Properties of Liquids"
 ---
 

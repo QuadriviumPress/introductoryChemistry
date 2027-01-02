@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-11.pdf
+    title: Download chapter PDF
+    static: true
 title: "11.4 Concentrations as Conversion Factors"
 ---
 

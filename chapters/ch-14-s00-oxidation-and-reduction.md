@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-14.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 14 Oxidation and Reduction"
 ---
 

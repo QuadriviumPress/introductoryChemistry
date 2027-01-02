@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08.pdf
+    title: Download chapter PDF
+    static: true
 title: "8.6 End-of-Chapter Material"
 ---
 

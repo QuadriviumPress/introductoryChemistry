@@ -1465,6 +1465,9 @@ def write_myst(toc) -> None:
 def add_review_links(text, path):
     """Connect chapter openers to practice and sections to their own exercises."""
     chapter, section = path.name.split("-")[1:3]
+    download = (f"downloads:\n  - file: ../exports/ch-{chapter}.pdf\n"
+                "    title: Download chapter PDF\n    static: true\n")
+    text = text.replace("---\n", "---\n" + download, 1)
     if section == "s00":
         end = next(path.parent.glob(f"ch-{chapter}-*-end-of-chapter-material.md"), None)
         if end:

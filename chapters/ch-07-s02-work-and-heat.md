@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07.pdf
+    title: Download chapter PDF
+    static: true
 title: "7.2 Work and Heat"
 ---
 

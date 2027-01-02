@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09.pdf
+    title: Download chapter PDF
+    static: true
 title: "9.1 Lewis Electron Dot Diagrams"
 ---
 

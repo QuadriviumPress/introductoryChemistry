@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03.pdf
+    title: Download chapter PDF
+    static: true
 title: "3.4 Ions and Ionic Compounds"
 ---
 

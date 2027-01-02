@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-11.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 11 Solutions"
 ---
 

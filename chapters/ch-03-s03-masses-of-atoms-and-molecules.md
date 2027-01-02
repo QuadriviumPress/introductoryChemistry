@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03.pdf
+    title: Download chapter PDF
+    static: true
 title: "3.3 Masses of Atoms and Molecules"
 ---
 

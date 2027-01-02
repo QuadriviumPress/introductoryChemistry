@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03.pdf
+    title: Download chapter PDF
+    static: true
 title: "3.6 End-of-Chapter Material"
 ---
 

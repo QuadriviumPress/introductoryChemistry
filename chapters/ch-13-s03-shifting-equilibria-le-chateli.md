@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-13.pdf
+    title: Download chapter PDF
+    static: true
 title: "13.3 Shifting Equilibria: Le Chatelier’s Principle"
 ---
 

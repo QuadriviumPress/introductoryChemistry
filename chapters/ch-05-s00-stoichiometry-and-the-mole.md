@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 5 Stoichiometry and the Mole"
 ---
 

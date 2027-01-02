@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 1 What Is Chemistry?"
 ---
 

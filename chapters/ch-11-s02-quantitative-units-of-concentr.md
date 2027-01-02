@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-11.pdf
+    title: Download chapter PDF
+    static: true
 title: "11.2 Quantitative Units of Concentration"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-16.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 16 Organic Chemistry"
 ---
 

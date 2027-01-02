@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-13.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 13 Chemical Equilibrium"
 ---
 

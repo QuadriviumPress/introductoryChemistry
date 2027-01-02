@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-13.pdf
+    title: Download chapter PDF
+    static: true
 title: "13.4 Calculating Equilibrium Constant Values"
 ---
 

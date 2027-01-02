@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01.pdf
+    title: Download chapter PDF
+    static: true
 title: "1.2 Chemistry as a Science"
 ---
 

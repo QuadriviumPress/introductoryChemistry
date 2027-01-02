@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05.pdf
+    title: Download chapter PDF
+    static: true
 title: "5.3 The Mole in Chemical Reactions"
 ---
 

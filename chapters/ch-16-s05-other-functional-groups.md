@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-16.pdf
+    title: Download chapter PDF
+    static: true
 title: "16.5 Other Functional Groups"
 ---
 

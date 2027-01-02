@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 3 Atoms, Molecules, and Ions"
 ---
 

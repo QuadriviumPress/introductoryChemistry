@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02.pdf
+    title: Download chapter PDF
+    static: true
 title: "2.5 Other Units: Temperature and Density"
 ---
 

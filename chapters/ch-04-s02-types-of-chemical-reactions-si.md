@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04.pdf
+    title: Download chapter PDF
+    static: true
 title: "4.2 Types of Chemical Reactions: Single- and Double-Displacement Reactions"
 ---
 

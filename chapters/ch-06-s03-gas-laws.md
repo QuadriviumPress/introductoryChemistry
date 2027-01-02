@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06.pdf
+    title: Download chapter PDF
+    static: true
 title: "6.3 Gas Laws"
 ---
 

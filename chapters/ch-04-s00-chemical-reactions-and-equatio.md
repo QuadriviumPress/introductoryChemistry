@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 4 Chemical Reactions and Equations"
 ---
 

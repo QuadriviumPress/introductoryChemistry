@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-15.pdf
+    title: Download chapter PDF
+    static: true
 title: "Chapter 15 Nuclear Chemistry"
 ---
 
