@@ -214,3 +214,10 @@ pH = −1.08; pOH = 15.08
 
 The concentration of concentrated H<sub>2</sub>SO<sub>4</sub> is about 18 M. Assuming only one H<sup>+</sup> comes off the H<sub>2</sub>SO<sub>4</sub> molecule, what is its pH and pOH? What would the pH and pOH be if the second H<sup>+</sup> were also ionized?
 ```
+
+(check-12)=
+## Before you move on
+
+What change in hydrogen ion concentration corresponds to a drop of one pH unit?
+
+Next · [Chapter 13 Chemical Equilibrium](ch-13-s00-chemical-equilibrium.md)

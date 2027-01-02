@@ -6,7 +6,7 @@ title: "Chapter 8 Electronic Structure"
 
 # Chapter 8 Electronic Structure
 
-[Additional exercises](ch-08-s06-end-of-chapter-material.md)
+[Additional exercises](ch-08-s06-end-of-chapter-material.md) · [Before you move on](ch-08-s06-end-of-chapter-material.md#check-08)
 
 ```{admonition} Does an atom gain or lose energy when it emits a photon?
 :class: dropdown qp-review qp-chapter

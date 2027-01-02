@@ -6,7 +6,7 @@ title: "Chapter 7 Energy and Chemistry"
 
 # Chapter 7 Energy and Chemistry
 
-[Additional exercises](ch-07-s07-end-of-chapter-material.md)
+[Additional exercises](ch-07-s07-end-of-chapter-material.md) · [Before you move on](ch-07-s07-end-of-chapter-material.md#check-07)
 
 ```{admonition} Which way does heat flow when a warm spoon enters cold water?
 :class: dropdown qp-review qp-chapter

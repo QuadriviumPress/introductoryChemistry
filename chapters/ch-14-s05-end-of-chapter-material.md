@@ -308,3 +308,10 @@ An award is being plated with pure gold before it is presented to a recipient. I
 
 The unit of electrical charge is called the coulomb (C). It takes 96,500 coulombs of charge to reduce 27.0 g of Al from Al<sup>3+</sup> to Al metal. At 1,040 cm<sup>3</sup>, how many coulombs of charge were needed to reduce the aluminum in the cap of the Washington monument, assuming the cap is pure Al? The density of Al is 2.70 g/cm<sup>3</sup>.
 ```
+
+(check-14)=
+## Before you move on
+
+Which species loses electrons in a redox reaction, and how can you tell?
+
+Next · [Chapter 15 Nuclear Chemistry](ch-15-s00-nuclear-chemistry.md)

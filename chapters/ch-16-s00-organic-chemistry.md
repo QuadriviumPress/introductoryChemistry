@@ -6,7 +6,7 @@ title: "Chapter 16 Organic Chemistry"
 
 # Chapter 16 Organic Chemistry
 
-[Additional exercises](ch-16-s07-end-of-chapter-material.md)
+[Additional exercises](ch-16-s07-end-of-chapter-material.md) · [Before you move on](ch-16-s07-end-of-chapter-material.md#check-16)
 
 ```{admonition} Can two compounds contain the same numbers of each atom yet differ in structure?
 :class: dropdown qp-review qp-chapter

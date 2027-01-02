@@ -6,7 +6,7 @@ title: "Chapter 4 Chemical Reactions and Equations"
 
 # Chapter 4 Chemical Reactions and Equations
 
-[Additional exercises](ch-04-s07-end-of-chapter-material.md)
+[Additional exercises](ch-04-s07-end-of-chapter-material.md) · [Before you move on](ch-04-s07-end-of-chapter-material.md#check-04)
 
 ```{admonition} How many hydrogen atoms are represented by three water molecules?
 :class: dropdown qp-review qp-chapter

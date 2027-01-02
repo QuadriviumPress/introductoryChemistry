@@ -6,7 +6,7 @@ title: "Chapter 9 Chemical Bonds"
 
 # Chapter 9 Chemical Bonds
 
-[Additional exercises](ch-09-s07-end-of-chapter-material.md)
+[Additional exercises](ch-09-s07-end-of-chapter-material.md) · [Before you move on](ch-09-s07-end-of-chapter-material.md#check-09)
 
 ```{admonition} How many electrons form a single covalent bond?
 :class: dropdown qp-review qp-chapter

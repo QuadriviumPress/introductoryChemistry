@@ -6,7 +6,7 @@ title: "Chapter 3 Atoms, Molecules, and Ions"
 
 # Chapter 3 Atoms, Molecules, and Ions
 
-[Additional exercises](ch-03-s06-end-of-chapter-material.md)
+[Additional exercises](ch-03-s06-end-of-chapter-material.md) · [Before you move on](ch-03-s06-end-of-chapter-material.md#check-03)
 
 ```{admonition} Does a sodium ion have the same number of protons as a sodium atom?
 :class: dropdown qp-review qp-chapter

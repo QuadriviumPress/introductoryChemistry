@@ -241,3 +241,10 @@ Consider a saturated solution of Pb<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>(s). 
 a. [PO<sub>4</sub><sup>3−</sup>]
 b. the *K*<sub>sp</sub> of Pb<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>(s)
 ```
+
+(check-13)=
+## Before you move on
+
+How can you tell whether a reaction mixture is at equilibrium?
+
+Next · [Chapter 14 Oxidation and Reduction](ch-14-s00-oxidation-and-reduction.md)

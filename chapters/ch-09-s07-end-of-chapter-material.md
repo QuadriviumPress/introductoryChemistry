@@ -178,3 +178,10 @@ trigonal planar about both central C atoms
 
 Hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) has two central atoms. Determine the geometry around each central atom and the shape of the overall molecule.
 ```
+
+(check-09)=
+## Before you move on
+
+Use a Lewis diagram to distinguish shared pairs from lone pairs.
+
+Next · [Chapter 10 Solids and Liquids](ch-10-s00-solids-and-liquids.md)

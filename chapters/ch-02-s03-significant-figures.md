@@ -90,6 +90,7 @@ In many cases, you will be given a measurement. How can you tell by looking what
 
 The following conventions dictate which numbers in a reported measurement are significant and which are not significant:
 
+(quick-review-1)=
 1. Any nonzero digit is significant.
 2. Any zeros between nonzero digits (i.e., embedded zeros) are significant.
 3. Zeros at the end of a number without a decimal point (i.e., trailing zeros) are not significant; they serve only to put the significant digits in the correct positions. However, zeros at the end of any number with a decimal point are significant.

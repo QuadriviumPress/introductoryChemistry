@@ -6,7 +6,7 @@ title: "Chapter 11 Solutions"
 
 # Chapter 11 Solutions
 
-[Additional exercises](ch-11-s07-end-of-chapter-material.md)
+[Additional exercises](ch-11-s07-end-of-chapter-material.md) · [Before you move on](ch-11-s07-end-of-chapter-material.md#check-11)
 
 ```{admonition} Can a clear solution contain a dissolved solid?
 :class: dropdown qp-review qp-chapter

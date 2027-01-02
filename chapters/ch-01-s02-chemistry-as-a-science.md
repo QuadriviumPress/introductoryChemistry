@@ -340,3 +340,10 @@ Statements b and c are quantitative.
 
 Of the statements in Exercise 10, which are quantitative?
 ```
+
+(check-01)=
+## Before you move on
+
+Give one example of a physical change and one of a chemical change in the same material.
+
+Next · [Chapter 2 Measurements](ch-02-s00-measurements.md)

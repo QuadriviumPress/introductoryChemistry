@@ -6,7 +6,7 @@ title: "Chapter 13 Chemical Equilibrium"
 
 # Chapter 13 Chemical Equilibrium
 
-[Additional exercises](ch-13-s06-end-of-chapter-material.md)
+[Additional exercises](ch-13-s06-end-of-chapter-material.md) · [Before you move on](ch-13-s06-end-of-chapter-material.md#check-13)
 
 ```{admonition} Do reactions stop at dynamic equilibrium?
 :class: dropdown qp-review qp-chapter

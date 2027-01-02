@@ -226,3 +226,10 @@ Without consulting any tables, determine the Δ*H* for this reaction. Explain yo
 
 $\text{H}_{2}\text{O(}\ell{}\text{, 25}^{\circ}\text{C) }\rightarrow{}\text{ H}_{2}\text{O(}\ell{}\text{, 25}^{\circ}\text{C)}$
 ```
+
+(check-07)=
+## Before you move on
+
+Draw an energy diagram for a reaction that releases heat.
+
+Next · [Chapter 8 Electronic Structure](ch-08-s00-electronic-structure.md)

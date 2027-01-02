@@ -6,7 +6,7 @@ title: "Chapter 5 Stoichiometry and the Mole"
 
 # Chapter 5 Stoichiometry and the Mole
 
-[Additional exercises](ch-05-s07-end-of-chapter-material.md)
+[Additional exercises](ch-05-s07-end-of-chapter-material.md) · [Before you move on](ch-05-s07-end-of-chapter-material.md#check-05)
 
 ```{admonition} How many moles of oxygen atoms are in two moles of carbon dioxide?
 :class: dropdown qp-review qp-chapter

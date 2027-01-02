@@ -269,3 +269,10 @@ smaller
 
 Based on what you know of electrical charges, do you expect Cl<sup>−</sup> to be larger or smaller than Cl?
 ```
+
+(check-08)=
+## Before you move on
+
+How does a valence electron configuration help predict ion charge?
+
+Next · [Chapter 9 Chemical Bonds](ch-09-s00-chemical-bonds.md)

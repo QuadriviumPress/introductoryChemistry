@@ -122,3 +122,10 @@ liquid krypton because it would have stronger dispersion forces
 
 Under what condition would a liquid not show either capillary rise or capillary depression?
 ```
+
+(check-10)=
+## Before you move on
+
+Why can two liquids boil at different temperatures under the same pressure?
+
+Next · [Chapter 11 Solutions](ch-11-s00-solutions.md)

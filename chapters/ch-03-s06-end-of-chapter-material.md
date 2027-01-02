@@ -283,3 +283,10 @@ uranyl fluoride, UO<sub>2</sub>F<sub>2</sub>; uranyl sulfate, UO<sub>2</sub>SO<s
 
 The permanganate anion has the formula MnO<sub>4</sub><sup>−</sup>. Propose formulas and names for the ionic compounds between the permanganate ion and K<sup>+</sup>, Ca<sup>2+</sup>, and Fe<sup>3+</sup>.
 ```
+
+(check-03)=
+## Before you move on
+
+How can you tell from a formula whether it represents a neutral species or an ion?
+
+Next · [Chapter 4 Chemical Reactions and Equations](ch-04-s00-chemical-reactions-and-equatio.md)

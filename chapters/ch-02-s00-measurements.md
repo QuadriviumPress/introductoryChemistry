@@ -6,7 +6,7 @@ title: "Chapter 2 Measurements"
 
 # Chapter 2 Measurements
 
-[Additional exercises](ch-02-s06-end-of-chapter-material.md)
+[Additional exercises](ch-02-s06-end-of-chapter-material.md) · [Before you move on](ch-02-s06-end-of-chapter-material.md#check-02)
 
 ```{admonition} How many milliliters make up 0.075 liters?
 :class: dropdown qp-review qp-chapter

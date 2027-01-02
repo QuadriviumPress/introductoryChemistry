@@ -6,7 +6,7 @@ title: "Chapter 15 Nuclear Chemistry"
 
 # Chapter 15 Nuclear Chemistry
 
-[Additional exercises](ch-15-s06-end-of-chapter-material.md)
+[Additional exercises](ch-15-s06-end-of-chapter-material.md) · [Before you move on](ch-15-s06-end-of-chapter-material.md#check-15)
 
 ```{admonition} Does a half-life tell you when one particular nucleus will decay?
 :class: dropdown qp-review qp-chapter

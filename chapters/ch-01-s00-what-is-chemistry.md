@@ -6,7 +6,7 @@ title: "Chapter 1 What Is Chemistry?"
 
 # Chapter 1 What Is Chemistry?
 
-[Exercises 1.1](#review-01-s01) · [Exercises 1.2](#review-01-s02)
+Practice by topic · [1.1 Basic definitions](#review-01-s01) · [1.2 Chemistry as a science](#review-01-s02) · [Before you move on](ch-01-s02-chemistry-as-a-science.md#check-01)
 
 ```{admonition} Does dissolving sugar in water make the sugar disappear?
 :class: dropdown qp-review qp-chapter

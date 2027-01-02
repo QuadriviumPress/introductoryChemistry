@@ -44,6 +44,7 @@ $$
 \text{H}_{2}\text{ + O}_{2}\text{ }\rightarrow{}\text{ 2H}_{2}\text{O}
 $$
 
+(quick-review-3)=
 The 2 in front of the formula for water is called a **coefficient** (*A number in a chemical equation indicating more than one molecule of the substance.*). Now there is the same number of oxygen atoms in the reactants as there are in the product. But in satisfying the need for the same number of oxygen atoms on both sides of the reaction, we have also changed the number of hydrogen atoms on the product side, so the number of hydrogen atoms is no longer equal. No problem—simply go back to the reactant side of the equation and add a coefficient in front of the H<sub>2</sub>. The coefficient that works is 2:
 
 $$

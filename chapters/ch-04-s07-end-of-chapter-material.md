@@ -318,3 +318,10 @@ Disproportionation is a type of redox reaction in which the same substance is bo
 
 $\text{3Cl}_{2}\text{(g) + 6OH}^{-}\text{(aq) }\rightarrow{}\text{ 5Cl}^{-}\text{(aq) + ClO}_{3}^{-}\text{(aq) + 3H}_{2}\text{O(}\ell{}\text{)}$
 ```
+
+(check-04)=
+## Before you move on
+
+Count each type of atom on both sides of a reaction equation.
+
+Next · [Chapter 5 Stoichiometry and the Mole](ch-05-s00-stoichiometry-and-the-mole.md)

@@ -6,7 +6,7 @@ title: "Chapter 12 Acids and Bases"
 
 # Chapter 12 Acids and Bases
 
-[Additional exercises](ch-12-s08-end-of-chapter-material.md)
+[Additional exercises](ch-12-s08-end-of-chapter-material.md) · [Before you move on](ch-12-s08-end-of-chapter-material.md#check-12)
 
 ```{admonition} Which is more acidic, a solution at pH 3 or one at pH 5?
 :class: dropdown qp-review qp-chapter

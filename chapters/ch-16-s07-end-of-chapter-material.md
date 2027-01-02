@@ -490,3 +490,8 @@ Draw the silicone that can be made from this monomer:
 
 One of the ingredients in the original Silly Putty was a silicone polymer with two methyl groups on each Si atom. Draw this silicone.
 ```
+
+(check-16)=
+## Before you move on
+
+Draw two different carbon skeletons with the same molecular formula.

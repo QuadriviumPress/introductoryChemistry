@@ -6,7 +6,7 @@ title: "Chapter 14 Oxidation and Reduction"
 
 # Chapter 14 Oxidation and Reduction
 
-[Additional exercises](ch-14-s05-end-of-chapter-material.md)
+[Additional exercises](ch-14-s05-end-of-chapter-material.md) · [Before you move on](ch-14-s05-end-of-chapter-material.md#check-14)
 
 ```{admonition} Which partner is oxidized during electron transfer?
 :class: dropdown qp-review qp-chapter

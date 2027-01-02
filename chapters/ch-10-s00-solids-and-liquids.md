@@ -6,7 +6,7 @@ title: "Chapter 10 Solids and Liquids"
 
 # Chapter 10 Solids and Liquids
 
-[Additional exercises](ch-10-s05-end-of-chapter-material.md)
+[Additional exercises](ch-10-s05-end-of-chapter-material.md) · [Before you move on](ch-10-s05-end-of-chapter-material.md#check-10)
 
 ```{admonition} Does a melting solid have to get hotter while it absorbs energy?
 :class: dropdown qp-review qp-chapter

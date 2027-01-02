@@ -6,6 +6,10 @@ title: Welcome
 
 This is a MyST edition of *Introductory Chemistry*, a one-semester introduction organized around a simple idea: chemistry is everywhere. The chapters start with measurement and atoms, then move through reactions, stoichiometry, gases, energy, bonding, solutions, acids and bases, equilibrium, oxidation and reduction, nuclear chemistry, and a short tour of organic chemistry.
 
+## Who this book is for
+
+This first chemistry course starts with matter and measurement. If you can work with fractions and solve a simple equation, you can use the early chapters to learn chemical notation and calculate amounts in reactions.
+
 ## Start reading
 
 Begin with [What Is Chemistry?](chapters/ch-01-s00-what-is-chemistry.md), then try [Some Basic Definitions](chapters/ch-01-s01-some-basic-definitions.md).
@@ -23,7 +27,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Three. The leading zeros locate the decimal point. The final zero records the precision of the measurement.
 
-[Review significant figures](chapters/ch-02-s03-significant-figures.md)
+[Review rules for counting significant figures](chapters/ch-02-s03-significant-figures.md#quick-review-1)
 ```
 
 ```{admonition} Does an atom become positive or negative when it gains an electron?
@@ -31,7 +35,7 @@ Three. The leading zeros locate the decimal point. The final zero records the pr
 
 It becomes negative if it started neutral. The extra electron adds a negative charge while the nucleus stays the same.
 
-[Review ions](chapters/ch-03-s04-ions-and-ionic-compounds.md)
+[Review electron gain and ion charge](chapters/ch-03-s04-ions-and-ionic-compounds.md#quick-review-2)
 ```
 
 ```{admonition} Two oxygen molecules contain how many oxygen atoms?
@@ -39,7 +43,7 @@ It becomes negative if it started neutral. The extra electron adds a negative ch
 
 Each molecule contains two atoms. The coefficient counts molecules, so two molecules contain four oxygen atoms.
 
-[Review chemical equations](chapters/ch-04-s01-the-chemical-equation.md)
+[Review coefficients in chemical equations](chapters/ch-04-s01-the-chemical-equation.md#quick-review-3)
 ```
 
 ## Downloadable editions

@@ -229,3 +229,10 @@ $\text{2NaHCO}_{3}\text{(s) }\rightarrow{}\text{ Na}_{2}\text{CO}_{3}\text{(s) +
 
 If you start with 100.0 g of NaHCO<sub>3</sub> and collect 10.06 L of CO<sub>2</sub> over water at 20°C and 0.977 atm, what is the percent yield of the decomposition reaction?
 ```
+
+(check-06)=
+## Before you move on
+
+What happens to pressure when you halve the volume of a gas at fixed temperature and amount?
+
+Next · [Chapter 7 Energy and Chemistry](ch-07-s00-energy-and-chemistry.md)

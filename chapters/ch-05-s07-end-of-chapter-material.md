@@ -292,3 +292,10 @@ $$
 \,\underset{\text{35}.0\text{ g}}{{\text{2P}}_{\text{4}}}+\underset{\text{12}.\text{7 g}}{\text{6NaOH }}+\underset{\text{9}.\text{33 g}}{{\text{6H}}_{\text{2}}\text{O}}\rightarrow{}3{\text{Na}}_{\text{2}}{\text{HPO}}_{\text{4}}+5{\text{PH}}_{\text{3}}
 $$
 ```
+
+(check-05)=
+## Before you move on
+
+How can you identify the limiting reactant when both masses are known?
+
+Next · [Chapter 6 Gases](ch-06-s00-gases.md)

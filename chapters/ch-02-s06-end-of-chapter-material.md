@@ -283,3 +283,10 @@ What is the volume of 2.884 kg of gold?
 
 What is the volume of 40.99 kg of cork? Assume a density of 0.22 g/cm<sup>3</sup>.
 ```
+
+(check-02)=
+## Before you move on
+
+Convert a measurement to different units and explain why its precision stays the same.
+
+Next · [Chapter 3 Atoms, Molecules, and Ions](ch-03-s00-atoms-molecules-and-ions.md)

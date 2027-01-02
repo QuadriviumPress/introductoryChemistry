@@ -226,3 +226,10 @@ Radioactive atoms in the body, terrestrial sources, and cosmic sources are truly
 
 With reference to {ref}`Table 15.3 "Average Annual Radiation Exposure (Approximate)" <tbl:ch15:s03:t01>` and Exercise 17, suggest ways that a practical person can minimize exposure to radioactivity.
 ```
+
+(check-15)=
+## Before you move on
+
+Check a nuclear equation by comparing charge and mass number on both sides.
+
+Next · [Chapter 16 Organic Chemistry](ch-16-s00-organic-chemistry.md)
